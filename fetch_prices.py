@@ -59,12 +59,13 @@ def opener():
     return urllib.request.build_opener(urllib.request.HTTPCookieProcessor(cj))
 
 
-def get(op, url, data=None, tries=3):
+def get(op, url, data=None, tries=2, timeout=25):
+    # Fast-fail: 25 seconds, 2 tries. A dead site must not freeze the whole run.
     last = None
     for _ in range(tries):
         try:
             req = urllib.request.Request(url, data=data, headers=UA)
-            return op.open(req, timeout=120).read()
+            return op.open(req, timeout=timeout).read()
         except Exception as e:  # network hiccup: try again
             last = e
     raise RuntimeError(f"download failed: {url[:80]} ({last})")
@@ -167,7 +168,7 @@ def shufersal():
     def size_of(url):  # file size without downloading it
         try:
             req = urllib.request.Request(url, method="HEAD", headers=UA)
-            return int(urllib.request.urlopen(req, timeout=60).headers.get("Content-Length", 0))
+            return int(urllib.request.urlopen(req, timeout=25).headers.get("Content-Length", 0))
         except Exception:
             return 0
 
@@ -215,8 +216,40 @@ def cerberus(user, chain_id, chain_he, password=""):
             "items": items, "deals": deals}
 
 
+def laib(chain, edi, chain_he):
+    """laibcatalog.co.il: open JSON site used by Victory (and a few other chains)."""
+    op = opener()
+    root = "https://laibcatalog.co.il/webapi"
+    files = json.loads(get(op, f"{root}/api/getfiles?edi={edi}"))
+
+    def size_of(f):
+        try:
+            n, u = f["fileSize"].split()
+            return float(n) * {"B": 1, "KB": 1024, "MB": 1024 ** 2, "GB": 1024 ** 3}[u.upper()]
+        except Exception:
+            return 0
+
+    full = [f for f in files if f.get("fileType") == "pricefull"]
+    if not full:
+        raise RuntimeError(f"{chain}: no PriceFull files")
+    newest = max(f["fileDate"][:10] for f in full)
+    full = [f for f in full if f["fileDate"][:10] == newest]
+    promos = {f["branchNumber"]: f for f in files if f.get("fileType") == "promofull"}
+    # biggest branch that also has a PromoFull file
+    pick = max(full, key=lambda f: (f["branchNumber"] in promos, size_of(f)))
+    items = parse_items(unpack(get(op, f"{root}/{edi}/{pick['fileName']}")))
+    deals = {}
+    pr = promos.get(pick["branchNumber"])
+    if pr:
+        deals = parse_promos(unpack(get(op, f"{root}/{edi}/{pr['fileName']}")),
+                             {c: i["price"] for c, i in items.items()})
+    return {"chain": chain, "chain_he": chain_he, "branch": f"store {pick['branchNumber']}",
+            "file": pick["fileName"], "items": items, "deals": deals}
+
+
 CHAINS = [
     ("shufersal", shufersal),
+    ("victory", lambda: laib("victory", "7290696200003", "ויקטורי")),
     ("ramilevi", lambda: cerberus("RamiLevi", "7290058140886", "רמי לוי")),
     # More chains = add a line, e.g.:
     # ("victory", lambda: cerberus("victory", "", "ויקטורי")),
@@ -302,7 +335,7 @@ def diff(today, yesterday):
 def main():
     for stream in (sys.stdout, sys.stderr):
         stream.reconfigure(encoding="utf-8", errors="replace")
-    results = []
+    results, failed = [], []
     for name, fn in CHAINS:
         try:
             r = fn()
@@ -310,13 +343,27 @@ def main():
             results.append(r)
         except Exception as e:
             print(f"FAIL {name}: {e}", file=sys.stderr)
-    if len(results) < 2:
-        sys.exit("Need at least 2 chains working to compare. Stopping.")
+            failed.append({"id": name, "error": str(e)[:200]})
+    if len(results) < 1:
+        sys.exit("No chain worked. Stopping (old files stay).")
 
     today = build(results)
+    today["chains_failed"] = failed   # chains we could not read today
     HISTORY.mkdir(exist_ok=True)
     prev = sorted(p for p in HISTORY.glob("prices-*.json") if p.stem != f"prices-{today['date']}")
     yesterday = json.loads(prev[-1].read_text(encoding="utf-8")) if prev else None
+    # Keep old data for a failed chain (marked stale) so the app still shows something.
+    if yesterday and failed:
+        by_code = {p["barcode"]: p for p in today["products"]}
+        for f in failed:
+            old_chain = next((c for c in yesterday["chains"] if c["id"] == f["id"]), None)
+            if not old_chain:
+                continue
+            today["chains"].append({**old_chain, "stale": True, "stale_since": yesterday["date"]})
+            for op_ in yesterday["products"]:
+                cur, was = by_code.get(op_["barcode"]), op_["prices"].get(f["id"])
+                if cur and was:
+                    cur["prices"][f["id"]] = {**was, "stale": True}
 
     (HERE / "prices.json").write_text(json.dumps(today, ensure_ascii=False, indent=1), encoding="utf-8")
     (HISTORY / f"prices-{today['date']}.json").write_text(json.dumps(today, ensure_ascii=False), encoding="utf-8")
@@ -329,10 +376,12 @@ def main():
     print("\nSAMPLE (price, * = deal):")
     shown = 0
     for p in today["products"]:
-        if any(p["prices"][c]["deal"] for c in ids) and shown < 10:
+        if any(p["prices"].get(c, {}).get("deal") for c in ids) and shown < 10:
             cells = []
             for c in ids:
-                x = p["prices"][c]
+                x = p["prices"].get(c)
+                if not x:
+                    continue
                 d = x["deal"]
                 cells.append(f"{c}: {x['price']:.2f}" + (f" *{d['text'][:30]} {d['promo_price']}" if d else ""))
             print(f"  {p['category']:<14} {p['name_he'][:28]:<28} | " + " | ".join(cells))
