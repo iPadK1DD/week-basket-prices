@@ -1,41 +1,23 @@
 {
  "date": "2026-12-20",
- "generated": "2026-12-20T15:04:23",
+ "generated": "2026-12-20T17:47:26",
  "chains": [
   {
    "id": "shufersal",
    "name_he": "שופרסל",
    "branch": "store 002-413",
    "file": "PriceFull7290027600007-002-413-20261220-034000"
+  },
+  {
+   "id": "victory",
+   "name_he": "ויקטורי",
+   "branch": "store 88",
+   "file": "PriceFull7290696200003-001-088-20261220-052103.gz"
   }
  ],
  "note": "Prices from one branch per chain (price transparency files). Branch prices can differ; always check at the shelf.",
- "count": 391,
+ "count": 269,
  "products": [
-  {
-   "barcode": "7290001201664",
-   "name_he": "ביצים אומגה 3 DHA XL 20י",
-   "category": "eggs",
-   "prices": {
-    "shufersal": {
-     "price": 38.9,
-     "name": "ביצים אומגה 3 DHA XL 20י",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7296073484417",
-   "name_he": "ביצים אומגה L שופרסל 6יח",
-   "category": "eggs",
-   "prices": {
-    "shufersal": {
-     "price": 16.5,
-     "name": "ביצים אומגה L שופרסל 6יח",
-     "deal": null
-    }
-   }
-  },
   {
    "barcode": "7290001201855",
    "name_he": "ביצים אומגה3 12יחידות L",
@@ -44,6 +26,11 @@
     "shufersal": {
      "price": 23.9,
      "name": "ביצים אומגה3 12יחידות L",
+     "deal": null
+    },
+    "victory": {
+     "price": 22.5,
+     "name": "ביצים אומגה 12 יח L מ.לסר",
      "deal": null
     }
    }
@@ -57,6 +44,11 @@
      "price": 21.81,
      "name": "ביצים ארוזות 18יח L",
      "deal": null
+    },
+    "victory": {
+     "price": 21.8,
+     "name": "ביצים 18 יח L פיקוח מ.לסר",
+     "deal": null
     }
    }
   },
@@ -68,6 +60,11 @@
     "shufersal": {
      "price": 20.1,
      "name": "ביצים ארוזות 18יח M",
+     "deal": null
+    },
+    "victory": {
+     "price": 20.08,
+     "name": "ביצים 18 יח M פיקוח מ.לסר",
      "deal": null
     }
    }
@@ -81,40 +78,11 @@
      "price": 15.81,
      "name": "ביצים ארוזות XL 12יחידות",
      "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290106290785",
-   "name_he": "חלב ומי פנים בתכשיר 200מ",
-   "category": "milk",
-   "prices": {
-    "shufersal": {
-     "price": 59.0,
-     "name": "חלב ומי פנים בתכשיר 200מ",
-     "deal": {
-      "text": "בי 30% הנחה איפור וטיפוח פנים גייד-ישי",
-      "promo_price": 41.3,
-      "min_qty": 1.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "4820034600870",
-   "name_he": "חלב מרוכז ממותק 370 גרם",
-   "category": "milk",
-   "prices": {
-    "shufersal": {
-     "price": 11.9,
-     "name": "חלב מרוכז ממותק 370 גרם",
-     "deal": {
-      "text": "2ב20 חלב מרוכז ממותק 370 גרם-ישיר",
-      "promo_price": 20.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
+    },
+    "victory": {
+     "price": 15.81,
+     "name": "ביצים 12  יח`XL פיקוח",
+     "deal": null
     }
    }
   },
@@ -126,6 +94,11 @@
     "shufersal": {
      "price": 14.7,
      "name": "חלב 3% בקרטון 2 ליטר",
+     "deal": null
+    },
+    "victory": {
+     "price": 14.7,
+     "name": "חלב בקרטון 3% בד\"צ",
      "deal": null
     }
    }
@@ -139,6 +112,11 @@
      "price": 14.7,
      "name": "חלב 3% בקרטון מהדרין 2ל",
      "deal": null
+    },
+    "victory": {
+     "price": 14.7,
+     "name": "חלב בקרטון 3%",
+     "deal": null
     }
    }
   },
@@ -150,6 +128,11 @@
     "shufersal": {
      "price": 14.7,
      "name": "חלב 3% מהדרין 2ל תנובה",
+     "deal": null
+    },
+    "victory": {
+     "price": 14.7,
+     "name": "חלב תנובה 3% 2 ליטר",
      "deal": null
     }
    }
@@ -163,17 +146,10 @@
      "price": 6.41,
      "name": "חלב 3% מהדרין שקית 1 ל",
      "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290000042411",
-   "name_he": "חלב בקבוק 3% יטבתה 1 ל",
-   "category": "milk",
-   "prices": {
-    "shufersal": {
-     "price": 7.35,
-     "name": "חלב בקבוק 3% יטבתה 1 ל",
+    },
+    "victory": {
+     "price": 6.41,
+     "name": "חלב 3% שומן שקית 1 ליטר פיקוח",
      "deal": null
     }
    }
@@ -187,6 +163,62 @@
      "price": 7.35,
      "name": "חלב בקרטון 3% שומן 1 ל",
      "deal": null
+    },
+    "victory": {
+     "price": 7.35,
+     "name": "חלב 3% מהדרין",
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290116934273",
+   "name_he": "חלב וניל2% 1ליטר תנובה",
+   "category": "milk",
+   "prices": {
+    "shufersal": {
+     "price": 9.7,
+     "name": "חלב וניל2% 1ליטר תנובה",
+     "deal": null
+    },
+    "victory": {
+     "price": 9.2,
+     "name": "חלב וניל תנובה 2% 1 ל",
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290106728127",
+   "name_he": "חלב טבעי 3.6% 1ל יטבתה",
+   "category": "milk",
+   "prices": {
+    "shufersal": {
+     "price": 9.7,
+     "name": "חלב טבעי 3.6% 1ל יטבתה",
+     "deal": null
+    },
+    "victory": {
+     "price": 9.3,
+     "name": "חלב יטבתה טבעי3.6% בקבוק",
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290019790259",
+   "name_he": "חלב טבעי 4% שומן 1 ליטר",
+   "category": "milk",
+   "prices": {
+    "shufersal": {
+     "price": 9.0,
+     "name": "חלב טבעי 4% שומן 1 ליטר",
+     "deal": null
+    },
+    "victory": {
+     "price": 9.3,
+     "name": "חלב טבעי",
+     "deal": null
     }
    }
   },
@@ -198,6 +230,11 @@
     "shufersal": {
      "price": 5.87,
      "name": "גבינה לבנה 5% 250ג תנובה",
+     "deal": null
+    },
+    "victory": {
+     "price": 5.87,
+     "name": "גבינה לבנה 5%, 250ג' בד\"צ",
      "deal": null
     }
    }
@@ -211,6 +248,11 @@
      "price": 17.61,
      "name": "גבינה לבנה 5% 750 גרם",
      "deal": null
+    },
+    "victory": {
+     "price": 17.61,
+     "name": "גבינה לבנה 5%, 750ג'",
+     "deal": null
     }
    }
   },
@@ -222,6 +264,11 @@
     "shufersal": {
      "price": 23.9,
      "name": "גבינה לבנה 5% עיזים 250ג",
+     "deal": null
+    },
+    "victory": {
+     "price": 23.9,
+     "name": "גבינה לבנה עיזים 5% 250 גר גד",
      "deal": null
     }
    }
@@ -235,6 +282,11 @@
      "price": 5.87,
      "name": "גבינה לבנה 5% שומן 250 ג",
      "deal": null
+    },
+    "victory": {
+     "price": 5.87,
+     "name": "גבינה לבנה 5%, 250ג'",
+     "deal": null
     }
    }
   },
@@ -246,6 +298,11 @@
     "shufersal": {
      "price": 5.87,
      "name": "גבינה לבנה 5% שומן 250 ג",
+     "deal": null
+    },
+    "victory": {
+     "price": 5.87,
+     "name": "גבינה לבנה 5%",
      "deal": null
     }
    }
@@ -259,6 +316,11 @@
      "price": 11.74,
      "name": "גבינה לבנה 5% שומן 500 ג",
      "deal": null
+    },
+    "victory": {
+     "price": 11.74,
+     "name": "גבינה לבנה 5%",
+     "deal": null
     }
    }
   },
@@ -270,6 +332,11 @@
     "shufersal": {
      "price": 17.61,
      "name": "גבינה לבנה 5% שומן 750גר",
+     "deal": null
+    },
+    "victory": {
+     "price": 17.61,
+     "name": "גבינה לבנה 5% 750 גר פיקוח טרה",
      "deal": null
     }
    }
@@ -283,6 +350,11 @@
      "price": 6.1,
      "name": "קוטג 5% 250 גרם בעלז",
      "deal": null
+    },
+    "victory": {
+     "price": 6.1,
+     "name": "קוטג' 5%",
+     "deal": null
     }
    }
   },
@@ -294,6 +366,11 @@
     "shufersal": {
      "price": 6.9,
      "name": "קוטג 5% 250ג שטראוס",
+     "deal": null
+    },
+    "victory": {
+     "price": 7.1,
+     "name": "קוטג' 5% 250 גרם",
      "deal": null
     }
    }
@@ -307,6 +384,11 @@
      "price": 6.5,
      "name": "קוטג 5% שומן 250ג טרה",
      "deal": null
+    },
+    "victory": {
+     "price": 6.6,
+     "name": "קוטג' 5%",
+     "deal": null
     }
    }
   },
@@ -318,6 +400,11 @@
     "shufersal": {
      "price": 3.2,
      "name": "קוטג בקטנה 5% 100 גרם",
+     "deal": null
+    },
+    "victory": {
+     "price": 3.2,
+     "name": "בקטנה 5% שומן 100 גר מהדרין קוטג תנובה",
      "deal": null
     }
    }
@@ -331,6 +418,11 @@
      "price": 6.1,
      "name": "קוטג מהדרין 9% 250 גרם",
      "deal": null
+    },
+    "victory": {
+     "price": 6.1,
+     "name": "קוטג' 9% בד\"צ",
+     "deal": null
     }
    }
   },
@@ -342,6 +434,11 @@
     "shufersal": {
      "price": 6.1,
      "name": "קוטג תנובה 3% שומן 250",
+     "deal": null
+    },
+    "victory": {
+     "price": 6.1,
+     "name": "קוטג' 3%",
      "deal": null
     }
    }
@@ -355,57 +452,11 @@
      "price": 6.1,
      "name": "קוטג תנובה 9% שומן 250ג",
      "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290014758117",
-   "name_he": "יוגורט ביו1.5% 8יח תנובה",
-   "category": "yogurt",
-   "prices": {
-    "shufersal": {
-     "price": 19.3,
-     "name": "יוגורט ביו1.5% 8יח תנובה",
-     "deal": {
-      "text": "15.90 יוגורט ביו מארז 150*8 גרם-ישיר",
-      "promo_price": 15.9,
-      "min_qty": 1.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290014758100",
-   "name_he": "יוגורט ביו3% 8*150 תנובה",
-   "category": "yogurt",
-   "prices": {
-    "shufersal": {
-     "price": 19.3,
-     "name": "יוגורט ביו3% 8*150 תנובה",
-     "deal": {
-      "text": "15.90 יוגורט ביו מארז 150*8 גרם-ישיר",
-      "promo_price": 15.9,
-      "min_qty": 1.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290019790389",
-   "name_he": "יוגורט במתיקות מעודנת 2%",
-   "category": "yogurt",
-   "prices": {
-    "shufersal": {
-     "price": 7.5,
-     "name": "יוגורט במתיקות מעודנת 2%",
-     "deal": {
-      "text": "2ב12 יוגורט חלב עיזים/יווני/כבשים -1ישיר",
-      "promo_price": 12.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
+    },
+    "victory": {
+     "price": 6.1,
+     "name": "קוטג' 9%",
+     "deal": null
     }
    }
   },
@@ -420,6 +471,16 @@
      "deal": {
       "text": "4ב10 יוגורט בסגנון יווני130גר-ישיר",
       "promo_price": 10.0,
+      "min_qty": 4.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 4.0,
+     "name": "יוגורט בסגנון יווני",
+     "deal": {
+      "text": "4ב12יוגורט יווני 130 גר' מולר",
+      "promo_price": 12.0,
       "min_qty": 4.0,
       "club_only": false
      }
@@ -440,6 +501,16 @@
       "min_qty": 2.0,
       "club_only": false
      }
+    },
+    "victory": {
+     "price": 7.9,
+     "name": "יוגורט יווני  6.5%",
+     "deal": {
+      "text": "2ב10.90יוגורט בטעמים 180 גר' רמת הגולן",
+      "promo_price": 10.9,
+      "min_qty": 2.0,
+      "club_only": false
+     }
     }
    }
   },
@@ -457,54 +528,13 @@
       "min_qty": 1.0,
       "club_only": false
      }
-    }
-   }
-  },
-  {
-   "barcode": "7290116936635",
-   "name_he": "יוגורט יווני8*140ג יופלה",
-   "category": "yogurt",
-   "prices": {
-    "shufersal": {
-     "price": 25.9,
-     "name": "יוגורט יווני8*140ג יופלה",
+    },
+    "victory": {
+     "price": 14.9,
+     "name": "יוגורט יווני 6.5%",
      "deal": {
-      "text": "24.90 יוגורט יווני140*8ג יופלה-ישיר",
-      "promo_price": 24.9,
-      "min_qty": 1.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290001258446",
-   "name_he": "יוגורט כבשים 5% 850גרם",
-   "category": "yogurt",
-   "prices": {
-    "shufersal": {
-     "price": 24.9,
-     "name": "יוגורט כבשים 5% 850גרם",
-     "deal": {
-      "text": "22.90 יוגורט כבשים 5% 850גרם-ישיר",
+      "text": "2ב22.90יוגורט 400 גר' רמת הגולן",
       "promo_price": 22.9,
-      "min_qty": 1.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290019790006",
-   "name_he": "שמנת לבישול 10% 250 מ\"ל",
-   "category": "cream",
-   "prices": {
-    "shufersal": {
-     "price": 8.9,
-     "name": "שמנת לבישול 10% 250 מ\"ל",
-     "deal": {
-      "text": "2ב16 שמנת לבישול 10%-15% 250 מ\"ל-ישיר",
-      "promo_price": 16.0,
       "min_qty": 2.0,
       "club_only": false
      }
@@ -512,16 +542,26 @@
    }
   },
   {
-   "barcode": "7290019790235",
-   "name_he": "שמנת לבישול 10% 500 מ\"ל",
-   "category": "cream",
+   "barcode": "7290002133575",
+   "name_he": "יוגורט כבשים5%שומן400גרם",
+   "category": "yogurt",
    "prices": {
     "shufersal": {
-     "price": 17.9,
-     "name": "שמנת לבישול 10% 500 מ\"ל",
+     "price": 15.9,
+     "name": "יוגורט כבשים5%שומן400גרם",
      "deal": {
-      "text": "16.90 שמנת לבישול 10%/15% 500 מ\"ל-ישיר",
-      "promo_price": 16.9,
+      "text": "13.90 יוגורט של פעם חלב עיזים/כבשים-ישיר",
+      "promo_price": 13.9,
+      "min_qty": 1.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 16.9,
+     "name": "יוגורט   כבשים 5%",
+     "deal": {
+      "text": "13.90יוגורט עיזים/כבשים 400 גר' רמת הגולן",
+      "promo_price": 13.9,
       "min_qty": 1.0,
       "club_only": false
      }
@@ -529,16 +569,26 @@
    }
   },
   {
-   "barcode": "7290000522340",
-   "name_he": "שמנת לבישול 15% 250 מ\"ל",
-   "category": "cream",
+   "barcode": "7290012645297",
+   "name_he": "יוגורט עיזים ביו 150 גרם",
+   "category": "yogurt",
    "prices": {
     "shufersal": {
-     "price": 8.9,
-     "name": "שמנת לבישול 15% 250 מ\"ל",
+     "price": 7.2,
+     "name": "יוגורט עיזים ביו 150 גרם",
      "deal": {
-      "text": "2ב16 שמנת לבישול 10%-15% 250 מ\"ל-ישיר",
-      "promo_price": 16.0,
+      "text": "4ב25 יוגורט עיזים/כבשים 150 גרם-ישיר",
+      "promo_price": 25.0,
+      "min_qty": 4.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 7.2,
+     "name": "יוגורט עיזים בטעם טיבעי 150 גר` חלב האר",
+     "deal": {
+      "text": "2ב10יוגורט כבשים/עיזים 150 מ\"ל חלב הארץ",
+      "promo_price": 10.0,
       "min_qty": 2.0,
       "club_only": false
      }
@@ -546,33 +596,80 @@
    }
   },
   {
-   "barcode": "7290019790051",
-   "name_he": "שמנת לבישול 15% 500 מ\"ל",
-   "category": "cream",
+   "barcode": "7290002133537",
+   "name_he": "יוגורט עיזים3.8%שומן180ג",
+   "category": "yogurt",
    "prices": {
     "shufersal": {
-     "price": 17.9,
-     "name": "שמנת לבישול 15% 500 מ\"ל",
+     "price": 7.5,
+     "name": "יוגורט עיזים3.8%שומן180ג",
      "deal": {
-      "text": "16.90 שמנת לבישול 10%/15% 500 מ\"ל-ישיר",
-      "promo_price": 16.9,
-      "min_qty": 1.0,
+      "text": "2ב12 יוגורט חלב עיזים/יווני/כבשים -1ישיר",
+      "promo_price": 12.0,
+      "min_qty": 2.0,
       "club_only": false
      }
-    }
-   }
-  },
-  {
-   "barcode": "7290019790105",
-   "name_he": "שמנת להקצפה 24% 250 מ\"ל",
-   "category": "cream",
-   "prices": {
-    "shufersal": {
+    },
+    "victory": {
      "price": 7.9,
-     "name": "שמנת להקצפה 24% 250 מ\"ל",
+     "name": "יוגורט עיזים 3.8% שומן",
      "deal": {
-      "text": "2ב15 שמנת להקצפה 24% 250 מ\"ל-ישיר",
-      "promo_price": 15.0,
+      "text": "2ב10.90יוגורט בטעמים 180 גר' רמת הגולן",
+      "promo_price": 10.9,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290002133506",
+   "name_he": "יוגורט עיזים3.8%שומן400ג",
+   "category": "yogurt",
+   "prices": {
+    "shufersal": {
+     "price": 15.9,
+     "name": "יוגורט עיזים3.8%שומן400ג",
+     "deal": {
+      "text": "13.90 יוגורט של פעם חלב עיזים/כבשים-ישיר",
+      "promo_price": 13.9,
+      "min_qty": 1.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 16.9,
+     "name": "יוגורט עיזים 3.8% שומן",
+     "deal": {
+      "text": "13.90יוגורט עיזים/כבשים 400 גר' רמת הגולן",
+      "promo_price": 13.9,
+      "min_qty": 1.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290002133520",
+   "name_he": "יוגורט של פעם3%שומן400ג",
+   "category": "yogurt",
+   "prices": {
+    "shufersal": {
+     "price": 13.9,
+     "name": "יוגורט של פעם3%שומן400ג",
+     "deal": {
+      "text": "12.90 יוגורט של פעם בגביע 3%-7% -400ישיר",
+      "promo_price": 12.9,
+      "min_qty": 1.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 14.9,
+     "name": "יוגורט  של פעם 3%",
+     "deal": {
+      "text": "2ב22.90יוגורט 400 גר' רמת הגולן",
+      "promo_price": 22.9,
       "min_qty": 2.0,
       "club_only": false
      }
@@ -593,6 +690,148 @@
       "min_qty": 2.0,
       "club_only": false
      }
+    },
+    "victory": {
+     "price": 11.9,
+     "name": "סויה לבישול 250 מל אלפרו",
+     "deal": {
+      "text": "2ב19אלפרו שמנת צמחית/סויה לבישול 250 מ\"ל",
+      "promo_price": 19.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290019790006",
+   "name_he": "שמנת לבישול 10% 250 מ\"ל",
+   "category": "cream",
+   "prices": {
+    "shufersal": {
+     "price": 8.9,
+     "name": "שמנת לבישול 10% 250 מ\"ל",
+     "deal": {
+      "text": "2ב16 שמנת לבישול 10%-15% 250 מ\"ל-ישיר",
+      "promo_price": 16.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 9.5,
+     "name": "שמנת לבישול עמידה",
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290105362339",
+   "name_he": "שמנת לבישול 15% 250 מ\"ל",
+   "category": "cream",
+   "prices": {
+    "shufersal": {
+     "price": 8.6,
+     "name": "שמנת לבישול 15% 250 מ\"ל",
+     "deal": null
+    },
+    "victory": {
+     "price": 8.9,
+     "name": "שמנת לבישול יטבתה 15% שומן",
+     "deal": {
+      "text": "3ב22שמנת לבישול 9%-15% 250 מ\"ל יטבתה",
+      "promo_price": 22.0,
+      "min_qty": 3.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290000522340",
+   "name_he": "שמנת לבישול 15% 250 מ\"ל",
+   "category": "cream",
+   "prices": {
+    "shufersal": {
+     "price": 8.9,
+     "name": "שמנת לבישול 15% 250 מ\"ל",
+     "deal": {
+      "text": "2ב16 שמנת לבישול 10%-15% 250 מ\"ל-ישיר",
+      "promo_price": 16.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 9.5,
+     "name": "שמנת לבישול",
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290019790051",
+   "name_he": "שמנת לבישול 15% 500 מ\"ל",
+   "category": "cream",
+   "prices": {
+    "shufersal": {
+     "price": 17.9,
+     "name": "שמנת לבישול 15% 500 מ\"ל",
+     "deal": {
+      "text": "16.90 שמנת לבישול 10%/15% 500 מ\"ל-ישיר",
+      "promo_price": 16.9,
+      "min_qty": 1.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 14.9,
+     "name": "שמנת עמידה לבישול",
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290106520912",
+   "name_he": "שמנת לבישול 9% 250 מ\"ל",
+   "category": "cream",
+   "prices": {
+    "shufersal": {
+     "price": 8.6,
+     "name": "שמנת לבישול 9% 250 מ\"ל",
+     "deal": null
+    },
+    "victory": {
+     "price": 8.9,
+     "name": "שמנת לבישול יטבתה, 9% שומן",
+     "deal": {
+      "text": "3ב22שמנת לבישול 9%-15% 250 מ\"ל יטבתה",
+      "promo_price": 22.0,
+      "min_qty": 3.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290019790105",
+   "name_he": "שמנת להקצפה 24% 250 מ\"ל",
+   "category": "cream",
+   "prices": {
+    "shufersal": {
+     "price": 7.9,
+     "name": "שמנת להקצפה 24% 250 מ\"ל",
+     "deal": {
+      "text": "2ב15 שמנת להקצפה 24% 250 מ\"ל-ישיר",
+      "promo_price": 15.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 8.5,
+     "name": "שמנת מתוקה להקצפה עמידה",
+     "deal": null
     }
    }
   },
@@ -605,52 +844,11 @@
      "price": 17.9,
      "name": "שמנת 24%ריבת בצל 200ג גד",
      "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290004125721",
-   "name_he": "שמנת בישול15%-שף לבן250מ",
-   "category": "cream",
-   "prices": {
-    "shufersal": {
-     "price": 9.9,
-     "name": "שמנת בישול15%-שף לבן250מ",
+    },
+    "victory": {
+     "price": 18.9,
+     "name": "גבינת שמנת ריבת בצל 200 גר גד",
      "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290019635147",
-   "name_he": "חמאה איטלקית 100 גרם",
-   "category": "butter",
-   "prices": {
-    "shufersal": {
-     "price": 10.9,
-     "name": "חמאה איטלקית 100 גרם",
-     "deal": {
-      "text": "2ב16 חמאה איטלקית 100 גרם-ישיר",
-      "promo_price": 16.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290019635130",
-   "name_he": "חמאה איטלקית מלוחה 100גר",
-   "category": "butter",
-   "prices": {
-    "shufersal": {
-     "price": 10.9,
-     "name": "חמאה איטלקית מלוחה 100גר",
-     "deal": {
-      "text": "2ב16 חמאה איטלקית 100 גרם-ישיר",
-      "promo_price": 16.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
     }
    }
   },
@@ -665,6 +863,16 @@
      "deal": {
       "text": "2ב26 חמאה מבלגיה 200 גרם-ישיר",
       "promo_price": 26.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 14.9,
+     "name": "חמאה  200 גרם",
+     "deal": {
+      "text": "2ב20חמאה 200 גר'",
+      "promo_price": 20.0,
       "min_qty": 2.0,
       "club_only": false
      }
@@ -685,6 +893,16 @@
       "min_qty": 1.0,
       "club_only": false
      }
+    },
+    "victory": {
+     "price": 17.9,
+     "name": "חמאה מפינלנד ללא תוספת מלח 200 גר וילי פ",
+     "deal": {
+      "text": "14.90חמאה מפינלנד עם מלח/ללא תוספת מלח 200 גר וילי פוד",
+      "promo_price": 14.9,
+      "min_qty": 1.0,
+      "club_only": false
+     }
     }
    }
   },
@@ -697,42 +915,126 @@
      "price": 18.9,
      "name": "חמאה 60% אלוויר 200 גרם",
      "deal": null
+    },
+    "victory": {
+     "price": 17.9,
+     "name": "חמאה 60% 200 גר אלוויר",
+     "deal": {
+      "text": "13.90חמאה 200 גר' אלוויר",
+      "promo_price": 13.9,
+      "min_qty": 1.0,
+      "club_only": false
+     }
     }
    }
   },
   {
-   "barcode": "4823077630057",
-   "name_he": "חמאה 82.5% רושן 200 גרם",
+   "barcode": "7290019635130",
+   "name_he": "חמאה איטלקית מלוחה 100גר",
    "category": "butter",
    "prices": {
     "shufersal": {
-     "price": 13.9,
-     "name": "חמאה 82.5% רושן 200 גרם",
+     "price": 10.9,
+     "name": "חמאה איטלקית מלוחה 100גר",
+     "deal": {
+      "text": "2ב16 חמאה איטלקית 100 גרם-ישיר",
+      "promo_price": 16.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 9.0,
+     "name": "חמאה איטלקית מלוחה",
      "deal": null
     }
    }
   },
   {
-   "barcode": "4823077643064",
-   "name_he": "חמאה 82.5% רושן בד\"ץ200ג",
+   "barcode": "7290108507997",
+   "name_he": "חמאה למריחה ללת\"מ 200גרם",
    "category": "butter",
    "prices": {
     "shufersal": {
-     "price": 13.9,
-     "name": "חמאה 82.5% רושן בד\"ץ200ג",
+     "price": 18.1,
+     "name": "חמאה למריחה ללת\"מ 200גרם",
      "deal": null
+    },
+    "victory": {
+     "price": 16.9,
+     "name": "ממרח חמאה",
+     "deal": {
+      "text": "2ב20חמאה 200 גר'",
+      "promo_price": 20.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
     }
    }
   },
   {
-   "barcode": "4820217240114",
-   "name_he": "חמאה FERMA 82.5%גרם 200",
+   "barcode": "7290108503746",
+   "name_he": "חמאה מלוחה 200 גרם ווליו",
    "category": "butter",
    "prices": {
     "shufersal": {
-     "price": 13.9,
-     "name": "חמאה FERMA 82.5%גרם 200",
+     "price": 16.9,
+     "name": "חמאה מלוחה 200 גרם ווליו",
      "deal": null
+    },
+    "victory": {
+     "price": 17.9,
+     "name": "חמאה מלוחה 200 גר וילי פוד",
+     "deal": {
+      "text": "14.90חמאה מפינלנד עם מלח/ללא תוספת מלח 200 גר וילי פוד",
+      "promo_price": 14.9,
+      "min_qty": 1.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "3451790562990",
+   "name_he": "חמאה מלוחה אלוויר 200 גר",
+   "category": "butter",
+   "prices": {
+    "shufersal": {
+     "price": 18.9,
+     "name": "חמאה מלוחה אלוויר 200 גר",
+     "deal": null
+    },
+    "victory": {
+     "price": 17.9,
+     "name": "חמאה מלוחה 60% 200 גר אלוויר",
+     "deal": {
+      "text": "13.90חמאה 200 גר' אלוויר",
+      "promo_price": 13.9,
+      "min_qty": 1.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "3161911366429",
+   "name_he": "חמאה מלוחה רכה 250גרם",
+   "category": "butter",
+   "prices": {
+    "shufersal": {
+     "price": 27.9,
+     "name": "חמאה מלוחה רכה 250גרם",
+     "deal": null
+    },
+    "victory": {
+     "price": 27.9,
+     "name": "חמאה רכה מלוחה 250 גר אלוויר",
+     "deal": {
+      "text": "24.90חמאה רכה אלוויר 250 גר'",
+      "promo_price": 24.9,
+      "min_qty": 1.0,
+      "club_only": false
+     }
     }
    }
   },
@@ -744,6 +1046,11 @@
     "shufersal": {
      "price": 21.9,
      "name": "גבינה צהובה 15% 200ג נעם",
+     "deal": null
+    },
+    "victory": {
+     "price": 22.5,
+     "name": "גבינה צהובה 15%",
      "deal": null
     }
    }
@@ -757,6 +1064,11 @@
      "price": 22.9,
      "name": "גבינה צהובה לייט9% 200גר",
      "deal": null
+    },
+    "victory": {
+     "price": 23.6,
+     "name": "טל העמק, גבינה חצי קשה 9 אחוז",
+     "deal": null
     }
    }
   },
@@ -768,6 +1080,11 @@
     "shufersal": {
      "price": 39.9,
      "name": "גבינה צהובה מגורדת 500גר",
+     "deal": null
+    },
+    "victory": {
+     "price": 42.5,
+     "name": "גבינה צהובה מגורדת",
      "deal": null
     }
    }
@@ -781,6 +1098,11 @@
      "price": 20.9,
      "name": "גבינה צהובה נעם 22% 200ג",
      "deal": null
+    },
+    "victory": {
+     "price": 22.5,
+     "name": "גבינה צהובה 22%",
+     "deal": null
     }
    }
   },
@@ -793,20 +1115,35 @@
      "price": 21.9,
      "name": "גבינה צהובה נעם 9% 200 ג",
      "deal": null
+    },
+    "victory": {
+     "price": 22.5,
+     "name": "גבינה צהובה 9%",
+     "deal": null
     }
    }
   },
   {
-   "barcode": "7290013121776",
-   "name_he": "לחם כפרי ללת\"ס700 גרם",
+   "barcode": "8006837000918",
+   "name_he": "לחם מוראטו לבן 550 גרם",
    "category": "bread",
    "prices": {
     "shufersal": {
-     "price": 23.9,
-     "name": "לחם כפרי ללת\"ס700 גרם",
+     "price": 16.9,
+     "name": "לחם מוראטו לבן 550 גרם",
      "deal": {
-      "text": "25% הנחה לחם כפרי ללת\"ס700 גרם",
-      "promo_price": 17.93,
+      "text": "2ב30 לחם מוראטו 380-600 גרם-ישיר",
+      "promo_price": 30.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 17.1,
+     "name": "לחם מחמצת בסגנון אמריקאי מוראטו",
+     "deal": {
+      "text": "13.90לחם מחמצת בסגנון אמריקאי",
+      "promo_price": 13.9,
       "min_qty": 1.0,
       "club_only": false
      }
@@ -814,16 +1151,156 @@
    }
   },
   {
-   "barcode": "7290013121752",
-   "name_he": "לחם לבן ביתי ללא גלוטן 7",
+   "barcode": "8006837003100",
+   "name_he": "לחם מוראטו סמולינה 550גר",
    "category": "bread",
    "prices": {
     "shufersal": {
-     "price": 23.9,
-     "name": "לחם לבן ביתי ללא גלוטן 7",
+     "price": 16.9,
+     "name": "לחם מוראטו סמולינה 550גר",
      "deal": {
-      "text": "25% הנחה לחם לבן ביתי ללא גלוטן 7",
-      "promo_price": 17.93,
+      "text": "2ב30 לחם מוראטו 380-600 גרם-ישיר",
+      "promo_price": 30.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 17.1,
+     "name": "לחם עם סמולינה מחיטת דורום בסגנון אמריקא",
+     "deal": {
+      "text": "13.90לחם עם סמולינה מחיטת דורות",
+      "promo_price": 13.9,
+      "min_qty": 1.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290018540831",
+   "name_he": "לחם מחמצת ח.מלאה+גרעי500",
+   "category": "bread",
+   "prices": {
+    "shufersal": {
+     "price": 18.9,
+     "name": "לחם מחמצת ח.מלאה+גרעי500",
+     "deal": {
+      "text": "2ב32 לחם מחמצת 500 גרם-ישיר",
+      "promo_price": 32.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 20.9,
+     "name": "ארטיזנל מחמצת חיטה מלאה וגרעינים",
+     "deal": {
+      "text": "16.90ארטיזנל לחם מחמצת 500 גר' אנג'ל",
+      "promo_price": 16.9,
+      "min_qty": 1.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290018540817",
+   "name_he": "לחם מחמצת כוסמין 500 גרם",
+   "category": "bread",
+   "prices": {
+    "shufersal": {
+     "price": 19.9,
+     "name": "לחם מחמצת כוסמין 500 גרם",
+     "deal": {
+      "text": "2ב32 לחם מחמצת 500 גרם-ישיר",
+      "promo_price": 32.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 21.9,
+     "name": "מחמצת כוסמין",
+     "deal": {
+      "text": "16.90ארטיזנל לחם מחמצת 500 גר' אנג'ל",
+      "promo_price": 16.9,
+      "min_qty": 1.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290018540824",
+   "name_he": "לחם מחמצת כפרי 500 גרם",
+   "category": "bread",
+   "prices": {
+    "shufersal": {
+     "price": 18.9,
+     "name": "לחם מחמצת כפרי 500 גרם",
+     "deal": {
+      "text": "2ב32 לחם מחמצת 500 גרם-ישיר",
+      "promo_price": 32.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 20.9,
+     "name": "מחמצת כפרי",
+     "deal": {
+      "text": "16.90ארטיזנל לחם מחמצת 500 גר' אנג'ל",
+      "promo_price": 16.9,
+      "min_qty": 1.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290020216953",
+   "name_he": "לחם פרו 500 גרם",
+   "category": "bread",
+   "prices": {
+    "shufersal": {
+     "price": 21.9,
+     "name": "לחם פרו 500 גרם",
+     "deal": {
+      "text": "2ב32 לחם/פיתות פרו 500 גרם-ישיר",
+      "promo_price": 32.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 22.9,
+     "name": "לחם פרו 500 גר אנג`ל",
+     "deal": {
+      "text": "18.90לחם פרו/פיתות פרו 500 גר` אנג'ל",
+      "promo_price": 18.9,
+      "min_qty": 1.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290018500316",
+   "name_he": "לחם כוסמין לבן 500 גרם",
+   "category": "bread",
+   "prices": {
+    "shufersal": {
+     "price": 19.9,
+     "name": "לחם כוסמין לבן 500 גרם",
+     "deal": null
+    },
+    "victory": {
+     "price": 21.9,
+     "name": "מחמצת כוסמין לבן",
+     "deal": {
+      "text": "16.90ארטיזנל לחם מחמצת 500 גר' אנג'ל",
+      "promo_price": 16.9,
       "min_qty": 1.0,
       "club_only": false
      }
@@ -844,91 +1321,11 @@
       "min_qty": 1.0,
       "club_only": false
      }
-    }
-   }
-  },
-  {
-   "barcode": "8006837000918",
-   "name_he": "לחם מוראטו לבן 550 גרם",
-   "category": "bread",
-   "prices": {
-    "shufersal": {
-     "price": 16.9,
-     "name": "לחם מוראטו לבן 550 גרם",
-     "deal": {
-      "text": "2ב30 לחם מוראטו 380-600 גרם-ישיר",
-      "promo_price": 30.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "8006837003100",
-   "name_he": "לחם מוראטו סמולינה 550גר",
-   "category": "bread",
-   "prices": {
-    "shufersal": {
-     "price": 16.9,
-     "name": "לחם מוראטו סמולינה 550גר",
-     "deal": {
-      "text": "2ב30 לחם מוראטו 380-600 גרם-ישיר",
-      "promo_price": 30.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073612704",
-   "name_he": "לחם מחמצת אגוז צימוק550א",
-   "category": "bread",
-   "prices": {
-    "shufersal": {
-     "price": 20.9,
-     "name": "לחם מחמצת אגוז צימוק550א",
-     "deal": {
-      "text": "17.90 לחם מחמצת-ישיר",
-      "promo_price": 17.9,
-      "min_qty": 1.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290006451484",
-   "name_he": "לחם מחמצת אגוז+צימוק550ג",
-   "category": "bread",
-   "prices": {
-    "shufersal": {
-     "price": 20.9,
-     "name": "לחם מחמצת אגוז+צימוק550ג",
-     "deal": {
-      "text": "17.90 לחם מחמצת-ישיר",
-      "promo_price": 17.9,
-      "min_qty": 1.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290006451934",
-   "name_he": "לחם מחמצת אגוזים 550 גרם",
-   "category": "bread",
-   "prices": {
-    "shufersal": {
-     "price": 20.9,
-     "name": "לחם מחמצת אגוזים 550 גרם",
-     "deal": {
-      "text": "17.90 לחם מחמצת-ישיר",
-      "promo_price": 17.9,
-      "min_qty": 1.0,
-      "club_only": false
-     }
+    },
+    "victory": {
+     "price": 10.9,
+     "name": "לחם לבן ללא גלוטן 500 גר`",
+     "deal": null
     }
    }
   },
@@ -941,239 +1338,45 @@
      "price": 14.9,
      "name": "פיתה פיתה 8*110ג אנגל",
      "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290009401790",
-   "name_he": "פיתה קמח מלא מארז 100*5ג",
-   "category": "pita",
-   "prices": {
-    "shufersal": {
-     "price": 9.0,
-     "name": "פיתה קמח מלא מארז 100*5ג",
+    },
+    "victory": {
+     "price": 14.9,
+     "name": "פיתה פיתה בלדי 8 יח אנג`ל",
      "deal": null
     }
    }
   },
   {
-   "barcode": "7290005082979",
-   "name_he": "חלה דגנים קלועה 500 גרם",
+   "barcode": "7290003268641",
+   "name_he": "חלה \"המיוחדת של עינת\"",
    "category": "challah",
-   "prices": {
-    "shufersal": {
-     "price": 15.5,
-     "name": "חלה דגנים קלועה 500 גרם",
-     "deal": {
-      "text": "2ב28 חלת שופרסל-ישיר",
-      "promo_price": 28.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073567899",
-   "name_he": "חלה דגנים קלועה 500 גרם",
-   "category": "challah",
-   "prices": {
-    "shufersal": {
-     "price": 15.5,
-     "name": "חלה דגנים קלועה 500 גרם",
-     "deal": {
-      "text": "2ב28 חלת שופרסל-ישיר",
-      "promo_price": 28.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290006390752",
-   "name_he": "חלה מתוקה עגולה",
-   "category": "challah",
-   "prices": {
-    "shufersal": {
-     "price": 15.5,
-     "name": "חלה מתוקה עגולה",
-     "deal": {
-      "text": "2ב28 חלת שופרסל-ישיר",
-      "promo_price": 28.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073772620",
-   "name_he": "חלה מתוקה עגולה  א",
-   "category": "challah",
-   "prices": {
-    "shufersal": {
-     "price": 15.5,
-     "name": "חלה מתוקה עגולה  א",
-     "deal": {
-      "text": "2ב28 חלת שופרסל-ישיר",
-      "promo_price": 28.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290001902301",
-   "name_he": "חלה מתוקה קלועה 450 גרם",
-   "category": "challah",
-   "prices": {
-    "shufersal": {
-     "price": 15.5,
-     "name": "חלה מתוקה קלועה 450 גרם",
-     "deal": {
-      "text": "2ב28 חלת שופרסל-ישיר",
-      "promo_price": 28.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290006451729",
-   "name_he": "חלה מתוקה קלועה אפוי450ג",
-   "category": "challah",
-   "prices": {
-    "shufersal": {
-     "price": 15.5,
-     "name": "חלה מתוקה קלועה אפוי450ג",
-     "deal": {
-      "text": "2ב28 חלת שופרסל-ישיר",
-      "promo_price": 28.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290006451392",
-   "name_he": "חלה מתוקה קלועה עם צימוק",
-   "category": "challah",
-   "prices": {
-    "shufersal": {
-     "price": 15.5,
-     "name": "חלה מתוקה קלועה עם צימוק",
-     "deal": {
-      "text": "2ב28 חלת שופרסל-ישיר",
-      "promo_price": 28.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073592471",
-   "name_he": "חלה מתוקה קלועה+צימוק א",
-   "category": "challah",
-   "prices": {
-    "shufersal": {
-     "price": 15.5,
-     "name": "חלה מתוקה קלועה+צימוק א",
-     "deal": {
-      "text": "2ב28 חלת שופרסל-ישיר",
-      "promo_price": 28.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073754879",
-   "name_he": "אורז בסמטי 1 ק\"ג ARNO",
-   "category": "rice",
-   "prices": {
-    "shufersal": {
-     "price": 13.9,
-     "name": "אורז בסמטי 1 ק\"ג ARNO",
-     "deal": {
-      "text": "2ב25 אורז בסמטי 1 ק\"ג -ARNOישיר",
-      "promo_price": 25.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073705253",
-   "name_he": "אורז בסמטי 1 ק\"ג ARNO",
-   "category": "rice",
-   "prices": {
-    "shufersal": {
-     "price": 13.9,
-     "name": "אורז בסמטי 1 ק\"ג ARNO",
-     "deal": {
-      "text": "2ב25 אורז בסמטי 1 ק\"ג -ARNOישיר",
-      "promo_price": 25.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073725930",
-   "name_he": "אורז בסמטי 1 ק\"ג ARNO",
-   "category": "rice",
-   "prices": {
-    "shufersal": {
-     "price": 13.9,
-     "name": "אורז בסמטי 1 ק\"ג ARNO",
-     "deal": {
-      "text": "2ב25 אורז בסמטי 1 ק\"ג -ARNOישיר",
-      "promo_price": 25.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073705260",
-   "name_he": "אורז בסמטי 1 ק\"ג RIZELLE",
-   "category": "rice",
-   "prices": {
-    "shufersal": {
-     "price": 13.9,
-     "name": "אורז בסמטי 1 ק\"ג RIZELLE",
-     "deal": {
-      "text": "2ב25 אורז בסמטי 1 ק\"ג -RIZELLEישיר",
-      "promo_price": 25.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073748830",
-   "name_he": "אורז בסמטי בצנצנת1ק ריזל",
-   "category": "rice",
    "prices": {
     "shufersal": {
      "price": 15.9,
-     "name": "אורז בסמטי בצנצנת1ק ריזל",
-     "deal": {
-      "text": "2ב25 אורז בסמטי בצנצנת1ק ריזל-ישיר",
-      "promo_price": 25.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
+     "name": "חלה \"המיוחדת של עינת\"",
+     "deal": null
+    },
+    "victory": {
+     "price": 12.9,
+     "name": "חלה מתוקה מיוחדת",
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290000497136",
+   "name_he": "חלה פרוסה 500גר ארוז*231",
+   "category": "challah",
+   "prices": {
+    "shufersal": {
+     "price": 11.9,
+     "name": "חלה פרוסה 500גר ארוז*231",
+     "deal": null
+    },
+    "victory": {
+     "price": 10.9,
+     "name": "חלה פרוסה",
+     "deal": null
     }
    }
   },
@@ -1188,6 +1391,16 @@
      "deal": {
       "text": "19.90 אורז בסמטי טילדה 1 ק\"ג-ישיר",
       "promo_price": 19.9,
+      "min_qty": 1.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 19.9,
+     "name": "אורז בסמטי טילדה",
+     "deal": {
+      "text": "14.90אורז בסמטי טילדה 1 קג'",
+      "promo_price": 14.9,
       "min_qty": 1.0,
       "club_only": false
      }
@@ -1208,20 +1421,40 @@
       "min_qty": 2.0,
       "club_only": false
      }
+    },
+    "victory": {
+     "price": 14.9,
+     "name": "אורז ועדשים עם טונה 160 גר` עץ הזית",
+     "deal": {
+      "text": "12.90טונה ארוחות עם שמן זית 160 גר' עץ הזית",
+      "promo_price": 12.9,
+      "min_qty": 1.0,
+      "club_only": false
+     }
     }
    }
   },
   {
-   "barcode": "7296073725923",
-   "name_he": "אורז יסמין 1 ק\"ג RIZELLE",
+   "barcode": "7290000211169",
+   "name_he": "אורז תאילנדי סוגת 1 ק\"ג",
    "category": "rice",
    "prices": {
     "shufersal": {
-     "price": 10.9,
-     "name": "אורז יסמין 1 ק\"ג RIZELLE",
+     "price": 7.9,
+     "name": "אורז תאילנדי סוגת 1 ק\"ג",
      "deal": {
-      "text": "2ב20 אורז יסמין 1 ק\"ג -RIZELLEישיר",
-      "promo_price": 20.0,
+      "text": "2ב12 אורז תאילנדי סוגת 1 ק\"ג-ישיר",
+      "promo_price": 12.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 8.9,
+     "name": "אורז תאילנדי",
+     "deal": {
+      "text": "2ב12אורז תאילנדי 1 קג' סוגת",
+      "promo_price": 12.0,
       "min_qty": 2.0,
       "club_only": false
      }
@@ -1229,36 +1462,97 @@
    }
   },
   {
-   "barcode": "7296073707349",
-   "name_he": "פסטה אלבו 500ג MANTINI",
-   "category": "pasta",
+   "barcode": "7290113196414",
+   "name_he": "אורז בסמטי 1 ק\"ג",
+   "category": "rice",
    "prices": {
     "shufersal": {
-     "price": 5.9,
-     "name": "פסטה אלבו 500ג MANTINI",
+     "price": 11.9,
+     "name": "אורז בסמטי 1 ק\"ג",
+     "deal": null
+    },
+    "victory": {
+     "price": 12.9,
+     "name": "אורז 1 ק\"ג שקדיה",
      "deal": {
-      "text": "5ב20 פסטות 500 גרם -MANTINIישיר",
-      "promo_price": 20.0,
-      "min_qty": 5.0,
+      "text": "9.90אורז בסמטי 1 קג' שקדיה",
+      "promo_price": 9.9,
+      "min_qty": 1.0,
       "club_only": false
      }
     }
    }
   },
   {
-   "barcode": "7296073153337",
-   "name_he": "פסטה בוקאטיני500ג מוריני",
-   "category": "pasta",
+   "barcode": "7290100700396",
+   "name_he": "אורז יסמין קלאסי 1ק סוגת",
+   "category": "rice",
    "prices": {
     "shufersal": {
-     "price": 7.9,
-     "name": "פסטה בוקאטיני500ג מוריני",
+     "price": 12.9,
+     "name": "אורז יסמין קלאסי 1ק סוגת",
+     "deal": null
+    },
+    "victory": {
+     "price": 13.9,
+     "name": "אורז יסמין 1 קג סוגת",
      "deal": {
-      "text": "3ב15 פסטה 500 גרם -MORINIישיר",
-      "promo_price": 15.0,
-      "min_qty": 3.0,
+      "text": "2ב22אורז 1 קג' יסמין סוגת",
+      "promo_price": 22.0,
+      "min_qty": 2.0,
       "club_only": false
      }
+    }
+   }
+  },
+  {
+   "barcode": "8901537024014",
+   "name_he": "אורז בסמטי דאווט 1 ק\"ג",
+   "category": "rice",
+   "prices": {
+    "shufersal": {
+     "price": 14.9,
+     "name": "אורז בסמטי דאווט 1 ק\"ג",
+     "deal": null
+    },
+    "victory": {
+     "price": 14.9,
+     "name": "אורז בסמטי 1 DAAWAT קג",
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "8901537076679",
+   "name_he": "אורז בסמטי חום מלא 1 ק\"ג",
+   "category": "rice",
+   "prices": {
+    "shufersal": {
+     "price": 16.9,
+     "name": "אורז בסמטי חום מלא 1 ק\"ג",
+     "deal": null
+    },
+    "victory": {
+     "price": 14.9,
+     "name": "אורז בסמטי חום מלא",
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290003643004",
+   "name_he": "אורז בסמטי קלאסי1ק סוגת",
+   "category": "rice",
+   "prices": {
+    "shufersal": {
+     "price": 15.9,
+     "name": "אורז בסמטי קלאסי1ק סוגת",
+     "deal": null
+    },
+    "victory": {
+     "price": 14.9,
+     "name": "אורז בסמטי קלאסי 1 קג סוגת",
+     "deal": null
     }
    }
   },
@@ -1275,6 +1569,16 @@
       "promo_price": 15.0,
       "min_qty": 2.0,
       "club_only": false
+     }
+    },
+    "victory": {
+     "price": 8.5,
+     "name": "ברילה גירנדולה 500גרם",
+     "deal": {
+      "text": "4.90 פסטה/ספגטי ברילה -  מקס ויקטורי",
+      "promo_price": 4.9,
+      "min_qty": 1.0,
+      "club_only": true
      }
     }
    }
@@ -1293,6 +1597,16 @@
       "min_qty": 2.0,
       "club_only": false
      }
+    },
+    "victory": {
+     "price": 8.5,
+     "name": "ברילה טורטליוני 500 גרם",
+     "deal": {
+      "text": "4.90 פסטה/ספגטי ברילה -  מקס ויקטורי",
+      "promo_price": 4.9,
+      "min_qty": 1.0,
+      "club_only": true
+     }
     }
    }
   },
@@ -1310,22 +1624,15 @@
       "min_qty": 2.0,
       "club_only": false
      }
-    }
-   }
-  },
-  {
-   "barcode": "7296073053750",
-   "name_he": "פסטה לומקה ריגטה 500 גרם",
-   "category": "pasta",
-   "prices": {
-    "shufersal": {
-     "price": 7.9,
-     "name": "פסטה לומקה ריגטה 500 גרם",
+    },
+    "victory": {
+     "price": 8.5,
+     "name": "ברילה פסטה לבבות 400 גרם",
      "deal": {
-      "text": "3ב15 פסטה 500 גרם -MORINIישיר",
-      "promo_price": 15.0,
-      "min_qty": 3.0,
-      "club_only": false
+      "text": "4.90 פסטה/ספגטי ברילה -  מקס ויקטורי",
+      "promo_price": 4.9,
+      "min_qty": 1.0,
+      "club_only": true
      }
     }
    }
@@ -1344,73 +1651,123 @@
       "min_qty": 3.0,
       "club_only": false
      }
+    },
+    "victory": {
+     "price": 7.9,
+     "name": "פסטה דורום לינגוויני",
+     "deal": {
+      "text": "3ב20פסטה איטלקית 500 גר'",
+      "promo_price": 20.0,
+      "min_qty": 3.0,
+      "club_only": false
+     }
     }
    }
   },
   {
-   "barcode": "7296073229674",
-   "name_he": "פסטה לינגוויני מוריני",
+   "barcode": "7290000060781",
+   "name_he": "פסטה מסולסלים 500גרם אסם",
+   "category": "pasta",
+   "prices": {
+    "shufersal": {
+     "price": 6.5,
+     "name": "פסטה מסולסלים 500גרם אסם",
+     "deal": {
+      "text": "4ב22 פסטה 350-500גרם, ללא פרפקטו/הכ-ישיר",
+      "promo_price": 22.0,
+      "min_qty": 4.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 6.9,
+     "name": "פסטה אסם מסולסלים",
+     "deal": {
+      "text": "3ב16.90פסטה/ספגטי 400-500 גר' אסם",
+      "promo_price": 16.9,
+      "min_qty": 3.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290000060217",
+   "name_he": "פסטה מקרוני 7 500 גרם",
+   "category": "pasta",
+   "prices": {
+    "shufersal": {
+     "price": 6.5,
+     "name": "פסטה מקרוני 7 500 גרם",
+     "deal": {
+      "text": "4ב22 פסטה 350-500גרם, ללא פרפקטו/הכ-ישיר",
+      "promo_price": 22.0,
+      "min_qty": 4.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 6.9,
+     "name": "פסטה אסם מקרוני",
+     "deal": {
+      "text": "3ב16.90פסטה/ספגטי 400-500 גר' אסם",
+      "promo_price": 16.9,
+      "min_qty": 3.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290000060880",
+   "name_he": "פסטה ספגטי מס 8 אסם 500ג",
+   "category": "pasta",
+   "prices": {
+    "shufersal": {
+     "price": 6.5,
+     "name": "פסטה ספגטי מס 8 אסם 500ג",
+     "deal": {
+      "text": "4ב22 פסטה 350-500גרם, ללא פרפקטו/הכ-ישיר",
+      "promo_price": 22.0,
+      "min_qty": 4.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 6.9,
+     "name": "פסטה אסם ספגטי 8",
+     "deal": {
+      "text": "3ב16.90פסטה/ספגטי 400-500 גר' אסם",
+      "promo_price": 16.9,
+      "min_qty": 3.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "8076802085981",
+   "name_he": "פסטה פוזילי 500גרם ברילה",
    "category": "pasta",
    "prices": {
     "shufersal": {
      "price": 7.9,
-     "name": "פסטה לינגוויני מוריני",
+     "name": "פסטה פוזילי 500גרם ברילה",
      "deal": {
-      "text": "3ב15 פסטה 500 גרם -MORINIישיר",
+      "text": "2ב15 פסטה 500ג ללא טריקולור/לזניה/ח-ישיר",
       "promo_price": 15.0,
-      "min_qty": 3.0,
+      "min_qty": 2.0,
       "club_only": false
      }
-    }
-   }
-  },
-  {
-   "barcode": "8410179020327",
-   "name_he": "ספגטי 500 גרם BORGES",
-   "category": "spaghetti",
-   "prices": {
-    "shufersal": {
-     "price": 7.9,
-     "name": "ספגטי 500 גרם BORGES",
+    },
+    "victory": {
+     "price": 8.5,
+     "name": "ברילה פוזילי חדש 500 גרם",
      "deal": {
-      "text": "3ב20 פסטה 500 גרם -BORGESישיר",
-      "promo_price": 20.0,
-      "min_qty": 3.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073707356",
-   "name_he": "ספגטי 500 גרם MANTINI",
-   "category": "spaghetti",
-   "prices": {
-    "shufersal": {
-     "price": 5.9,
-     "name": "ספגטי 500 גרם MANTINI",
-     "deal": {
-      "text": "5ב20 פסטות 500 גרם -MANTINIישיר",
-      "promo_price": 20.0,
-      "min_qty": 5.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290017325774",
-   "name_he": "ספגטי אורגני מכוסמין400ג",
-   "category": "spaghetti",
-   "prices": {
-    "shufersal": {
-     "price": 19.9,
-     "name": "ספגטי אורגני מכוסמין400ג",
-     "deal": {
-      "text": "16.90 ספגטי/פסטה אורגני כוסמין הרדו-ישיר",
-      "promo_price": 16.9,
+      "text": "4.90 פסטה/ספגטי ברילה -  מקס ויקטורי",
+      "promo_price": 4.9,
       "min_qty": 1.0,
-      "club_only": false
+      "club_only": true
      }
     }
    }
@@ -1427,6 +1784,119 @@
       "text": "2ב15 פסטה 500ג ללא טריקולור/לזניה/ח-ישיר",
       "promo_price": 15.0,
       "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 8.5,
+     "name": "ברילה בוקטיני מס9 500 גרם",
+     "deal": {
+      "text": "4.90 פסטה/ספגטי ברילה -  מקס ויקטורי",
+      "promo_price": 4.9,
+      "min_qty": 1.0,
+      "club_only": true
+     }
+    }
+   }
+  },
+  {
+   "barcode": "8076800195019",
+   "name_he": "ספגטי מס 1 קפליני500גרם",
+   "category": "spaghetti",
+   "prices": {
+    "shufersal": {
+     "price": 7.9,
+     "name": "ספגטי מס 1 קפליני500גרם",
+     "deal": {
+      "text": "2ב15 פסטה 500ג ללא טריקולור/לזניה/ח-ישיר",
+      "promo_price": 15.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 8.5,
+     "name": "ברילה ספגטי מס 1 קפליני 500 ג'",
+     "deal": {
+      "text": "4.90 פסטה/ספגטי ברילה -  מקס ויקטורי",
+      "promo_price": 4.9,
+      "min_qty": 1.0,
+      "club_only": true
+     }
+    }
+   }
+  },
+  {
+   "barcode": "8076800195057",
+   "name_he": "ספגטי מס 5 ברילה500גר",
+   "category": "spaghetti",
+   "prices": {
+    "shufersal": {
+     "price": 7.9,
+     "name": "ספגטי מס 5 ברילה500גר",
+     "deal": {
+      "text": "2ב15 פסטה 500ג ללא טריקולור/לזניה/ח-ישיר",
+      "promo_price": 15.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 8.5,
+     "name": "ברילה ספגטי מס 5 500 ג'",
+     "deal": {
+      "text": "4.90 פסטה/ספגטי ברילה -  מקס ויקטורי",
+      "promo_price": 4.9,
+      "min_qty": 1.0,
+      "club_only": true
+     }
+    }
+   }
+  },
+  {
+   "barcode": "8076808150072",
+   "name_he": "ספגטי מס 7 500 גרם",
+   "category": "spaghetti",
+   "prices": {
+    "shufersal": {
+     "price": 7.9,
+     "name": "ספגטי מס 7 500 גרם",
+     "deal": {
+      "text": "2ב15 פסטה 500ג ללא טריקולור/לזניה/ח-ישיר",
+      "promo_price": 15.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 8.5,
+     "name": "ברילה ספגטוני מס 7 500 גרם",
+     "deal": {
+      "text": "4.90 פסטה/ספגטי ברילה -  מקס ויקטורי",
+      "promo_price": 4.9,
+      "min_qty": 1.0,
+      "club_only": true
+     }
+    }
+   }
+  },
+  {
+   "barcode": "8008912010034",
+   "name_he": "ספגטי 500 גרם",
+   "category": "spaghetti",
+   "prices": {
+    "shufersal": {
+     "price": 8.9,
+     "name": "ספגטי 500 גרם",
+     "deal": null
+    },
+    "victory": {
+     "price": 8.9,
+     "name": "ספגטי מספר 3",
+     "deal": {
+      "text": "3ב18פסטה/ספגטי 500 גר' ליגורי",
+      "promo_price": 18.0,
+      "min_qty": 3.0,
       "club_only": false
      }
     }
@@ -1446,125 +1916,28 @@
       "min_qty": 1.0,
       "club_only": false
      }
-    }
-   }
-  },
-  {
-   "barcode": "7296073630890",
-   "name_he": "ספגטי ללא גלוטן 400 גרם",
-   "category": "spaghetti",
-   "prices": {
-    "shufersal": {
-     "price": 13.5,
-     "name": "ספגטי ללא גלוטן 400 גרם",
-     "deal": {
-      "text": "2ב18 ספגטי ללא גלוטן 400 גרם-ישיר",
-      "promo_price": 18.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "8076800195019",
-   "name_he": "ספגטי מס 1 קפליני500גרם",
-   "category": "spaghetti",
-   "prices": {
-    "shufersal": {
-     "price": 7.9,
-     "name": "ספגטי מס 1 קפליני500גרם",
-     "deal": {
-      "text": "2ב15 פסטה 500ג ללא טריקולור/לזניה/ח-ישיר",
-      "promo_price": 15.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "8076800195057",
-   "name_he": "ספגטי מס 5 ברילה500גר",
-   "category": "spaghetti",
-   "prices": {
-    "shufersal": {
-     "price": 7.9,
-     "name": "ספגטי מס 5 ברילה500גר",
-     "deal": {
-      "text": "2ב15 פסטה 500ג ללא טריקולור/לזניה/ח-ישיר",
-      "promo_price": 15.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7297488098183",
-   "name_he": "קמח אורז ללא גלוטן 500 ג",
-   "category": "flour",
-   "prices": {
-    "shufersal": {
-     "price": 12.9,
-     "name": "קמח אורז ללא גלוטן 500 ג",
-     "deal": {
-      "text": "25% הנחה קמח אורז ללא גלוטן 500 ג",
-      "promo_price": 9.68,
-      "min_qty": 1.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7297488098152",
-   "name_he": "קמח חומוס ללא גלוטן500גר",
-   "category": "flour",
-   "prices": {
-    "shufersal": {
+    },
+    "victory": {
      "price": 18.9,
-     "name": "קמח חומוס ללא גלוטן500גר",
-     "deal": {
-      "text": "25% הנחה קמח חומוס ללא גלוטן500גר",
-      "promo_price": 14.18,
-      "min_qty": 1.0,
-      "club_only": false
-     }
+     "name": "ברילה ספגטי ללא גלוטן 400 גר",
+     "deal": null
     }
    }
   },
   {
-   "barcode": "7296073021568",
-   "name_he": "קמח חיטה לבן בהיר 1 ק\"ג",
-   "category": "flour",
+   "barcode": "8076809529419",
+   "name_he": "ספגטי מחיטה מלאה 500 גרם",
+   "category": "spaghetti",
    "prices": {
     "shufersal": {
-     "price": 4.7,
-     "name": "קמח חיטה לבן בהיר 1 ק\"ג",
-     "deal": {
-      "text": "3ב12 קמח חיטה לבן בהיר 1 ק\"ג-ישיר",
-      "promo_price": 12.0,
-      "min_qty": 3.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073472797",
-   "name_he": "קמח חיטה לבן מנופה 1 ק\"ג",
-   "category": "flour",
-   "prices": {
-    "shufersal": {
-     "price": 7.4,
-     "name": "קמח חיטה לבן מנופה 1 ק\"ג",
-     "deal": {
-      "text": "2ב12 קמח חיטה לבן מנופה 1 ק\"ג-ישיר",
-      "promo_price": 12.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
+     "price": 16.9,
+     "name": "ספגטי מחיטה מלאה 500 גרם",
+     "deal": null
+    },
+    "victory": {
+     "price": 16.9,
+     "name": "פסטה ספגטי חיטה מלאה",
+     "deal": null
     }
    }
   },
@@ -1582,20 +1955,13 @@
       "min_qty": 2.0,
       "club_only": false
      }
-    }
-   }
-  },
-  {
-   "barcode": "7296073472841",
-   "name_he": "קמח חיטה מלא מנופה 1 ק\"ג",
-   "category": "flour",
-   "prices": {
-    "shufersal": {
-     "price": 9.4,
-     "name": "קמח חיטה מלא מנופה 1 ק\"ג",
+    },
+    "victory": {
+     "price": 9.9,
+     "name": "קמח מנופה",
      "deal": {
-      "text": "2ב16 קמח חיטה מלא מנופה 1 ק\"ג-ישיר",
-      "promo_price": 16.0,
+      "text": "2ב15קמח חיטה לבן מנופה 1 קג' PIVETTI",
+      "promo_price": 15.0,
       "min_qty": 2.0,
       "club_only": false
      }
@@ -1616,6 +1982,87 @@
       "min_qty": 2.0,
       "club_only": false
      }
+    },
+    "victory": {
+     "price": 12.9,
+     "name": "קמח מנופה לחלה",
+     "deal": {
+      "text": "2ב18קמח חיטה לחלה מנופה 1 קג' PIVETTI",
+      "promo_price": 18.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290016146004",
+   "name_he": "קמח שקד קלוף 300 גר",
+   "category": "flour",
+   "prices": {
+    "shufersal": {
+     "price": 28.9,
+     "name": "קמח שקד קלוף 300 גר",
+     "deal": {
+      "text": "25.90 קמח שקד קלוף 300 גר-ישיר",
+      "promo_price": 25.9,
+      "min_qty": 1.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 27.9,
+     "name": "קמח שקד מולבן 300 גר שקד תבור",
+     "deal": {
+      "text": "24.90קמח שקד מולבן 300 גר' שקד תבור",
+      "promo_price": 24.9,
+      "min_qty": 1.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7297488098183",
+   "name_he": "קמח אורז ללא גלוטן 500 ג",
+   "category": "flour",
+   "prices": {
+    "shufersal": {
+     "price": 12.9,
+     "name": "קמח אורז ללא גלוטן 500 ג",
+     "deal": {
+      "text": "25% הנחה קמח אורז ללא גלוטן 500 ג",
+      "promo_price": 9.68,
+      "min_qty": 1.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 12.9,
+     "name": "קמח אורז ללא גלוטן דוכן גן שמואל 500 גר",
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7297488098152",
+   "name_he": "קמח חומוס ללא גלוטן500גר",
+   "category": "flour",
+   "prices": {
+    "shufersal": {
+     "price": 18.9,
+     "name": "קמח חומוס ללא גלוטן500גר",
+     "deal": {
+      "text": "25% הנחה קמח חומוס ללא גלוטן500גר",
+      "promo_price": 14.18,
+      "min_qty": 1.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 16.9,
+     "name": "קמח חומוס ללא גלוטן דגש 500 גר נטורפוד",
+     "deal": null
     }
    }
   },
@@ -1633,72 +2080,119 @@
       "min_qty": 2.0,
       "club_only": false
      }
+    },
+    "victory": {
+     "price": 12.9,
+     "name": "קמח מנופה לעוגה",
+     "deal": null
     }
    }
   },
   {
-   "barcode": "9012501004730",
-   "name_he": "סוכר 1 ק\"ג",
-   "category": "sugar",
+   "barcode": "8033020444549",
+   "name_he": "קמח חיטה תופח מנופה 1 קג",
+   "category": "flour",
    "prices": {
     "shufersal": {
-     "price": 4.9,
-     "name": "סוכר 1 ק\"ג",
+     "price": 12.9,
+     "name": "קמח חיטה תופח מנופה 1 קג",
      "deal": {
-      "text": "3ב10 סוכר לבן 1 ק\"ג-ישיר",
-      "promo_price": 10.0,
-      "min_qty": 3.0,
+      "text": "2ב16 קמח חיטה מנופה תופח/חלה/עוגה -1ישיר",
+      "promo_price": 16.0,
+      "min_qty": 2.0,
       "club_only": false
      }
+    },
+    "victory": {
+     "price": 12.9,
+     "name": "קמח  תופח מנופה",
+     "deal": null
     }
    }
   },
   {
-   "barcode": "7296073362951",
-   "name_he": "סוכר וניל 10*10ג מאפית",
+   "barcode": "7290018515600",
+   "name_he": "קמח טמפורה לל\"ג 500 גר",
+   "category": "flour",
+   "prices": {
+    "shufersal": {
+     "price": 22.9,
+     "name": "קמח טמפורה לל\"ג 500 גר",
+     "deal": {
+      "text": "25% הנחה קמח טמפורה לל\"ג 500 גר",
+      "promo_price": 17.18,
+      "min_qty": 1.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 20.9,
+     "name": "טמפורה",
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290002319023",
+   "name_he": "סוכר וניל 10*10 גרם",
    "category": "sugar",
    "prices": {
     "shufersal": {
      "price": 3.0,
-     "name": "סוכר וניל 10*10ג מאפית",
+     "name": "סוכר וניל 10*10 גרם",
+     "deal": null
+    },
+    "victory": {
+     "price": 3.0,
+     "name": "סוכר וניל עשיריות",
      "deal": {
-      "text": "4ב10.90 סוכר וניל/אבקת סוכר/אפיה -10ישיר",
-      "promo_price": 10.9,
-      "min_qty": 4.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073006176",
-   "name_he": "סוכר לבן 1 ק\"ג שופרסל",
-   "category": "sugar",
-   "prices": {
-    "shufersal": {
-     "price": 4.9,
-     "name": "סוכר לבן 1 ק\"ג שופרסל",
-     "deal": {
-      "text": "3ב10 סוכר לבן 1 ק\"ג-ישיר",
+      "text": "6ב10 א.אפייה/א.סוכר/סוכר וניל מיה",
       "promo_price": 10.0,
-      "min_qty": 3.0,
+      "min_qty": 6.0,
       "club_only": false
      }
     }
    }
   },
   {
-   "barcode": "7296073218234",
-   "name_he": "סוכר קנה גולמי אורגני 1ק",
+   "barcode": "4823077624261",
+   "name_he": "סוכר.גלי פירות יער 200ג",
    "category": "sugar",
    "prices": {
     "shufersal": {
-     "price": 12.9,
-     "name": "סוכר קנה גולמי אורגני 1ק",
+     "price": 9.9,
+     "name": "סוכר.גלי פירות יער 200ג",
+     "deal": null
+    },
+    "victory": {
+     "price": 9.9,
+     "name": "ממתקי סוכריות ג'לי בטעם פירות יער רושן BONNY FRUIT",
      "deal": {
-      "text": "11.90 סוכר קנה גולמי אורגני 1ק-ישיר",
-      "promo_price": 11.9,
-      "min_qty": 1.0,
+      "text": "2ב15סוכריות ג'לי בוני פרוט 200 גר'",
+      "promo_price": 15.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "4823077624223",
+   "name_he": "סוכר.גלי פירות קיץ200ג",
+   "category": "sugar",
+   "prices": {
+    "shufersal": {
+     "price": 9.9,
+     "name": "סוכר.גלי פירות קיץ200ג",
+     "deal": null
+    },
+    "victory": {
+     "price": 9.9,
+     "name": "ממתקי סוכריות ג'ילי \"בוני פרוט\" בטעם פירות 200 גר",
+     "deal": {
+      "text": "2ב15סוכריות ג'לי בוני פרוט 200 גר'",
+      "promo_price": 15.0,
+      "min_qty": 2.0,
       "club_only": false
      }
     }
@@ -1713,29 +2207,10 @@
      "price": 15.9,
      "name": "סוכר גולדן קלאסי 1ק סוגת",
      "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7296073754312",
-   "name_he": "סוכר דמררה צנצנת1ק מאפית",
-   "category": "sugar",
-   "prices": {
-    "shufersal": {
-     "price": 13.9,
-     "name": "סוכר דמררה צנצנת1ק מאפית",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290002319023",
-   "name_he": "סוכר וניל 10*10 גרם",
-   "category": "sugar",
-   "prices": {
-    "shufersal": {
-     "price": 3.0,
-     "name": "סוכר וניל 10*10 גרם",
+    },
+    "victory": {
+     "price": 15.9,
+     "name": "סוכר גולדן קלאסי",
      "deal": null
     }
    }
@@ -1748,6 +2223,45 @@
     "shufersal": {
      "price": 15.5,
      "name": "סוכר חום 1 קג",
+     "deal": null
+    },
+    "victory": {
+     "price": 16.9,
+     "name": "סוכר חום שקית 1 קג",
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290003643387",
+   "name_he": "סוכר לבן צנצנת 1ק סוגת",
+   "category": "sugar",
+   "prices": {
+    "shufersal": {
+     "price": 12.9,
+     "name": "סוכר לבן צנצנת 1ק סוגת",
+     "deal": null
+    },
+    "victory": {
+     "price": 12.9,
+     "name": "סוכר לבן בצנצנת 1 קג סוגת",
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290018571798",
+   "name_he": "סוכר.ג'לי שמחות 2 צבעים",
+   "category": "sugar",
+   "prices": {
+    "shufersal": {
+     "price": 18.9,
+     "name": "סוכר.ג'לי שמחות 2 צבעים",
+     "deal": null
+    },
+    "victory": {
+     "price": 20.9,
+     "name": "ג'לי שמחות שני צבעים",
      "deal": null
     }
    }
@@ -1766,6 +2280,11 @@
       "min_qty": 1.0,
       "club_only": false
      }
+    },
+    "victory": {
+     "price": 18.9,
+     "name": "מלח ההימלאיה דק בצנצנת 1 קג סוגת",
+     "deal": null
     }
    }
   },
@@ -1783,30 +2302,33 @@
       "min_qty": 1.0,
       "club_only": false
      }
-    }
-   }
-  },
-  {
-   "barcode": "7297046710045",
-   "name_he": "מלח אמבט לכף הרגל 600מל",
-   "category": "salt",
-   "prices": {
-    "shufersal": {
-     "price": 25.5,
-     "name": "מלח אמבט לכף הרגל 600מל",
+    },
+    "victory": {
+     "price": 17.9,
+     "name": "מלח ההימלאיה גס בצנצנת 1 קג סוגת",
      "deal": null
     }
    }
   },
   {
-   "barcode": "7296073151548",
-   "name_he": "מלח בישול גס שופרסל 1 קג",
+   "barcode": "7290015324083",
+   "name_he": "מלח לימון בשקית 80 גרם",
    "category": "salt",
    "prices": {
     "shufersal": {
-     "price": 2.09,
-     "name": "מלח בישול גס שופרסל 1 קג",
+     "price": 6.9,
+     "name": "מלח לימון בשקית 80 גרם",
      "deal": null
+    },
+    "victory": {
+     "price": 7.5,
+     "name": "שקית 80 גרם מלח לימון",
+     "deal": {
+      "text": "2ב10 תבלינים בשקית  טעם וריח",
+      "promo_price": 10.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
     }
    }
   },
@@ -1818,6 +2340,11 @@
     "shufersal": {
      "price": 18.9,
      "name": "מלח הארץ אטלנטי צנצנת800",
+     "deal": null
+    },
+    "victory": {
+     "price": 19.9,
+     "name": "מלח אטלנטי בצנצנת 800 גר מלח הארץ סוגת",
      "deal": null
     }
    }
@@ -1831,6 +2358,11 @@
      "price": 7.9,
      "name": "מלח הארץ גס צנצנת 1 ק\"ג",
      "deal": null
+    },
+    "victory": {
+     "price": 8.5,
+     "name": "מלח גס מלח הארץ 1 קג סוגת",
+     "deal": null
     }
    }
   },
@@ -1842,6 +2374,11 @@
     "shufersal": {
      "price": 11.9,
      "name": "מלח הארץ הימלאיה דק 250ג",
+     "deal": null
+    },
+    "victory": {
+     "price": 12.9,
+     "name": "מלח הימלאיה דק מלחייה 250 גר סוגת",
      "deal": null
     }
    }
@@ -1855,193 +2392,28 @@
      "price": 7.9,
      "name": "מלח הארץ עדין בצנצנת 1קג",
      "deal": null
+    },
+    "victory": {
+     "price": 8.5,
+     "name": "מלח עדין מלח הארץ 1 קג סוגת",
+     "deal": null
     }
    }
   },
   {
-   "barcode": "8410179100944",
-   "name_he": "שמן זית אוחיבלנקה 750מ",
-   "category": "olive oil",
+   "barcode": "7290019937104",
+   "name_he": "מלח הימלאיה דק 500 גרם",
+   "category": "salt",
    "prices": {
     "shufersal": {
-     "price": 39.9,
-     "name": "שמן זית אוחיבלנקה 750מ",
-     "deal": {
-      "text": "2ב70 שמן זית בורחס/פיקאול/אוחיבלאנק-ישיר",
-      "promo_price": 70.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073703792",
-   "name_he": "שמן זית אורגני 750 מ\"ל",
-   "category": "olive oil",
-   "prices": {
-    "shufersal": {
-     "price": 49.9,
-     "name": "שמן זית אורגני 750 מ\"ל",
-     "deal": {
-      "text": "32.90 שמן זית אורגני 750 מ\"ל-ישיר",
-      "promo_price": 32.9,
-      "min_qty": 1.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "8410179100340",
-   "name_he": "שמן זית ארבקינה750 בורחס",
-   "category": "olive oil",
-   "prices": {
-    "shufersal": {
-     "price": 39.9,
-     "name": "שמן זית ארבקינה750 בורחס",
-     "deal": {
-      "text": "2ב70 שמן זית בורחס/פיקאול/אוחיבלאנק-ישיר",
-      "promo_price": 70.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073746485",
-   "name_he": "שמן זית כתית 3ל נריה",
-   "category": "olive oil",
-   "prices": {
-    "shufersal": {
-     "price": 129.9,
-     "name": "שמן זית כתית 3ל נריה",
-     "deal": {
-      "text": "99.90 שמן זית כתית 3ל נריה-ישיר",
-      "promo_price": 99.9,
-      "min_qty": 1.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073693284",
-   "name_he": "שמן זית כתית 750 MATTEO",
-   "category": "olive oil",
-   "prices": {
-    "shufersal": {
-     "price": 39.9,
-     "name": "שמן זית כתית 750 MATTEO",
-     "deal": {
-      "text": "2ב55 שמן זית כתית MATTEO- 750ישיר",
-      "promo_price": 55.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073730965",
-   "name_he": "שמן זית כתית XO מטאו500מ",
-   "category": "olive oil",
-   "prices": {
-    "shufersal": {
-     "price": 49.9,
-     "name": "שמן זית כתית XO מטאו500מ",
-     "deal": {
-      "text": "29.90 שמן זית כתית XO מטאו500מ-ישיר",
-      "promo_price": 29.9,
-      "min_qty": 1.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073703785",
-   "name_he": "שמן זית כתית נריה 750מ\"ל",
-   "category": "olive oil",
-   "prices": {
-    "shufersal": {
-     "price": 39.9,
-     "name": "שמן זית כתית נריה 750מ\"ל",
-     "deal": {
-      "text": "2ב55 שמן זית כתית נריה 750מ\"ל-ישיר",
-      "promo_price": 55.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "8410179100043",
-   "name_he": "שמן זית כתית750מ BORGES",
-   "category": "olive oil",
-   "prices": {
-    "shufersal": {
-     "price": 39.9,
-     "name": "שמן זית כתית750מ BORGES",
-     "deal": {
-      "text": "2ב70 שמן זית בורחס/פיקאול/אוחיבלאנק-ישיר",
-      "promo_price": 70.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "8410179014821",
-   "name_he": "שמן קנולה + E ויטמין 1ל",
-   "category": "canola oil",
-   "prices": {
-    "shufersal": {
-     "price": 14.9,
-     "name": "שמן קנולה + E ויטמין 1ל",
-     "deal": {
-      "text": "2ב25 שמן בורחס מועשר 1 ליטר-ישיר",
-      "promo_price": 25.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "8410179010809",
-   "name_he": "שמן קנולה בורחס 1 ליטר",
-   "category": "canola oil",
-   "prices": {
-    "shufersal": {
-     "price": 14.9,
-     "name": "שמן קנולה בורחס 1 ליטר",
-     "deal": {
-      "text": "2ב25 שמן בורחס מועשר 1 ליטר-ישיר",
-      "promo_price": 25.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "8410179018027",
-   "name_he": "שמן קנולה מועשר 1ל בורחס",
-   "category": "canola oil",
-   "prices": {
-    "shufersal": {
-     "price": 14.9,
-     "name": "שמן קנולה מועשר 1ל בורחס",
-     "deal": {
-      "text": "2ב25 שמן בורחס מועשר 1 ליטר-ישיר",
-      "promo_price": 25.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
+     "price": 19.9,
+     "name": "מלח הימלאיה דק 500 גרם",
+     "deal": null
+    },
+    "victory": {
+     "price": 21.9,
+     "name": "מלח ההימלאיה מלחייה 500 גר סוגת",
+     "deal": null
     }
    }
   },
@@ -2059,30 +2431,60 @@
       "min_qty": 2.0,
       "club_only": false
      }
+    },
+    "victory": {
+     "price": 12.9,
+     "name": "שמן קנולה בריאות עץ הזית (750 מל)",
+     "deal": {
+      "text": "8.90שמן קנולה 750 מ\"ל עץ הזית",
+      "promo_price": 8.9,
+      "min_qty": 1.0,
+      "club_only": false
+     }
     }
    }
   },
   {
-   "barcode": "8052440756315",
-   "name_he": "שמן קנולה אורגני 1 ליטר",
+   "barcode": "7290002692393",
+   "name_he": "שמן קנולה+ויטמיןE ל1",
    "category": "canola oil",
    "prices": {
     "shufersal": {
-     "price": 38.9,
-     "name": "שמן קנולה אורגני 1 ליטר",
+     "price": 16.9,
+     "name": "שמן קנולה+ויטמיןE ל1",
      "deal": null
+    },
+    "victory": {
+     "price": 16.9,
+     "name": "שמן קנולה מועשר בויטמין E",
+     "deal": {
+      "text": "9.90 שמן קנולה מזוכך מועשר עץ הזית (1 ליטר)- מקס ויקטורי",
+      "promo_price": 9.9,
+      "min_qty": 1.0,
+      "club_only": true
+     }
     }
    }
   },
   {
-   "barcode": "7296073221630",
-   "name_he": "שמן קנולה מזוכך 1 ליטר",
+   "barcode": "7290000144474",
+   "name_he": "שמן קנולה+נוגדי חימצון1ל",
    "category": "canola oil",
    "prices": {
     "shufersal": {
-     "price": 8.9,
-     "name": "שמן קנולה מזוכך 1 ליטר",
+     "price": 15.9,
+     "name": "שמן קנולה+נוגדי חימצון1ל",
      "deal": null
+    },
+    "victory": {
+     "price": 16.9,
+     "name": "שמן קנולה מזוכך עץ הזית 1 ליטר סוגת",
+     "deal": {
+      "text": "9.90 שמן קנולה מזוכך מועשר עץ הזית (1 ליטר)- מקס ויקטורי",
+      "promo_price": 9.9,
+      "min_qty": 1.0,
+      "club_only": true
+     }
     }
    }
   },
@@ -2094,6 +2496,11 @@
     "shufersal": {
      "price": 8.9,
      "name": "שמן קנולה מזוכך ויליפוד",
+     "deal": null
+    },
+    "victory": {
+     "price": 8.9,
+     "name": "שמן קנולה",
      "deal": null
     }
    }
@@ -2107,125 +2514,11 @@
      "price": 17.9,
      "name": "שמן קנולה פלוס אומגה3 1ל",
      "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7296073731474",
-   "name_he": "עגבניות חתוכ400*3 מוריני",
-   "category": "tomatoes",
-   "prices": {
-    "shufersal": {
+    },
+    "victory": {
      "price": 17.9,
-     "name": "עגבניות חתוכ400*3 מוריני",
-     "deal": {
-      "text": "2ב30 עגבניות חתוכ400*3 מוריני-ישיר",
-      "promo_price": 30.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073644897",
-   "name_he": "עגבניות חתוכות דק 2*400ג",
-   "category": "tomatoes",
-   "prices": {
-    "shufersal": {
-     "price": 12.9,
-     "name": "עגבניות חתוכות דק 2*400ג",
-     "deal": {
-      "text": "SBOX מבצע כרטיס אשראי דיל שלי יוניברס",
-      "promo_price": 5.0,
-      "min_qty": 1.0,
-      "club_only": true
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073497745",
-   "name_he": "עגבניות חתוכות דק 3*400ג",
-   "category": "tomatoes",
-   "prices": {
-    "shufersal": {
-     "price": 17.9,
-     "name": "עגבניות חתוכות דק 3*400ג",
-     "deal": {
-      "text": "2ב30 עגבניות חתוכות דק 400*3ג-ישיר",
-      "promo_price": 30.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073592556",
-   "name_he": "עגבניות חתוכות דק 400*3ג",
-   "category": "tomatoes",
-   "prices": {
-    "shufersal": {
-     "price": 17.9,
-     "name": "עגבניות חתוכות דק 400*3ג",
-     "deal": {
-      "text": "2ב30 עגבניות חתוכות דק/קוביות -400*3ישיר",
-      "promo_price": 30.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290016087499",
-   "name_he": "עגבניות חתוכות דק 400*3ג",
-   "category": "tomatoes",
-   "prices": {
-    "shufersal": {
-     "price": 17.9,
-     "name": "עגבניות חתוכות דק 400*3ג",
-     "deal": {
-      "text": "2ב30 עגבניות חתוכות דק 400*3ג-ישיר",
-      "promo_price": 30.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073079842",
-   "name_he": "עגבניות מקולפות 800ג",
-   "category": "tomatoes",
-   "prices": {
-    "shufersal": {
-     "price": 9.5,
-     "name": "עגבניות מקולפות 800ג",
-     "deal": {
-      "text": "2ב18 עגבניות מרוסקות/מקולפות בית יה-ישיר",
-      "promo_price": 18.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073079866",
-   "name_he": "עגבניות מרוסקות 800 גרם",
-   "category": "tomatoes",
-   "prices": {
-    "shufersal": {
-     "price": 9.5,
-     "name": "עגבניות מרוסקות 800 גרם",
-     "deal": {
-      "text": "2ב18 עגבניות מרוסקות/מקולפות בית יה-ישיר",
-      "promo_price": 18.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
+     "name": "שמן קנולה פלוס אומגה 3 עץ הזית 1 ליטר סו",
+     "deal": null
     }
    }
   },
@@ -2243,20 +2536,13 @@
       "min_qty": 2.0,
       "club_only": false
      }
-    }
-   }
-  },
-  {
-   "barcode": "7290002057468",
-   "name_he": "מלפפון בחומץ 10-12 540גר",
-   "category": "cucumber",
-   "prices": {
-    "shufersal": {
-     "price": 10.5,
-     "name": "מלפפון בחומץ 10-12 540גר",
+    },
+    "victory": {
+     "price": 6.9,
+     "name": "עגבניות קצוצות",
      "deal": {
-      "text": "2ב16 מלפפון בחומץ/מלח 10-12 540 גרם-ישיר",
-      "promo_price": 16.0,
+      "text": "2ב10רטבים/עגבניות מרוסקות 240 גר' יכין",
+      "promo_price": 10.0,
       "min_qty": 2.0,
       "club_only": false
      }
@@ -2264,53 +2550,36 @@
    }
   },
   {
-   "barcode": "7290002057482",
-   "name_he": "מלפפון בחומץ 18-25 540גר",
-   "category": "cucumber",
+   "barcode": "7290000208022",
+   "name_he": "עגבניות מרוסקות800ג יכין",
+   "category": "tomatoes",
    "prices": {
     "shufersal": {
-     "price": 14.9,
-     "name": "מלפפון בחומץ 18-25 540גר",
-     "deal": {
-      "text": "2ב25 מלפפון בחומץ/מלח 18-25 540 גרם-ישיר",
-      "promo_price": 25.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
+     "price": 10.9,
+     "name": "עגבניות מרוסקות800ג יכין",
+     "deal": null
+    },
+    "victory": {
+     "price": 10.9,
+     "name": "עגבניות מרוסקות",
+     "deal": null
     }
    }
   },
   {
-   "barcode": "7290002057369",
-   "name_he": "מלפפון במלח 10-12 540גרם",
-   "category": "cucumber",
+   "barcode": "7290002766056",
+   "name_he": "עגבניות שרי תמר",
+   "category": "tomatoes",
    "prices": {
     "shufersal": {
-     "price": 10.5,
-     "name": "מלפפון במלח 10-12 540גרם",
-     "deal": {
-      "text": "2ב16 מלפפון בחומץ/מלח 10-12 540 גרם-ישיר",
-      "promo_price": 16.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290002057383",
-   "name_he": "מלפפון במלח 18-25 540גרם",
-   "category": "cucumber",
-   "prices": {
-    "shufersal": {
-     "price": 14.9,
-     "name": "מלפפון במלח 18-25 540גרם",
-     "deal": {
-      "text": "2ב25 מלפפון בחומץ/מלח 18-25 540 גרם-ישיר",
-      "promo_price": 25.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
+     "price": 12.9,
+     "name": "עגבניות שרי תמר",
+     "deal": null
+    },
+    "victory": {
+     "price": 13.9,
+     "name": "עגבניות שרי תמר ארוז",
+     "deal": null
     }
    }
   },
@@ -2328,154 +2597,110 @@
       "min_qty": 2.0,
       "club_only": false
      }
-    }
-   }
-  },
-  {
-   "barcode": "7290000000046",
-   "name_he": "מלפפון",
-   "category": "cucumber",
-   "prices": {
-    "shufersal": {
-     "price": 9.9,
-     "name": "מלפפון",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7296073440369",
-   "name_he": "מלפפון ארוז 10 יחידות",
-   "category": "cucumber",
-   "prices": {
-    "shufersal": {
-     "price": 9.9,
-     "name": "מלפפון ארוז 10 יחידות",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7296073440376",
-   "name_he": "מלפפון ארוז 6 יחידות",
-   "category": "cucumber",
-   "prices": {
-    "shufersal": {
-     "price": 9.9,
-     "name": "מלפפון ארוז 6 יחידות",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290000104225",
-   "name_he": "בצל קצוץ מוקפא 600 גרם",
-   "category": "onion",
-   "prices": {
-    "shufersal": {
-     "price": 18.9,
-     "name": "בצל קצוץ מוקפא 600 גרם",
+    },
+    "victory": {
+     "price": 13.9,
+     "name": "מלפפון במלח 18-25 A2 560 גר בית השיטה",
      "deal": {
-      "text": "ב. 2ב32 אפונה/תירס/בצל קצוץ/כרישה ח-ישיר",
-      "promo_price": 32.0,
-      "min_qty": 2.0,
+      "text": "3ב30 מלפפון 18-25 חומץ/מלח בית השיטה",
+      "promo_price": 30.0,
+      "min_qty": 3.0,
       "club_only": false
      }
     }
    }
   },
   {
-   "barcode": "7296073495796",
-   "name_he": "בצל אדום ארוז",
-   "category": "onion",
+   "barcode": "7290002317166",
+   "name_he": "מלפפון בחומץ 10-12 560 ג",
+   "category": "cucumber",
    "prices": {
     "shufersal": {
-     "price": 7.9,
-     "name": "בצל אדום ארוז",
+     "price": 11.9,
+     "name": "מלפפון בחומץ 10-12 560 ג",
+     "deal": null
+    },
+    "victory": {
+     "price": 11.9,
+     "name": "מלפפון בחומץ 10-12 מוטולה",
+     "deal": {
+      "text": "10.90מלפפון 10-12 מלח/חומץ מוטולה",
+      "promo_price": 10.9,
+      "min_qty": 1.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290002317265",
+   "name_he": "מלפפון במלח 7-9 670 גרם",
+   "category": "cucumber",
+   "prices": {
+    "shufersal": {
+     "price": 8.9,
+     "name": "מלפפון במלח 7-9 670 גרם",
+     "deal": null
+    },
+    "victory": {
+     "price": 9.9,
+     "name": "מלפפון במלח 7-9 מוטולה",
+     "deal": {
+      "text": "8.90מלפפון במלח/חומץ 7-9 מוטולה",
+      "promo_price": 8.9,
+      "min_qty": 1.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290113192546",
+   "name_he": "מלפפון בחומץ 7-9 560 גרם",
+   "category": "cucumber",
+   "prices": {
+    "shufersal": {
+     "price": 8.9,
+     "name": "מלפפון בחומץ 7-9 560 גרם",
+     "deal": null
+    },
+    "victory": {
+     "price": 8.9,
+     "name": "מלפפון בחומץ 7-9 A2 בית השיטה",
      "deal": null
     }
    }
   },
   {
-   "barcode": "7290000000480",
-   "name_he": "בצל יבש",
-   "category": "onion",
+   "barcode": "7290113192539",
+   "name_he": "מלפפון במלח 7-9 560 גרם",
+   "category": "cucumber",
    "prices": {
     "shufersal": {
-     "price": 5.9,
-     "name": "בצל יבש",
+     "price": 8.9,
+     "name": "מלפפון במלח 7-9 560 גרם",
+     "deal": null
+    },
+    "victory": {
+     "price": 8.9,
+     "name": "מלפפון במלח 7-9 A2 בית השיטה 560 גר`",
      "deal": null
     }
    }
   },
   {
-   "barcode": "7290000001036",
-   "name_he": "בצל יבש אדום",
+   "barcode": "7290012561405",
+   "name_he": "בצל קצוץ ומטוגן 180 גרם",
    "category": "onion",
    "prices": {
     "shufersal": {
-     "price": 7.9,
-     "name": "בצל יבש אדום",
+     "price": 11.9,
+     "name": "בצל קצוץ ומטוגן 180 גרם",
      "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7296073440406",
-   "name_he": "בצל יבש ארוז",
-   "category": "onion",
-   "prices": {
-    "shufersal": {
-     "price": 5.9,
-     "name": "בצל יבש ארוז",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290013090379",
-   "name_he": "בצל ירוק אורגני יחידה",
-   "category": "onion",
-   "prices": {
-    "shufersal": {
+    },
+    "victory": {
      "price": 12.9,
-     "name": "בצל ירוק אורגני יחידה",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290003996087",
-   "name_he": "בצל ירוק חסלט-מהדרין (ק)",
-   "category": "onion",
-   "prices": {
-    "shufersal": {
-     "price": 8.9,
-     "name": "בצל ירוק חסלט-מהדרין (ק)",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290000001524",
-   "name_he": "בצל ירוק כשר (ק)",
-   "category": "onion",
-   "prices": {
-    "shufersal": {
-     "price": 8.9,
-     "name": "בצל ירוק כשר (ק)",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290001199084",
-   "name_he": "גזר בסיגנון קוריאני500גר",
-   "category": "carrots",
-   "prices": {
-    "shufersal": {
-     "price": 19.9,
-     "name": "גזר בסיגנון קוריאני500גר",
+     "name": "בצל קצוץ ומטוגן 180 גר דורות",
      "deal": null
     }
    }
@@ -2489,145 +2714,10 @@
      "price": 19.9,
      "name": "גזר גמדי מוקפא 800 גרם",
      "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290107779357",
-   "name_he": "גזר לבן 100זרעים",
-   "category": "carrots",
-   "prices": {
-    "shufersal": {
-     "price": 9.9,
-     "name": "גזר לבן 100זרעים",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290107779333",
-   "name_he": "גזר סגול 100זרעים",
-   "category": "carrots",
-   "prices": {
-    "shufersal": {
-     "price": 9.9,
-     "name": "גזר סגול 100זרעים",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290107779340",
-   "name_he": "גזר צהוב 100זרעים",
-   "category": "carrots",
-   "prices": {
-    "shufersal": {
-     "price": 9.9,
-     "name": "גזר צהוב 100זרעים",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290002057604",
-   "name_he": "פלפל חריף שיפקה 540 גרם",
-   "category": "pepper",
-   "prices": {
-    "shufersal": {
-     "price": 8.5,
-     "name": "פלפל חריף שיפקה 540 גרם",
-     "deal": {
-      "text": "2ב12 פלפל חריף שיפקה 540 גרם-ישיר",
-      "promo_price": 12.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073754398",
-   "name_he": "פלפל שחור גרוס במיכל 160",
-   "category": "pepper",
-   "prices": {
-    "shufersal": {
-     "price": 16.9,
-     "name": "פלפל שחור גרוס במיכל 160",
-     "deal": {
-      "text": "2ב25 פלפל שחור טחון/גרוס במיכל -160ישיר",
-      "promo_price": 25.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073754381",
-   "name_he": "פלפל שחור טחון במיכל 160",
-   "category": "pepper",
-   "prices": {
-    "shufersal": {
-     "price": 16.9,
-     "name": "פלפל שחור טחון במיכל 160",
-     "deal": {
-      "text": "2ב25 פלפל שחור טחון/גרוס במיכל -160ישיר",
-      "promo_price": 25.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073093169",
-   "name_he": "פלפל שיפקה חריף 560 גרם",
-   "category": "pepper",
-   "prices": {
-    "shufersal": {
-     "price": 7.9,
-     "name": "פלפל שיפקה חריף 560 גרם",
-     "deal": {
-      "text": "2ב15 פלפל שיפקה חריף 560 גרם-ישיר",
-      "promo_price": 15.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290000000091",
-   "name_he": "פלפל אדום",
-   "category": "pepper",
-   "prices": {
-    "shufersal": {
-     "price": 8.9,
-     "name": "פלפל אדום",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7296073440413",
-   "name_he": "פלפל אדום ארוז 3 יח",
-   "category": "pepper",
-   "prices": {
-    "shufersal": {
-     "price": 8.9,
-     "name": "פלפל אדום ארוז 3 יח",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "8690531401722",
-   "name_he": "פלפל אדום קלוי 550 גרם",
-   "category": "pepper",
-   "prices": {
-    "shufersal": {
-     "price": 11.9,
-     "name": "פלפל אדום קלוי 550 גרם",
+    },
+    "victory": {
+     "price": 19.9,
+     "name": "גזר גמדי מוקפא 800 גר סנפרוסט",
      "deal": null
     }
    }
@@ -2641,140 +2731,129 @@
      "price": 14.9,
      "name": "פלפל אדום קלוי650ג סרה",
      "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290018758045",
-   "name_he": "חסה לאליק אורגנית - יח",
-   "category": "lettuce",
-   "prices": {
-    "shufersal": {
+    },
+    "victory": {
      "price": 14.9,
-     "name": "חסה לאליק אורגנית - יח",
-     "deal": {
-      "text": "קטיף הנחה 25% מגוון יר\"פ אורגני",
-      "promo_price": 11.18,
-      "min_qty": 1.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290013090171",
-   "name_he": "חסה לבבות אורגנית",
-   "category": "lettuce",
-   "prices": {
-    "shufersal": {
-     "price": 14.9,
-     "name": "חסה לבבות אורגנית",
-     "deal": {
-      "text": "קטיף הנחה 25% מגוון יר\"פ אורגני",
-      "promo_price": 11.18,
-      "min_qty": 1.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290013090157",
-   "name_he": "חסה ערבית אורגנית- יח",
-   "category": "lettuce",
-   "prices": {
-    "shufersal": {
-     "price": 8.9,
-     "name": "חסה ערבית אורגנית- יח",
-     "deal": {
-      "text": "קטיף הנחה 25% מגוון יר\"פ אורגני",
-      "promo_price": 6.68,
-      "min_qty": 1.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290003996544",
-   "name_he": "חסה אייסברג קצוץ כשר (ק)",
-   "category": "lettuce",
-   "prices": {
-    "shufersal": {
-     "price": 14.9,
-     "name": "חסה אייסברג קצוץ כשר (ק)",
+     "name": "פלפל אדום קלוי על האש 650 גר` ויליפוד",
      "deal": null
     }
    }
   },
   {
-   "barcode": "7296073108351",
-   "name_he": "חסה אייסברג שטופה (ק)",
-   "category": "lettuce",
+   "barcode": "8690777204071",
+   "name_he": "פלפל כבוש חריף640 סרה",
+   "category": "pepper",
    "prices": {
     "shufersal": {
      "price": 13.9,
-     "name": "חסה אייסברג שטופה (ק)",
+     "name": "פלפל כבוש חריף640 סרה",
+     "deal": null
+    },
+    "victory": {
+     "price": 13.9,
+     "name": "פלפל חריף 640גרם",
      "deal": null
     }
    }
   },
   {
-   "barcode": "7296073779889",
-   "name_he": "חסה גמביט )ק(",
-   "category": "lettuce",
+   "barcode": "7290002517825",
+   "name_he": "פלפל לבן טחון 40 גרם",
+   "category": "pepper",
    "prices": {
     "shufersal": {
-     "price": 14.9,
-     "name": "חסה גמביט )ק(",
+     "price": 10.0,
+     "name": "פלפל לבן טחון 40 גרם",
+     "deal": null
+    },
+    "victory": {
+     "price": 11.9,
+     "name": "מיכל קטן פלפל לבן טחון 40גרם",
      "deal": null
     }
    }
   },
   {
-   "barcode": "7290019322429",
-   "name_he": "חסה לאליק גלאט (ק)",
-   "category": "lettuce",
+   "barcode": "7290010154265",
+   "name_he": "פלפל צומה ביטון 250 גרם",
+   "category": "pepper",
    "prices": {
     "shufersal": {
-     "price": 16.9,
-     "name": "חסה לאליק גלאט (ק)",
+     "price": 16.5,
+     "name": "פלפל צומה ביטון 250 גרם",
+     "deal": null
+    },
+    "victory": {
+     "price": 15.9,
+     "name": "פלפל צומה 250 גר תבליני ביטון יוחאי",
      "deal": null
     }
    }
   },
   {
-   "barcode": "7290003996568",
-   "name_he": "חסה לאליק מהדרין (ק)",
-   "category": "lettuce",
+   "barcode": "7290000134871",
+   "name_he": "פלפל שחור במיכל 100 גרם",
+   "category": "pepper",
    "prices": {
     "shufersal": {
-     "price": 16.9,
-     "name": "חסה לאליק מהדרין (ק)",
+     "price": 13.9,
+     "name": "פלפל שחור במיכל 100 גרם",
+     "deal": null
+    },
+    "victory": {
+     "price": 17.9,
+     "name": "מיכל גדול פלפל שחור טחון 100 גרם",
      "deal": null
     }
    }
   },
   {
-   "barcode": "7290000964775",
-   "name_he": "בננה",
-   "category": "banana",
+   "barcode": "7290000134987",
+   "name_he": "פלפל שחור גרוס במיכל90גר",
+   "category": "pepper",
    "prices": {
     "shufersal": {
-     "price": 10.9,
-     "name": "בננה",
+     "price": 13.9,
+     "name": "פלפל שחור גרוס במיכל90גר",
+     "deal": null
+    },
+    "victory": {
+     "price": 17.9,
+     "name": "מיכל גדול פלפל שחור גרוס 90 גרם",
      "deal": null
     }
    }
   },
   {
-   "barcode": "7290000978024",
-   "name_he": "בננה ציפס",
-   "category": "banana",
+   "barcode": "7290015324007",
+   "name_he": "פלפל שחור גרוס בשקית80ג",
+   "category": "pepper",
    "prices": {
     "shufersal": {
-     "price": 45.0,
-     "name": "בננה ציפס",
+     "price": 11.9,
+     "name": "פלפל שחור גרוס בשקית80ג",
+     "deal": null
+    },
+    "victory": {
+     "price": 12.9,
+     "name": "שקית 80 גרם פלפל שחור גרוס",
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290015324014",
+   "name_he": "פלפל שחור טחון בשקית80ג",
+   "category": "pepper",
+   "prices": {
+    "shufersal": {
+     "price": 11.9,
+     "name": "פלפל שחור טחון בשקית80ג",
+     "deal": null
+    },
+    "victory": {
+     "price": 12.9,
+     "name": "שק.80 גרם פלפל שחור טחון",
      "deal": null
     }
    }
@@ -2788,176 +2867,10 @@
      "price": 11.9,
      "name": "בננה ציפס 200 גרם",
      "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7296073706151",
-   "name_he": "בננה ציפס בקופסא 140 גר",
-   "category": "banana",
-   "prices": {
-    "shufersal": {
-     "price": 10.9,
-     "name": "בננה ציפס בקופסא 140 גר",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290020520500",
-   "name_he": "תפוח אדמה בייבי אורגני",
-   "category": "apple",
-   "prices": {
-    "shufersal": {
-     "price": 12.9,
-     "name": "תפוח אדמה בייבי אורגני",
-     "deal": {
-      "text": "קטיף הנחה 25% מגוון יר\"פ אורגני",
-      "promo_price": 9.68,
-      "min_qty": 1.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290018758960",
-   "name_he": "תפוח אדמה לבן אורגני",
-   "category": "apple",
-   "prices": {
-    "shufersal": {
-     "price": 16.9,
-     "name": "תפוח אדמה לבן אורגני",
-     "deal": {
-      "text": "קטיף הנחה 25% מגוון יר\"פ אורגני",
-      "promo_price": 12.68,
-      "min_qty": 1.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290018619308",
-   "name_he": "תפוח אדמה אגו שף",
-   "category": "apple",
-   "prices": {
-    "shufersal": {
-     "price": 9.9,
-     "name": "תפוח אדמה אגו שף",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290005610127",
-   "name_he": "תפוח אדמה גורמה לבן",
-   "category": "apple",
-   "prices": {
-    "shufersal": {
-     "price": 9.9,
-     "name": "תפוח אדמה גורמה לבן",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290017864341",
-   "name_he": "תפוח אדמה למיקרו )ק(",
-   "category": "apple",
-   "prices": {
-    "shufersal": {
-     "price": 9.9,
-     "name": "תפוח אדמה למיקרו )ק(",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290012499005",
-   "name_he": "תפוח מחזק ציפורניים יח",
-   "category": "apple",
-   "prices": {
-    "shufersal": {
-     "price": 55.0,
-     "name": "תפוח מחזק ציפורניים יח",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290009148855",
-   "name_he": "תפוח עץ גאלה ארוז אורגני",
-   "category": "apple",
-   "prices": {
-    "shufersal": {
-     "price": 23.9,
-     "name": "תפוח עץ גאלה ארוז אורגני",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290000963082",
-   "name_he": "תפוח עץ מוזהב 70",
-   "category": "apple",
-   "prices": {
-    "shufersal": {
-     "price": 14.9,
-     "name": "תפוח עץ מוזהב 70",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290000964508",
-   "name_he": "תפוז",
-   "category": "orange",
-   "prices": {
-    "shufersal": {
-     "price": 9.9,
-     "name": "תפוז",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7296073440772",
-   "name_he": "תפוז טרי ארוז",
-   "category": "orange",
-   "prices": {
-    "shufersal": {
-     "price": 9.9,
-     "name": "תפוז טרי ארוז",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7296073776765",
-   "name_he": "לימון באלדי180שדה יהודה",
-   "category": "lemon",
-   "prices": {
-    "shufersal": {
-     "price": 14.5,
-     "name": "לימון באלדי180שדה יהודה",
-     "deal": {
-      "text": "2ב25 ממרחים מצוננים 180 גרם שדה יהו-ישיר",
-      "promo_price": 25.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290000964492",
-   "name_he": "לימון",
-   "category": "lemon",
-   "prices": {
-    "shufersal": {
-     "price": 12.9,
-     "name": "לימון",
+    },
+    "victory": {
+     "price": 13.9,
+     "name": "בננה צ'יפס מסוכרת",
      "deal": null
     }
    }
@@ -2971,198 +2884,38 @@
      "price": 16.5,
      "name": "לימון בלאדי 250גרם ביטון",
      "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7296073440796",
-   "name_he": "לימון טרי ארוז 10 יח",
-   "category": "lemon",
-   "prices": {
-    "shufersal": {
-     "price": 12.9,
-     "name": "לימון טרי ארוז 10 יח",
+    },
+    "victory": {
+     "price": 15.9,
+     "name": "לימון בלאדי 250 גר תבליני ביטון יוחאי",
      "deal": null
     }
    }
   },
   {
-   "barcode": "7290000964980",
-   "name_he": "אבוקדו",
-   "category": "avocado",
-   "prices": {
-    "shufersal": {
-     "price": 10.9,
-     "name": "אבוקדו",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7296073754763",
-   "name_he": "אבוקדו ארוז ברשת",
-   "category": "avocado",
-   "prices": {
-    "shufersal": {
-     "price": 9.9,
-     "name": "אבוקדו ארוז ברשת",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7296073440833",
-   "name_he": "אבוקדו טרי ארוז 4 יח",
-   "category": "avocado",
-   "prices": {
-    "shufersal": {
-     "price": 10.9,
-     "name": "אבוקדו טרי ארוז 4 יח",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290003751112",
-   "name_he": "עוף טחון עד\"ח 500 גרם",
-   "category": "chicken",
+   "barcode": "7290006739445",
+   "name_he": "שניצל תירס קלאסי 750 גרם",
+   "category": "schnitzel",
    "prices": {
     "shufersal": {
      "price": 29.9,
-     "name": "עוף טחון עד\"ח 500 גרם",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290002069003",
-   "name_he": "עוף טרי ארוז פרימה",
-   "category": "chicken",
-   "prices": {
-    "shufersal": {
-     "price": 22.9,
-     "name": "עוף טרי ארוז פרימה",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290002505297",
-   "name_he": "עוף מס2 קהילות קפוא מחי",
-   "category": "chicken",
-   "prices": {
-    "shufersal": {
-     "price": 27.9,
-     "name": "עוף מס2 קהילות קפוא מחי",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290009802191",
-   "name_he": "עוף שלם טרי א.דיל ארוז",
-   "category": "chicken",
-   "prices": {
-    "shufersal": {
-     "price": 19.9,
-     "name": "עוף שלם טרי א.דיל ארוז",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290002505471",
-   "name_he": "חזה עוף ארוז קהילות מחיר",
-   "category": "chicken breast",
-   "prices": {
-    "shufersal": {
-     "price": 47.9,
-     "name": "חזה עוף ארוז קהילות מחיר",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290001303207",
-   "name_he": "חזה עוף ארוז קפוא מחיר ל",
-   "category": "chicken breast",
-   "prices": {
-    "shufersal": {
-     "price": 37.9,
-     "name": "חזה עוף ארוז קפוא מחיר ל",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290009806571",
-   "name_he": "חזה עוף טרי א.דיל עצמי",
-   "category": "chicken breast",
-   "prices": {
-    "shufersal": {
-     "price": 39.9,
-     "name": "חזה עוף טרי א.דיל עצמי",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290009805291",
-   "name_he": "חזה עוף טרי ארוז עצמי",
-   "category": "chicken breast",
-   "prices": {
-    "shufersal": {
-     "price": 39.9,
-     "name": "חזה עוף טרי ארוז עצמי",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290002069041",
-   "name_he": "חזה עוף טרי ארוז פרימה",
-   "category": "chicken breast",
-   "prices": {
-    "shufersal": {
-     "price": 41.9,
-     "name": "חזה עוף טרי ארוז פרימה",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290009394832",
-   "name_he": "חזה עוף טרי עטרה ארוז קג",
-   "category": "chicken breast",
-   "prices": {
-    "shufersal": {
-     "price": 45.9,
-     "name": "חזה עוף טרי עטרה ארוז קג",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290001303283",
-   "name_he": "חזה עוף פרוס ארוז קפוא",
-   "category": "chicken breast",
-   "prices": {
-    "shufersal": {
-     "price": 44.9,
-     "name": "חזה עוף פרוס ארוז קפוא",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290002505044",
-   "name_he": "חזה עוף קהילות מחיר לפי",
-   "category": "chicken breast",
-   "prices": {
-    "shufersal": {
-     "price": 47.9,
-     "name": "חזה עוף קהילות מחיר לפי",
-     "deal": null
+     "name": "שניצל תירס קלאסי 750 גרם",
+     "deal": {
+      "text": "ב. 2ב50 שניצל תירס 750 גרם-ישיר",
+      "promo_price": 50.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 26.9,
+     "name": "שניצל תירס זוגלובק (750 גרם)",
+     "deal": {
+      "text": "25.90שניצל תירס זוגלובק (750 גרם)",
+      "promo_price": 25.9,
+      "min_qty": 1.0,
+      "club_only": false
+     }
     }
    }
   },
@@ -3180,23 +2933,11 @@
       "min_qty": 1.0,
       "club_only": false
      }
-    }
-   }
-  },
-  {
-   "barcode": "7290009002256",
-   "name_he": "שניצל טרי פרימיום",
-   "category": "schnitzel",
-   "prices": {
-    "shufersal": {
-     "price": 59.9,
-     "name": "שניצל טרי פרימיום",
-     "deal": {
-      "text": "ב2- ב 100 שח שניצל פרימיום עוף טרי",
-      "promo_price": 75.0,
-      "min_qty": 1.5,
-      "club_only": false
-     }
+    },
+    "victory": {
+     "price": 49.9,
+     "name": "שניצל דק דק פריך",
+     "deal": null
     }
    }
   },
@@ -3214,23 +2955,11 @@
       "min_qty": 1.0,
       "club_only": false
      }
-    }
-   }
-  },
-  {
-   "barcode": "7296073751663",
-   "name_he": "שניצל עוף 700 גרם מאמו",
-   "category": "schnitzel",
-   "prices": {
-    "shufersal": {
-     "price": 34.9,
-     "name": "שניצל עוף 700 גרם מאמו",
-     "deal": {
-      "text": "ב. 2ב40 אצבעות/שניצלונים מעוצבים -70ישיר",
-      "promo_price": 40.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
+    },
+    "victory": {
+     "price": 49.9,
+     "name": "שניצל עוף אמיתי ביתי מאמא עוף",
+     "deal": null
     }
    }
   },
@@ -3248,240 +2977,100 @@
       "min_qty": 1.0,
       "club_only": false
      }
-    }
-   }
-  },
-  {
-   "barcode": "7290009811490",
-   "name_he": "שניצל עוף טרי א.דיל עצמי",
-   "category": "schnitzel",
-   "prices": {
-    "shufersal": {
-     "price": 44.9,
-     "name": "שניצל עוף טרי א.דיל עצמי",
-     "deal": {
-      "text": "ב3- ב 110 שח שניצל עוף טרי",
-      "promo_price": 91.65,
-      "min_qty": 2.5,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290009811483",
-   "name_he": "שניצל עוף טרי ארוז עצמי",
-   "category": "schnitzel",
-   "prices": {
-    "shufersal": {
-     "price": 44.9,
-     "name": "שניצל עוף טרי ארוז עצמי",
-     "deal": {
-      "text": "ב3- ב 110 שח שניצל עוף טרי",
-      "promo_price": 91.65,
-      "min_qty": 2.5,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290002069058",
-   "name_he": "שניצל עוף טרי ארוז פרימה",
-   "category": "schnitzel",
-   "prices": {
-    "shufersal": {
-     "price": 45.9,
-     "name": "שניצל עוף טרי ארוז פרימה",
-     "deal": {
-      "text": "ב3- ב 110 שח שניצל עוף טרי פרימה",
-      "promo_price": 91.65,
-      "min_qty": 2.5,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290000997704",
-   "name_he": "בקר טחון  טרי",
-   "category": "ground beef",
-   "prices": {
-    "shufersal": {
-     "price": 73.9,
-     "name": "בקר טחון  טרי",
-     "deal": {
-      "text": "ב2-ב 120 שח טחון בקר מעובד מופשר",
-      "promo_price": 90.0,
-      "min_qty": 1.5,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290002923466",
-   "name_he": "בקר טחון לקציצות קפוא",
-   "category": "ground beef",
-   "prices": {
-    "shufersal": {
-     "price": 41.9,
-     "name": "בקר טחון לקציצות קפוא",
+    },
+    "victory": {
+     "price": 46.9,
+     "name": "שניצל מעודן",
      "deal": null
     }
    }
   },
   {
-   "barcode": "7290000935270",
-   "name_he": "דג אמנון שלם טרי קג",
-   "category": "fish",
+   "barcode": "7290012522581",
+   "name_he": "שניצל תירס ללג664ג טבעול",
+   "category": "schnitzel",
+   "prices": {
+    "shufersal": {
+     "price": 28.9,
+     "name": "שניצל תירס ללג664ג טבעול",
+     "deal": null
+    },
+    "victory": {
+     "price": 30.9,
+     "name": "שניצל תירס ללא גלוטן",
+     "deal": {
+      "text": "2ב44נאגטס/שניצל תירס ללא גלוטן טבעול",
+      "promo_price": 44.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290111566561",
+   "name_he": "שניצל ברוקולי 99 קלוריות",
+   "category": "schnitzel",
+   "prices": {
+    "shufersal": {
+     "price": 37.9,
+     "name": "שניצל ברוקולי 99 קלוריות",
+     "deal": null
+    },
+    "victory": {
+     "price": 35.9,
+     "name": "שניצל ברוקולי 99 קלוריות",
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290111566226",
+   "name_he": "שניצל ברוקולי564ג טבעול",
+   "category": "schnitzel",
    "prices": {
     "shufersal": {
      "price": 39.9,
-     "name": "דג אמנון שלם טרי קג",
-     "deal": {
-      "text": "ב2- ב 70 שח אמנון שלם נקי טרי",
-      "promo_price": 52.5,
-      "min_qty": 1.5,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290000936383",
-   "name_he": "דג בורי גדול קג",
-   "category": "fish",
-   "prices": {
-    "shufersal": {
-     "price": 54.9,
-     "name": "דג בורי גדול קג",
-     "deal": {
-      "text": "ב2- ב 100שח בורי שלם טרי",
-      "promo_price": 75.0,
-      "min_qty": 1.5,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290001126868",
-   "name_he": "דג בורי שלם נקי טרי",
-   "category": "fish",
-   "prices": {
-    "shufersal": {
-     "price": 54.9,
-     "name": "דג בורי שלם נקי טרי",
-     "deal": {
-      "text": "ב2- ב 100שח בורי שלם טרי",
-      "promo_price": 75.0,
-      "min_qty": 1.5,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290000937434",
-   "name_he": "דג דניס שלם טרי",
-   "category": "fish",
-   "prices": {
-    "shufersal": {
-     "price": 89.9,
-     "name": "דג דניס שלם טרי",
-     "deal": {
-      "text": "ב2- ב 160 שח דניס שלם טרי",
-      "promo_price": 120.0,
-      "min_qty": 1.5,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290000937335",
-   "name_he": "דג לברק שלם טרי",
-   "category": "fish",
-   "prices": {
-    "shufersal": {
-     "price": 89.9,
-     "name": "דג לברק שלם טרי",
-     "deal": {
-      "text": "ב2- ב 160 שח לברק שלם נקי טרי",
-      "promo_price": 120.0,
-      "min_qty": 1.5,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290001127742",
-   "name_he": "דג לברק שלם נקי טרי",
-   "category": "fish",
-   "prices": {
-    "shufersal": {
-     "price": 99.9,
-     "name": "דג לברק שלם נקי טרי",
-     "deal": {
-      "text": "ב2- ב 160 שח לברק שלם נקי טרי",
-      "promo_price": 120.0,
-      "min_qty": 1.5,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290001126806",
-   "name_he": "דג קרפיון שלם נקי טרי",
-   "category": "fish",
-   "prices": {
-    "shufersal": {
-     "price": 39.9,
-     "name": "דג קרפיון שלם נקי טרי",
-     "deal": {
-      "text": "ב2- ב 75 שח קרפיון שלם נקי טרי",
-      "promo_price": 56.25,
-      "min_qty": 1.5,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290001127759",
-   "name_he": "דג אדמונית  טרי גדול",
-   "category": "fish",
-   "prices": {
-    "shufersal": {
-     "price": 34.9,
-     "name": "דג אדמונית  טרי גדול",
+     "name": "שניצל ברוקולי564ג טבעול",
+     "deal": null
+    },
+    "victory": {
+     "price": 35.9,
+     "name": "שניצל ברוקולי",
      "deal": null
     }
    }
   },
   {
-   "barcode": "7290016314847",
-   "name_he": "סלמון מובחר 100גרם",
-   "category": "salmon",
+   "barcode": "7290008409124",
+   "name_he": "שניצל ג'ונגל 700 גרם",
+   "category": "schnitzel",
    "prices": {
     "shufersal": {
-     "price": 19.9,
-     "name": "סלמון מובחר 100גרם",
+     "price": 43.9,
+     "name": "שניצל ג'ונגל 700 גרם",
+     "deal": null
+    },
+    "victory": {
+     "price": 44.9,
+     "name": "שניצל ג'ונגל",
      "deal": null
     }
    }
   },
   {
-   "barcode": "7290003648276",
-   "name_he": "סלמון מעושן הילטון",
-   "category": "salmon",
+   "barcode": "7290004645632",
+   "name_he": "דג אמנון שלם קפוא 400 גר",
+   "category": "fish",
    "prices": {
     "shufersal": {
-     "price": 239.0,
-     "name": "סלמון מעושן הילטון",
+     "price": 10.9,
+     "name": "דג אמנון שלם קפוא 400 גר",
+     "deal": null
+    },
+    "victory": {
+     "price": 9.9,
+     "name": "אמנון שלם קפוא ש. רוזנרס",
      "deal": null
     }
    }
@@ -3495,56 +3084,170 @@
      "price": 22.9,
      "name": "סלמון מעושן מצונן 100 גר",
      "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290009957174",
-   "name_he": "סלמון מעושן פסקאדו",
-   "category": "salmon",
-   "prices": {
-    "shufersal": {
-     "price": 239.0,
-     "name": "סלמון מעושן פסקאדו",
+    },
+    "victory": {
+     "price": 22.9,
+     "name": "סלמון 100 מעושן מצונן",
      "deal": null
     }
    }
   },
   {
-   "barcode": "7290008255479",
-   "name_he": "סלמון נורבגי טרי",
-   "category": "salmon",
-   "prices": {
-    "shufersal": {
-     "price": 109.9,
-     "name": "סלמון נורבגי טרי",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290004645106",
-   "name_he": "סלמון פילה מנות לפי משקל",
-   "category": "salmon",
-   "prices": {
-    "shufersal": {
-     "price": 94.9,
-     "name": "סלמון פילה מנות לפי משקל",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7296073746362",
-   "name_he": "טונה בהירה בשמן 3*80 גרם",
+   "barcode": "7290010066575",
+   "name_he": "טונה במי מלח פילטונה4",
    "category": "tuna",
    "prices": {
     "shufersal": {
-     "price": 12.9,
-     "name": "טונה בהירה בשמן 3*80 גרם",
+     "price": 25.5,
+     "name": "טונה במי מלח פילטונה4",
      "deal": {
-      "text": "2ב20 טונה בהירה בשמן 80*3 גרם-ישיר",
-      "promo_price": 20.0,
+      "text": "2ב46 טונה בהירה בשמן/מים 158*4 גרם-ישיר",
+      "promo_price": 46.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 24.9,
+     "name": "טונה במי מלח 158 גר רביעייה פילטונה",
+     "deal": {
+      "text": "2ב44טונה 158 גר' מארז רביעייה פילטונה",
+      "promo_price": 44.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290010066513",
+   "name_he": "טונה בשמן צמחי פילטונה4",
+   "category": "tuna",
+   "prices": {
+    "shufersal": {
+     "price": 25.5,
+     "name": "טונה בשמן צמחי פילטונה4",
+     "deal": {
+      "text": "2ב46 טונה בהירה בשמן/מים 158*4 גרם-ישיר",
+      "promo_price": 46.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 24.9,
+     "name": "טונה בשמן צמחי 158 גר רביעייה פילטונה",
+     "deal": {
+      "text": "2ב44טונה 158 גר' מארז רביעייה פילטונה",
+      "promo_price": 44.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290010066582",
+   "name_he": "טונה בשמן קנולה פילטונה4",
+   "category": "tuna",
+   "prices": {
+    "shufersal": {
+     "price": 25.5,
+     "name": "טונה בשמן קנולה פילטונה4",
+     "deal": {
+      "text": "2ב46 טונה בהירה בשמן/מים 158*4 גרם-ישיר",
+      "promo_price": 46.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 24.9,
+     "name": "טונה בשמן קנולה 158 גר רביעייה פילטונה",
+     "deal": {
+      "text": "2ב44טונה 158 גר' מארז רביעייה פילטונה",
+      "promo_price": 44.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290005287251",
+   "name_he": "טונה סטארקיסט במים4*160ג",
+   "category": "tuna",
+   "prices": {
+    "shufersal": {
+     "price": 25.9,
+     "name": "טונה סטארקיסט במים4*160ג",
+     "deal": {
+      "text": "2ב45 טונה בשמן/מים/קנולה 160*4 גרם-ישיר",
+      "promo_price": 45.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 25.9,
+     "name": "טונה סטארקיסט במים",
+     "deal": {
+      "text": "2ב46טונה סטארקיסט 160 גר' מארז רביעייה",
+      "promo_price": 46.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290005287206",
+   "name_he": "טונה סטארקיסט בשמן4*160ג",
+   "category": "tuna",
+   "prices": {
+    "shufersal": {
+     "price": 25.9,
+     "name": "טונה סטארקיסט בשמן4*160ג",
+     "deal": {
+      "text": "2ב45 טונה בשמן/מים/קנולה 160*4 גרם-ישיר",
+      "promo_price": 45.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 25.9,
+     "name": "טונה סטארקיסט בשמן",
+     "deal": {
+      "text": "2ב46טונה סטארקיסט 160 גר' מארז רביעייה",
+      "promo_price": 46.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290013847454",
+   "name_he": "טונה סטארקיסט קנולה4*160",
+   "category": "tuna",
+   "prices": {
+    "shufersal": {
+     "price": 25.9,
+     "name": "טונה סטארקיסט קנולה4*160",
+     "deal": {
+      "text": "2ב45 טונה בשמן/מים/קנולה 160*4 גרם-ישיר",
+      "promo_price": 45.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 25.9,
+     "name": "טונה סטאריקיסט בשמן קנולה רביעייה 160 גר",
+     "deal": {
+      "text": "2ב46טונה סטארקיסט 160 גר' מארז רביעייה",
+      "promo_price": 46.0,
       "min_qty": 2.0,
       "club_only": false
      }
@@ -3565,122 +3268,30 @@
       "min_qty": 2.0,
       "club_only": false
      }
+    },
+    "victory": {
+     "price": 13.9,
+     "name": "שלישיית נתחי טונה בהירה בשמן צמחי 80 גר",
+     "deal": null
     }
    }
   },
   {
-   "barcode": "7296073735144",
-   "name_he": "טונה במי מלח 140*4 גרם",
+   "barcode": "7290015039338",
+   "name_he": "טונה במי מלח4*160ג",
    "category": "tuna",
    "prices": {
     "shufersal": {
-     "price": 24.9,
-     "name": "טונה במי מלח 140*4 גרם",
+     "price": 23.9,
+     "name": "טונה במי מלח4*160ג",
+     "deal": null
+    },
+    "victory": {
+     "price": 23.9,
+     "name": "טונה במים רביעייה 160 גר וילי פוד",
      "deal": {
-      "text": "2ב45 טונה בשמן/מי מלח 140*4 גרם -Lorישיר",
-      "promo_price": 45.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290010066575",
-   "name_he": "טונה במי מלח פילטונה4",
-   "category": "tuna",
-   "prices": {
-    "shufersal": {
-     "price": 25.5,
-     "name": "טונה במי מלח פילטונה4",
-     "deal": {
-      "text": "2ב46 טונה בהירה בשמן/מים 158*4 גרם-ישיר",
-      "promo_price": 46.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073705437",
-   "name_he": "טונה בשמן 4*140ג SURINIA",
-   "category": "tuna",
-   "prices": {
-    "shufersal": {
-     "price": 24.9,
-     "name": "טונה בשמן 4*140ג SURINIA",
-     "deal": {
-      "text": "2ב45 טונה בשמן צמחי/מי מלח 140*4 גר-ישיר",
-      "promo_price": 45.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073729112",
-   "name_he": "טונה בשמן 4*140ג סבסטיאן",
-   "category": "tuna",
-   "prices": {
-    "shufersal": {
-     "price": 24.9,
-     "name": "טונה בשמן 4*140ג סבסטיאן",
-     "deal": {
-      "text": "2ב45 טונה במי מלח/שמן סבסטיאן -140*4ישיר",
-      "promo_price": 45.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "8004030271432",
-   "name_he": "טונה בשמן זית 3*65 גרם",
-   "category": "tuna",
-   "prices": {
-    "shufersal": {
-     "price": 29.9,
-     "name": "טונה בשמן זית 3*65 גרם",
-     "deal": {
-      "text": "2ב55 טונה בשמן זית/מים ריאו מרה -8*3ישיר",
-      "promo_price": 55.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "8004030344938",
-   "name_he": "טונה בשמן זית3*80ג",
-   "category": "tuna",
-   "prices": {
-    "shufersal": {
-     "price": 29.9,
-     "name": "טונה בשמן זית3*80ג",
-     "deal": {
-      "text": "2ב55 טונה בשמן זית/מים ריאו מרה -8*3ישיר",
-      "promo_price": 55.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073753926",
-   "name_he": "חומוס 700גרם המסעדה",
-   "category": "hummus",
-   "prices": {
-    "shufersal": {
-     "price": 10.9,
-     "name": "חומוס 700גרם המסעדה",
-     "deal": {
-      "text": "7.90 חומוס 700גרם המסעדה-ישיר",
-      "promo_price": 7.9,
+      "text": "19.90טונה 160 גר' מארז 4 יח' וילי פוד",
+      "promo_price": 19.9,
       "min_qty": 1.0,
       "club_only": false
      }
@@ -3688,169 +3299,148 @@
    }
   },
   {
-   "barcode": "7296073753735",
-   "name_he": "חומוס גרגר+שפקה250המסעדה",
-   "category": "hummus",
-   "prices": {
-    "shufersal": {
-     "price": 12.9,
-     "name": "חומוס גרגר+שפקה250המסעדה",
-     "deal": {
-      "text": "2ב22 סלטים 250גרם,ללא:ביצים,טונה,חצ-ישיר",
-      "promo_price": 22.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073753766",
-   "name_he": "חומוס מסעדה250ג המסעדה",
-   "category": "hummus",
-   "prices": {
-    "shufersal": {
-     "price": 12.9,
-     "name": "חומוס מסעדה250ג המסעדה",
-     "deal": {
-      "text": "2ב22 סלטים 250גרם,ללא:ביצים,טונה,חצ-ישיר",
-      "promo_price": 22.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073753773",
-   "name_he": "חומוס פטריות250ג המסעדה",
-   "category": "hummus",
-   "prices": {
-    "shufersal": {
-     "price": 12.9,
-     "name": "חומוס פטריות250ג המסעדה",
-     "deal": {
-      "text": "2ב22 סלטים 250גרם,ללא:ביצים,טונה,חצ-ישיר",
-      "promo_price": 22.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073733317",
-   "name_he": "חומוס 1 ק\"ג",
-   "category": "hummus",
-   "prices": {
-    "shufersal": {
-     "price": 16.5,
-     "name": "חומוס 1 ק\"ג",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290001990261",
-   "name_he": "חומוס 1 ק\"ג סוגת",
-   "category": "hummus",
-   "prices": {
-    "shufersal": {
-     "price": 16.5,
-     "name": "חומוס 1 ק\"ג סוגת",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7296073733324",
-   "name_he": "חומוס 500 גרם",
+   "barcode": "7290003643714",
+   "name_he": "חומוס 500 גרם סוגת",
    "category": "hummus",
    "prices": {
     "shufersal": {
      "price": 9.9,
-     "name": "חומוס 500 גרם",
+     "name": "חומוס 500 גרם סוגת",
      "deal": null
+    },
+    "victory": {
+     "price": 9.2,
+     "name": "חומוס 500 גר סוגת",
+     "deal": {
+      "text": "2ב16חומוס 500 גר' סוגת",
+      "promo_price": 16.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
     }
    }
   },
   {
-   "barcode": "7296073753902",
-   "name_he": "חומוס 500 גרם המסעדה",
+   "barcode": "7290000208428",
+   "name_he": "חומוס שלם יכין 550 גרם",
    "category": "hummus",
    "prices": {
     "shufersal": {
-     "price": 14.9,
-     "name": "חומוס 500 גרם המסעדה",
+     "price": 10.0,
+     "name": "חומוס שלם יכין 550 גרם",
+     "deal": null
+    },
+    "victory": {
+     "price": 10.9,
+     "name": "חומוס שלם",
+     "deal": {
+      "text": "2ב16שימורי ירקות יכין/פ.מבורך",
+      "promo_price": 16.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290003727667",
+   "name_he": "חומוס מסעדה 1 ק\"ג צבר",
+   "category": "hummus",
+   "prices": {
+    "shufersal": {
+     "price": 16.9,
+     "name": "חומוס מסעדה 1 ק\"ג צבר",
+     "deal": null
+    },
+    "victory": {
+     "price": 18.9,
+     "name": "חומוס צבר 1 ק\"ג",
      "deal": null
     }
    }
   },
   {
-   "barcode": "7296073530374",
-   "name_he": "טחינה אורגנית גרין 500 ג",
-   "category": "tahini",
+   "barcode": "7290106576513",
+   "name_he": "חומוס מסעדה 400 גרם",
+   "category": "hummus",
    "prices": {
     "shufersal": {
-     "price": 17.9,
-     "name": "טחינה אורגנית גרין 500 ג",
-     "deal": {
-      "text": "2ב26 טחינה אורגנית 500 גרם-ישיר",
-      "promo_price": 26.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
+     "price": 12.5,
+     "name": "חומוס מסעדה 400 גרם",
+     "deal": null
+    },
+    "victory": {
+     "price": 10.9,
+     "name": "חומוס צבר 400 גרם",
+     "deal": null
     }
    }
   },
   {
-   "barcode": "7296073530381",
-   "name_he": "טחינה אורגנית מלאה500ג",
-   "category": "tahini",
+   "barcode": "7290106576537",
+   "name_he": "חומוס מסעדה צבר 700גרם",
+   "category": "hummus",
    "prices": {
     "shufersal": {
-     "price": 17.9,
-     "name": "טחינה אורגנית מלאה500ג",
-     "deal": {
-      "text": "2ב26 טחינה אורגנית 500 גרם-ישיר",
-      "promo_price": 26.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
+     "price": 11.9,
+     "name": "חומוס מסעדה צבר 700גרם",
+     "deal": null
+    },
+    "victory": {
+     "price": 12.9,
+     "name": "חומוס מסעדה צבר",
+     "deal": null
     }
    }
   },
   {
-   "barcode": "7296073596387",
-   "name_he": "טחינה גולמית 500 גרם סלה",
-   "category": "tahini",
+   "barcode": "7290122780314",
+   "name_he": "חומוס מרוואן26%טחינה225ג",
+   "category": "hummus",
    "prices": {
     "shufersal": {
-     "price": 14.9,
-     "name": "טחינה גולמית 500 גרם סלה",
-     "deal": {
-      "text": "2ב25 טחינה גולמית 500 גרם סלה-ישיר",
-      "promo_price": 25.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
+     "price": 10.9,
+     "name": "חומוס מרוואן26%טחינה225ג",
+     "deal": null
+    },
+    "victory": {
+     "price": 8.9,
+     "name": "חומוס אבו מרוואן 26% טחינה גולמית צבר",
+     "deal": null
     }
    }
   },
   {
-   "barcode": "7296073734345",
-   "name_he": "טחינה גולמית 500ג המערה",
-   "category": "tahini",
+   "barcode": "7290115202687",
+   "name_he": "חומוס עם חריף 375ג צבר",
+   "category": "hummus",
    "prices": {
     "shufersal": {
-     "price": 14.9,
-     "name": "טחינה גולמית 500ג המערה",
-     "deal": {
-      "text": "10 טחינה גולמית 500ג המערה-ישיר",
-      "promo_price": 10.0,
-      "min_qty": 1.0,
-      "club_only": false
-     }
+     "price": 13.9,
+     "name": "חומוס עם חריף 375ג צבר",
+     "deal": null
+    },
+    "victory": {
+     "price": 12.9,
+     "name": "חומוס עם חריף צבר",
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290106573628",
+   "name_he": "חומוס עם טחינה צבר 400גר",
+   "category": "hummus",
+   "prices": {
+    "shufersal": {
+     "price": 13.9,
+     "name": "חומוס עם טחינה צבר 400גר",
+     "deal": null
+    },
+    "victory": {
+     "price": 12.9,
+     "name": "חומוס עם טחינה צבר",
+     "deal": null
     }
    }
   },
@@ -3868,95 +3458,125 @@
       "min_qty": 1.0,
       "club_only": false
      }
-    }
-   }
-  },
-  {
-   "barcode": "7296073753780",
-   "name_he": "טחינה חריפה250ג המסעדה",
-   "category": "tahini",
-   "prices": {
-    "shufersal": {
-     "price": 12.9,
-     "name": "טחינה חריפה250ג המסעדה",
+    },
+    "victory": {
+     "price": 18.9,
+     "name": "טחינה שומשום טהור",
      "deal": {
-      "text": "2ב22 סלטים 250גרם,ללא:ביצים,טונה,חצ-ישיר",
-      "promo_price": 22.0,
-      "min_qty": 2.0,
+      "text": "12.90טחינה משומשום מלא אל ארז 500 גר סוגת",
+      "promo_price": 12.9,
+      "min_qty": 1.0,
       "club_only": false
      }
     }
    }
   },
   {
-   "barcode": "7296073755340",
-   "name_he": "טחינה 500 גרם הר אבן",
+   "barcode": "7290001216231",
+   "name_he": "טחינה מלאה 500ג אל ארז",
+   "category": "tahini",
+   "prices": {
+    "shufersal": {
+     "price": 19.9,
+     "name": "טחינה מלאה 500ג אל ארז",
+     "deal": null
+    },
+    "victory": {
+     "price": 18.9,
+     "name": "טחינה שומשום מלא טהור",
+     "deal": {
+      "text": "12.90טחינה משומשום מלא אל ארז 500 גר סוגת",
+      "promo_price": 12.9,
+      "min_qty": 1.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290106577282",
+   "name_he": "טחינה אמיתית 400 גרם צבר",
    "category": "tahini",
    "prices": {
     "shufersal": {
      "price": 14.9,
-     "name": "טחינה 500 גרם הר אבן",
+     "name": "טחינה אמיתית 400 גרם צבר",
+     "deal": null
+    },
+    "victory": {
+     "price": 13.9,
+     "name": "טחינה צבר",
      "deal": null
     }
    }
   },
   {
-   "barcode": "7290016276169",
-   "name_he": "טחינה אהרוני 500 גרם",
+   "barcode": "7290011800840",
+   "name_he": "טחינה בלאדי400 גרם צבר",
    "category": "tahini",
    "prices": {
     "shufersal": {
-     "price": 13.0,
-     "name": "טחינה אהרוני 500 גרם",
+     "price": 18.5,
+     "name": "טחינה בלאדי400 גרם צבר",
+     "deal": null
+    },
+    "victory": {
+     "price": 17.9,
+     "name": "טחינה בלאדי צבר",
      "deal": null
     }
    }
   },
   {
-   "barcode": "7296073754459",
-   "name_he": "קורנפלקס 750 גרם MONRO",
-   "category": "cornflakes",
+   "barcode": "7290001216057",
+   "name_he": "טחינה גולמית 1קג אל ארז",
+   "category": "tahini",
    "prices": {
     "shufersal": {
-     "price": 16.9,
-     "name": "קורנפלקס 750 גרם MONRO",
-     "deal": {
-      "text": "14.90 קורנפלקס 750 גרם -MONROישיר",
-      "promo_price": 14.9,
-      "min_qty": 1.0,
-      "club_only": false
-     }
+     "price": 32.9,
+     "name": "טחינה גולמית 1קג אל ארז",
+     "deal": null
+    },
+    "victory": {
+     "price": 32.9,
+     "name": "טחינה שומשום טהור",
+     "deal": null
     }
    }
   },
   {
-   "barcode": "7296073753513",
-   "name_he": "קורנפלקס 750ג Cereals+",
-   "category": "cornflakes",
+   "barcode": "7290001216705",
+   "name_he": "טחינה גולמית בבקבוק לחיץ",
+   "category": "tahini",
    "prices": {
     "shufersal": {
+     "price": 15.9,
+     "name": "טחינה גולמית בבקבוק לחיץ",
+     "deal": null
+    },
+    "victory": {
      "price": 16.9,
-     "name": "קורנפלקס 750ג Cereals+",
-     "deal": {
-      "text": "14.90 קורנפלקס 750ג -+Cerealsישיר",
-      "promo_price": 14.9,
-      "min_qty": 1.0,
-      "club_only": false
-     }
+     "name": "טחינה גולמית מעודנת אל ארז בקבוק לחיץ",
+     "deal": null
     }
    }
   },
   {
-   "barcode": "7290017325910",
-   "name_he": "קורנפלקס אורגני הרדוף375",
+   "barcode": "7290112494351",
+   "name_he": "קורנפלקס אלופים בדץ 850ג",
    "category": "cornflakes",
    "prices": {
     "shufersal": {
-     "price": 24.9,
-     "name": "קורנפלקס אורגני הרדוף375",
+     "price": 19.9,
+     "name": "קורנפלקס אלופים בדץ 850ג",
+     "deal": null
+    },
+    "victory": {
+     "price": 21.9,
+     "name": "קורנפלקס של אלופים 850 גרבדצ תלמה",
      "deal": {
-      "text": "21.90 קורנפלקס אורגני הרדוף-375ישיר",
-      "promo_price": 21.9,
+      "text": "20.90קורנפלקס של אלופים 850 גר' תלמה",
+      "promo_price": 20.9,
       "min_qty": 1.0,
       "club_only": false
      }
@@ -3977,52 +3597,11 @@
       "min_qty": 2.0,
       "club_only": false
      }
-    }
-   }
-  },
-  {
-   "barcode": "7290020505606",
-   "name_he": "קורנפלקס לל\"ג500ג תוצרת",
-   "category": "cornflakes",
-   "prices": {
-    "shufersal": {
-     "price": 17.9,
-     "name": "קורנפלקס לל\"ג500ג תוצרת",
-     "deal": {
-      "text": "2ב28 קורנפלקס ללא גלוטן 500 גרם-ישיר",
-      "promo_price": 28.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290112494351",
-   "name_he": "קורנפלקס אלופים בדץ 850ג",
-   "category": "cornflakes",
-   "prices": {
-    "shufersal": {
-     "price": 19.9,
-     "name": "קורנפלקס אלופים בדץ 850ג",
+    },
+    "victory": {
+     "price": 21.9,
+     "name": "קורנפלקס דבש דגני בוקר",
      "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290119500383",
-   "name_he": "שוקולד חלב ללתס100ג טוסו",
-   "category": "chocolate",
-   "prices": {
-    "shufersal": {
-     "price": 16.9,
-     "name": "שוקולד חלב ללתס100ג טוסו",
-     "deal": {
-      "text": "2ב28 שוקולד ללא תוספת סוכר 100 גרם-ישיר",
-      "promo_price": 28.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
     }
    }
   },
@@ -4040,90 +3619,15 @@
       "min_qty": 2.0,
       "club_only": false
      }
-    }
-   }
-  },
-  {
-   "barcode": "7296073141143",
-   "name_he": "שוקולד חלב שוויצרי 100ג",
-   "category": "chocolate",
-   "prices": {
-    "shufersal": {
+    },
+    "victory": {
      "price": 8.9,
-     "name": "שוקולד חלב שוויצרי 100ג",
+     "name": "שוקולד חלב עוגיות וניל",
      "deal": {
-      "text": "3ב20 שוקולד חלב/מריר/לבן 100 גרם-ישיר",
-      "promo_price": 20.0,
-      "min_qty": 3.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290112351104",
-   "name_he": "שוקולד חלב+פצפצי אורז100",
-   "category": "chocolate",
-   "prices": {
-    "shufersal": {
-     "price": 8.9,
-     "name": "שוקולד חלב+פצפצי אורז100",
-     "deal": {
-      "text": "2ב16 שוקולד פרה 85-100 גרם-ישיר",
-      "promo_price": 16.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073747734",
-   "name_he": "שוקולד חלב100ג פפה",
-   "category": "chocolate",
-   "prices": {
-    "shufersal": {
-     "price": 8.9,
-     "name": "שוקולד חלב100ג פפה",
-     "deal": {
-      "text": "3ב20 שוקולד חלב/מריר/לבן 100 גרם-ישיר",
-      "promo_price": 20.0,
-      "min_qty": 3.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "4044889004571",
-   "name_he": "שוקולד לבן ווניל אורגני",
-   "category": "chocolate",
-   "prices": {
-    "shufersal": {
-     "price": 17.9,
-     "name": "שוקולד לבן ווניל אורגני",
-     "deal": {
-      "text": "14.90 שוקולד לבן וניל/קלאסי/אגוזי ל-ישיר",
-      "promo_price": 14.9,
+      "text": "4.90 טבלאות שוקולד פרה - מקס ויקטורי",
+      "promo_price": 4.9,
       "min_qty": 1.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073747741",
-   "name_he": "שוקולד לבן מעולה100ג פפה",
-   "category": "chocolate",
-   "prices": {
-    "shufersal": {
-     "price": 7.9,
-     "name": "שוקולד לבן מעולה100ג פפה",
-     "deal": {
-      "text": "3ב20 שוקולד חלב/מריר/לבן 100 גרם-ישיר",
-      "promo_price": 20.0,
-      "min_qty": 3.0,
-      "club_only": false
+      "club_only": true
      }
     }
    }
@@ -4142,6 +3646,178 @@
       "min_qty": 2.0,
       "club_only": false
      }
+    },
+    "victory": {
+     "price": 8.9,
+     "name": "פרה שוקולד לבן עוגיות",
+     "deal": {
+      "text": "4.90 טבלאות שוקולד פרה - מקס ויקטורי",
+      "promo_price": 4.9,
+      "min_qty": 1.0,
+      "club_only": true
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290018893609",
+   "name_he": "שוקולד מריר 85% 100גרם",
+   "category": "chocolate",
+   "prices": {
+    "shufersal": {
+     "price": 12.9,
+     "name": "שוקולד מריר 85% 100גרם",
+     "deal": {
+      "text": "2ב25 צוקטה שוקולד מריר 85%-70% -100ישי",
+      "promo_price": 25.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 11.9,
+     "name": "צ'וקטה שוקולד מריר 85% 100 ג",
+     "deal": {
+      "text": "2ב20טבלאות שוקולד מריר 100 גר' צ'וקטה",
+      "promo_price": 20.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "3046920029674",
+   "name_he": "שוקולד מריר לינדט מלח 10",
+   "category": "chocolate",
+   "prices": {
+    "shufersal": {
+     "price": 22.9,
+     "name": "שוקולד מריר לינדט מלח 10",
+     "deal": {
+      "text": "2ב40 שוקולד אקסלנס 50-100 גרם-ישיר",
+      "promo_price": 40.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 23.9,
+     "name": "שוקולד מריר",
+     "deal": {
+      "text": "19.90טבלאות שוקולד לינדט אקסלנס 100 גר",
+      "promo_price": 19.9,
+      "min_qty": 1.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290000170077",
+   "name_he": "שוקולד מריר100ג פרה עלית",
+   "category": "chocolate",
+   "prices": {
+    "shufersal": {
+     "price": 8.9,
+     "name": "שוקולד מריר100ג פרה עלית",
+     "deal": {
+      "text": "2ב16 שוקולד פרה 85-100 גרם-ישיר",
+      "promo_price": 16.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 8.9,
+     "name": "שוקולד פרה מריר",
+     "deal": {
+      "text": "4.90 טבלאות שוקולד פרה - מקס ויקטורי",
+      "promo_price": 4.9,
+      "min_qty": 1.0,
+      "club_only": true
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290000170053",
+   "name_he": "שוקולד פרה חלב 100ג עלית",
+   "category": "chocolate",
+   "prices": {
+    "shufersal": {
+     "price": 8.9,
+     "name": "שוקולד פרה חלב 100ג עלית",
+     "deal": {
+      "text": "2ב16 שוקולד פרה 85-100 גרם-ישיר",
+      "promo_price": 16.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 8.9,
+     "name": "שוקולד פרה חלב",
+     "deal": {
+      "text": "4.90 טבלאות שוקולד פרה - מקס ויקטורי",
+      "promo_price": 4.9,
+      "min_qty": 1.0,
+      "club_only": true
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290119390731",
+   "name_he": "שוקולד פרה חלב בדצ100ג",
+   "category": "chocolate",
+   "prices": {
+    "shufersal": {
+     "price": 8.9,
+     "name": "שוקולד פרה חלב בדצ100ג",
+     "deal": {
+      "text": "2ב16 שוקולד פרה 85-100 גרם-ישיר",
+      "promo_price": 16.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 8.9,
+     "name": "שוקולד פרה חלב",
+     "deal": {
+      "text": "4.90 טבלאות שוקולד פרה - מקס ויקטורי",
+      "promo_price": 4.9,
+      "min_qty": 1.0,
+      "club_only": true
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290112348548",
+   "name_he": "שוקולד פרה לבן 100 גרם",
+   "category": "chocolate",
+   "prices": {
+    "shufersal": {
+     "price": 8.9,
+     "name": "שוקולד פרה לבן 100 גרם",
+     "deal": {
+      "text": "2ב16 שוקולד פרה 85-100 גרם-ישיר",
+      "promo_price": 16.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 8.9,
+     "name": "פרה שוקולד לבן מעולה",
+     "deal": {
+      "text": "4.90 טבלאות שוקולד פרה - מקס ויקטורי",
+      "promo_price": 4.9,
+      "min_qty": 1.0,
+      "club_only": true
+     }
     }
    }
   },
@@ -4159,6 +3835,16 @@
       "min_qty": 1.0,
       "club_only": false
      }
+    },
+    "victory": {
+     "price": 15.9,
+     "name": "חטיף במבה מארז",
+     "deal": {
+      "text": "3ב33מארז במבה 10 יח'/מארז במבה קרם נוגט 5 יח' אסם",
+      "promo_price": 33.0,
+      "min_qty": 3.0,
+      "club_only": false
+     }
     }
    }
   },
@@ -4172,6 +3858,16 @@
      "name": "במבה 80 גרם אסם",
      "deal": {
       "text": "9ב30 חטיפים מלוחים אסם 40-80 גרם-ישיר",
+      "promo_price": 30.0,
+      "min_qty": 9.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 4.9,
+     "name": "חטיף במבה קלאסית כלפ",
+     "deal": {
+      "text": "9ב30חטיפים בודד אסם",
       "promo_price": 30.0,
       "min_qty": 9.0,
       "club_only": false
@@ -4193,6 +3889,16 @@
       "min_qty": 9.0,
       "club_only": false
      }
+    },
+    "victory": {
+     "price": 4.9,
+     "name": "חטיף במבה תינוק",
+     "deal": {
+      "text": "9ב30חטיפים בודד אסם",
+      "promo_price": 30.0,
+      "min_qty": 9.0,
+      "club_only": false
+     }
     }
    }
   },
@@ -4206,6 +3912,16 @@
      "name": "במבה מאנצ' ברביקיו60גרם",
      "deal": {
       "text": "9ב30 חטיפים מלוחים אסם 40-80 גרם-ישיר",
+      "promo_price": 30.0,
+      "min_qty": 9.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 5.5,
+     "name": "חטיף במבה מאנצ' ברביקיו 60 גרם",
+     "deal": {
+      "text": "9ב30חטיפים בודד אסם",
       "promo_price": 30.0,
       "min_qty": 9.0,
       "club_only": false
@@ -4227,6 +3943,16 @@
       "min_qty": 9.0,
       "club_only": false
      }
+    },
+    "victory": {
+     "price": 5.5,
+     "name": "חטיף במבה במילוי נוגט",
+     "deal": {
+      "text": "9ב30חטיפים בודד אסם",
+      "promo_price": 30.0,
+      "min_qty": 9.0,
+      "club_only": false
+     }
     }
    }
   },
@@ -4239,6 +3965,16 @@
      "price": 4.9,
      "name": "במבה ביסלי ברביקיו מיק70",
      "deal": null
+    },
+    "victory": {
+     "price": 5.0,
+     "name": "חטיף במבה ביסלי מיקס ברביקיו",
+     "deal": {
+      "text": "9ב30חטיפים בודד אסם",
+      "promo_price": 30.0,
+      "min_qty": 9.0,
+      "club_only": false
+     }
     }
    }
   },
@@ -4251,6 +3987,16 @@
      "price": 4.9,
      "name": "במבה ביסלי גריל מיקס 70ג",
      "deal": null
+    },
+    "victory": {
+     "price": 5.0,
+     "name": "חטיף במבה ביסלי מיקס גריל",
+     "deal": {
+      "text": "9ב30חטיפים בודד אסם",
+      "promo_price": 30.0,
+      "min_qty": 9.0,
+      "club_only": false
+     }
     }
    }
   },
@@ -4263,6 +4009,16 @@
      "price": 11.9,
      "name": "במבה חטיף בוטנים 200 גרם",
      "deal": null
+    },
+    "victory": {
+     "price": 11.5,
+     "name": "חטיף במבה קלאסית ענק",
+     "deal": {
+      "text": "במבה מאנצ'/ביסלי במבה מיקס/דובונים 100 גר'/במבה 200 גר' אסם",
+      "promo_price": 18.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
     }
    }
   },
@@ -4280,6 +4036,16 @@
       "min_qty": 2.0,
       "club_only": false
      }
+    },
+    "victory": {
+     "price": 8.9,
+     "name": "חטיף ביסלי בטעם בצל אריזה גדולה",
+     "deal": {
+      "text": "3ב18ביסלי 200 גר' בטעמים אסם",
+      "promo_price": 18.0,
+      "min_qty": 3.0,
+      "club_only": false
+     }
     }
    }
   },
@@ -4293,6 +4059,16 @@
      "name": "ביסלי בצל 70 גרם",
      "deal": {
       "text": "9ב30 חטיפים מלוחים אסם 40-80 גרם-ישיר",
+      "promo_price": 30.0,
+      "min_qty": 9.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 4.9,
+     "name": "חטיף ביסלי בטעם בצל",
+     "deal": {
+      "text": "9ב30חטיפים בודד אסם",
       "promo_price": 30.0,
       "min_qty": 9.0,
       "club_only": false
@@ -4314,6 +4090,16 @@
       "min_qty": 2.0,
       "club_only": false
      }
+    },
+    "victory": {
+     "price": 8.9,
+     "name": "חטיף ביסלי בטעם ברביקיו אריזה גדולה",
+     "deal": {
+      "text": "3ב18ביסלי 200 גר' בטעמים אסם",
+      "promo_price": 18.0,
+      "min_qty": 3.0,
+      "club_only": false
+     }
     }
    }
   },
@@ -4327,6 +4113,16 @@
      "name": "ביסלי ברביקיו 70 גרם",
      "deal": {
       "text": "9ב30 חטיפים מלוחים אסם 40-80 גרם-ישיר",
+      "promo_price": 30.0,
+      "min_qty": 9.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 4.9,
+     "name": "חטיף ביסלי בטעם ברביקיו",
+     "deal": {
+      "text": "9ב30חטיפים בודד אסם",
       "promo_price": 30.0,
       "min_qty": 9.0,
       "club_only": false
@@ -4348,6 +4144,16 @@
       "min_qty": 2.0,
       "club_only": false
      }
+    },
+    "victory": {
+     "price": 8.9,
+     "name": "חטיף ביסלי בטעם גריל אריזה גדולה",
+     "deal": {
+      "text": "3ב18ביסלי 200 גר' בטעמים אסם",
+      "promo_price": 18.0,
+      "min_qty": 3.0,
+      "club_only": false
+     }
     }
    }
   },
@@ -4361,6 +4167,16 @@
      "name": "ביסלי גריל 70 גרם",
      "deal": {
       "text": "9ב30 חטיפים מלוחים אסם 40-80 גרם-ישיר",
+      "promo_price": 30.0,
+      "min_qty": 9.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 4.9,
+     "name": "חטיף ביסלי בטעם גריל",
+     "deal": {
+      "text": "9ב30חטיפים בודד אסם",
       "promo_price": 30.0,
       "min_qty": 9.0,
       "club_only": false
@@ -4382,6 +4198,16 @@
       "min_qty": 9.0,
       "club_only": false
      }
+    },
+    "victory": {
+     "price": 4.9,
+     "name": "חטיף ביסלי בטעם פולנטה פרמז'ן",
+     "deal": {
+      "text": "9ב30חטיפים בודד אסם",
+      "promo_price": 30.0,
+      "min_qty": 9.0,
+      "club_only": false
+     }
     }
    }
   },
@@ -4399,20 +4225,35 @@
       "min_qty": 9.0,
       "club_only": false
      }
+    },
+    "victory": {
+     "price": 4.9,
+     "name": "חטיף ביסלי בטעם צ'ורוס חריף",
+     "deal": {
+      "text": "9ב30חטיפים בודד אסם",
+      "promo_price": 30.0,
+      "min_qty": 9.0,
+      "club_only": false
+     }
     }
    }
   },
   {
-   "barcode": "7290000176093",
-   "name_he": "קפה אלדין טורקי ואקום200",
+   "barcode": "7290005201882",
+   "name_he": "קפה טורקי 200 גרם עלית",
    "category": "coffee",
    "prices": {
     "shufersal": {
-     "price": 20.9,
-     "name": "קפה אלדין טורקי ואקום200",
+     "price": 19.9,
+     "name": "קפה טורקי 200 גרם עלית",
+     "deal": null
+    },
+    "victory": {
+     "price": 19.9,
+     "name": "קפה עלית טורקי 200 גרם",
      "deal": {
-      "text": "18.90 קפה אלדין טורקי ואקום-200ישיר",
-      "promo_price": 18.9,
+      "text": "9.90קפה טורקי 200 גר' שקית עלית מעל 150 מוגבל ל2 יח'",
+      "promo_price": 9.9,
       "min_qty": 1.0,
       "club_only": false
      }
@@ -4420,33 +4261,21 @@
    }
   },
   {
-   "barcode": "7296073134534",
-   "name_he": "קפה טורקי 100 גרם נאגי",
+   "barcode": "7290002771364",
+   "name_he": "קפה קלוי וטחון בלי הל200",
    "category": "coffee",
    "prices": {
     "shufersal": {
-     "price": 8.9,
-     "name": "קפה טורקי 100 גרם נאגי",
+     "price": 17.9,
+     "name": "קפה קלוי וטחון בלי הל200",
+     "deal": null
+    },
+    "victory": {
+     "price": 17.9,
+     "name": "קפה קלוי וטחון בלי הל",
      "deal": {
-      "text": "2ב15 קפה טורקי 100 גרם נאגי-ישיר",
-      "promo_price": 15.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073755296",
-   "name_he": "קפה מגורען 200ג ARNESTO",
-   "category": "coffee",
-   "prices": {
-    "shufersal": {
-     "price": 28.9,
-     "name": "קפה מגורען 200ג ARNESTO",
-     "deal": {
-      "text": "19.90 קפה מגורען 200ג -ARNESTOישיר",
-      "promo_price": 19.9,
+      "text": "15.90קפה עם הל אל נחלה 200 גר סוגת",
+      "promo_price": 15.9,
       "min_qty": 1.0,
       "club_only": false
      }
@@ -4454,33 +4283,21 @@
    }
   },
   {
-   "barcode": "7296073219255",
-   "name_he": "קפה נמס 200ג MONRO",
+   "barcode": "7290002771357",
+   "name_he": "קפה קלוי וטחון עם הל200ג",
    "category": "coffee",
    "prices": {
     "shufersal": {
-     "price": 24.9,
-     "name": "קפה נמס 200ג MONRO",
+     "price": 17.9,
+     "name": "קפה קלוי וטחון עם הל200ג",
+     "deal": null
+    },
+    "victory": {
+     "price": 17.9,
+     "name": "קפה עם הל אל נחלה 200 גר סוגת",
      "deal": {
-      "text": "21.90 קפה נמס 200ג -MONROישיר",
-      "promo_price": 21.9,
-      "min_qty": 1.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "4002720005736",
-   "name_he": "קפה פילטר מליטה 250 גרם",
-   "category": "coffee",
-   "prices": {
-    "shufersal": {
-     "price": 31.9,
-     "name": "קפה פילטר מליטה 250 גרם",
-     "deal": {
-      "text": "28.90 קפה פילטר מליטה 250 גרם-ישיר",
-      "promo_price": 28.9,
+      "text": "15.90קפה עם הל אל נחלה 200 גר סוגת",
+      "promo_price": 15.9,
       "min_qty": 1.0,
       "club_only": false
      }
@@ -4501,47 +4318,89 @@
       "min_qty": 2.0,
       "club_only": false
      }
-    }
-   }
-  },
-  {
-   "barcode": "7290005201882",
-   "name_he": "קפה טורקי 200 גרם עלית",
-   "category": "coffee",
-   "prices": {
-    "shufersal": {
-     "price": 19.9,
-     "name": "קפה טורקי 200 גרם עלית",
+    },
+    "victory": {
+     "price": 29.9,
+     "name": "ג'ייקובס קרונונג קפה נמס צנצנת 190 גרם",
      "deal": null
     }
    }
   },
   {
-   "barcode": "7290100852606",
-   "name_he": "קפה טורקי 4*100ג עלית",
+   "barcode": "7290002771395",
+   "name_he": "קפה שחור 100ג אל נחלה",
    "category": "coffee",
    "prices": {
     "shufersal": {
-     "price": 35.9,
-     "name": "קפה טורקי 4*100ג עלית",
+     "price": 9.9,
+     "name": "קפה שחור 100ג אל נחלה",
      "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "5060319120078",
-   "name_he": "תה איבנינג אורגני 30 גרם",
-   "category": "tea",
-   "prices": {
-    "shufersal": {
-     "price": 18.9,
-     "name": "תה איבנינג אורגני 30 גרם",
+    },
+    "victory": {
+     "price": 9.9,
+     "name": "קפה שחור ללא הל אל נחלה 100 גר סוגת",
      "deal": {
-      "text": "16.90 תה אורגני 30-40 גרם-ישיר",
-      "promo_price": 16.9,
-      "min_qty": 1.0,
+      "text": "2ב18קפה שחור אל נח'לה 100 גר'",
+      "promo_price": 18.0,
+      "min_qty": 2.0,
       "club_only": false
      }
+    }
+   }
+  },
+  {
+   "barcode": "7290002771388",
+   "name_he": "קפה שחור+הל 100ג אל נחלה",
+   "category": "coffee",
+   "prices": {
+    "shufersal": {
+     "price": 9.9,
+     "name": "קפה שחור+הל 100ג אל נחלה",
+     "deal": null
+    },
+    "victory": {
+     "price": 9.9,
+     "name": "קפה שחור קלוי וטחון 100 גרם עם הל טורקי",
+     "deal": {
+      "text": "2ב18קפה שחור אל נח'לה 100 גר'",
+      "promo_price": 18.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290000176062",
+   "name_he": "קפה טורקי צלופן100ג עלית",
+   "category": "coffee",
+   "prices": {
+    "shufersal": {
+     "price": 11.5,
+     "name": "קפה טורקי צלופן100ג עלית",
+     "deal": null
+    },
+    "victory": {
+     "price": 11.9,
+     "name": "קפה עלית טורקי 100 גרם",
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290000176079",
+   "name_he": "קפה טורקי+הל 100ג עלית",
+   "category": "coffee",
+   "prices": {
+    "shufersal": {
+     "price": 9.9,
+     "name": "קפה טורקי+הל 100ג עלית",
+     "deal": null
+    },
+    "victory": {
+     "price": 11.3,
+     "name": "קפה עלית טורקי עם הל",
+     "deal": null
     }
    }
   },
@@ -4559,37 +4418,13 @@
       "min_qty": 1.0,
       "club_only": false
      }
-    }
-   }
-  },
-  {
-   "barcode": "7290000345277",
-   "name_he": "תה ויסוצקי 50שק1.5* גרם",
-   "category": "tea",
-   "prices": {
-    "shufersal": {
-     "price": 12.9,
-     "name": "תה ויסוצקי 50שק1.5* גרם",
+    },
+    "victory": {
+     "price": 28.9,
+     "name": "ארל גריי",
      "deal": {
-      "text": "11.90 תה ויסוצקי קלאסיק 50 שקיקים-ישיר",
-      "promo_price": 11.9,
-      "min_qty": 1.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "5060319120115",
-   "name_he": "תה ירוק אורגני 40 גרם",
-   "category": "tea",
-   "prices": {
-    "shufersal": {
-     "price": 18.9,
-     "name": "תה ירוק אורגני 40 גרם",
-     "deal": {
-      "text": "16.90 תה אורגני 30-40 גרם-ישיר",
-      "promo_price": 16.9,
+      "text": "19.90תה ארל גריי 50 שקיקים ויסוצקי",
+      "promo_price": 19.9,
       "min_qty": 1.0,
       "club_only": false
      }
@@ -4606,6 +4441,16 @@
      "name": "תה ירוק ארל גריי25שק1.5X",
      "deal": {
       "text": "2ב44 תה ירוק ויסוצקי 25 שקיקים-ישיר",
+      "promo_price": 44.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 25.9,
+     "name": "תה ירוק ארל גריי ויסוצקי) (25",
+     "deal": {
+      "text": "2ב44תה ירוק 25 שקיקים ויסוצקי",
       "promo_price": 44.0,
       "min_qty": 2.0,
       "club_only": false
@@ -4627,20 +4472,13 @@
       "min_qty": 2.0,
       "club_only": false
      }
-    }
-   }
-  },
-  {
-   "barcode": "7296073731184",
-   "name_he": "תה ירוק גינגר+לימונית20ש",
-   "category": "tea",
-   "prices": {
-    "shufersal": {
-     "price": 17.9,
-     "name": "תה ירוק גינגר+לימונית20ש",
+    },
+    "victory": {
+     "price": 25.9,
+     "name": "תה ירוק ג`ינג`ר חריף ויסוצקי) (25",
      "deal": {
-      "text": "2ב35 תה ירוק/צאי מסאלה 20שקיקים-.1*ישי",
-      "promo_price": 35.0,
+      "text": "2ב44תה ירוק 25 שקיקים ויסוצקי",
+      "promo_price": 44.0,
       "min_qty": 2.0,
       "club_only": false
      }
@@ -4648,16 +4486,134 @@
    }
   },
   {
-   "barcode": "4605246003738",
-   "name_he": "תה ירוק יסמין 25 שקיקים",
+   "barcode": "7290001491010",
+   "name_he": "תה ירוק יסמין25שק*1.5גרם",
    "category": "tea",
    "prices": {
     "shufersal": {
-     "price": 14.9,
-     "name": "תה ירוק יסמין 25 שקיקים",
+     "price": 24.9,
+     "name": "תה ירוק יסמין25שק*1.5גרם",
      "deal": {
-      "text": "2ב18 תה שחור/ירוק/חליטות 20-25שקיקי-ישיר",
-      "promo_price": 18.0,
+      "text": "2ב44 תה ירוק ויסוצקי 25 שקיקים-ישיר",
+      "promo_price": 44.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 25.9,
+     "name": "תה ירוק יסמין ויסוצקי) (25",
+     "deal": {
+      "text": "2ב44תה ירוק 25 שקיקים ויסוצקי",
+      "promo_price": 44.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290000347752",
+   "name_he": "תה ירוק לימונ.ולואיזה25ש",
+   "category": "tea",
+   "prices": {
+    "shufersal": {
+     "price": 24.9,
+     "name": "תה ירוק לימונ.ולואיזה25ש",
+     "deal": {
+      "text": "2ב44 תה ירוק ויסוצקי 25 שקיקים-ישיר",
+      "promo_price": 44.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 25.9,
+     "name": "ויסוצקי ירוק לימונית ולואיזה",
+     "deal": {
+      "text": "2ב44תה ירוק 25 שקיקים ויסוצקי",
+      "promo_price": 44.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290006251374",
+   "name_he": "תה ירוק לימונית+גינגר25",
+   "category": "tea",
+   "prices": {
+    "shufersal": {
+     "price": 24.9,
+     "name": "תה ירוק לימונית+גינגר25",
+     "deal": {
+      "text": "2ב44 תה ירוק ויסוצקי 25 שקיקים-ישיר",
+      "promo_price": 44.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 25.9,
+     "name": "תה ירוק לימונית וגינגר 25 ויסוצקי",
+     "deal": {
+      "text": "2ב44תה ירוק 25 שקיקים ויסוצקי",
+      "promo_price": 44.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290000347738",
+   "name_he": "תה ירוק נענע 25 שק*1.5גר",
+   "category": "tea",
+   "prices": {
+    "shufersal": {
+     "price": 24.9,
+     "name": "תה ירוק נענע 25 שק*1.5גר",
+     "deal": {
+      "text": "2ב44 תה ירוק ויסוצקי 25 שקיקים-ישיר",
+      "promo_price": 44.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 25.9,
+     "name": "תה ירוק נענע 25 ויסוצקי",
+     "deal": {
+      "text": "2ב44תה ירוק 25 שקיקים ויסוצקי",
+      "promo_price": 44.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290014002982",
+   "name_he": "תה ירוק סטיביה+לימונית25",
+   "category": "tea",
+   "prices": {
+    "shufersal": {
+     "price": 24.9,
+     "name": "תה ירוק סטיביה+לימונית25",
+     "deal": {
+      "text": "2ב44 תה ירוק ויסוצקי 25 שקיקים-ישיר",
+      "promo_price": 44.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 25.9,
+     "name": "תה ירוק סטיביה 25 שקיקים",
+     "deal": {
+      "text": "2ב44תה ירוק 25 שקיקים ויסוצקי",
+      "promo_price": 44.0,
       "min_qty": 2.0,
       "club_only": false
      }
@@ -4673,6 +4629,11 @@
      "price": 9.2,
      "name": "מים מינרליים בורגומי500",
      "deal": null
+    },
+    "victory": {
+     "price": 7.5,
+     "name": "מים מינרלים 500 מל בקבוק בורזוימי",
+     "deal": null
     }
    }
   },
@@ -4684,6 +4645,11 @@
     "shufersal": {
      "price": 12.0,
      "name": "מים מינרליים מי עדן 4*1ל",
+     "deal": null
+    },
+    "victory": {
+     "price": 9.9,
+     "name": "מים מי עדן 1 ל' (4",
      "deal": null
     }
    }
@@ -4697,6 +4663,11 @@
      "price": 15.9,
      "name": "מים מינרליים מי עדן6*1.5",
      "deal": null
+    },
+    "victory": {
+     "price": 15.5,
+     "name": "מים מי עדן 1.5 (6",
+     "deal": null
     }
    }
   },
@@ -4709,6 +4680,11 @@
      "price": 15.5,
      "name": "מים מינרליים מי עדן6*500",
      "deal": null
+    },
+    "victory": {
+     "price": 14.9,
+     "name": "מים מי עדן ס' 0.5 6",
+     "deal": null
     }
    }
   },
@@ -4720,6 +4696,11 @@
     "shufersal": {
      "price": 16.9,
      "name": "מים מינרליים מי עדן6*750",
+     "deal": null
+    },
+    "victory": {
+     "price": 16.9,
+     "name": "מים עדן ס' 0.75 6",
      "deal": null
     }
    }
@@ -4738,6 +4719,11 @@
       "min_qty": 2.0,
       "club_only": false
      }
+    },
+    "victory": {
+     "price": 7.2,
+     "name": "קוקה קולה זירו",
+     "deal": null
     }
    }
   },
@@ -4749,6 +4735,11 @@
     "shufersal": {
      "price": 8.5,
      "name": "קולה דיאט בקבוק 1.5 ל",
+     "deal": null
+    },
+    "victory": {
+     "price": 8.2,
+     "name": "דיאט קוקה-קולה",
      "deal": null
     }
    }
@@ -4762,6 +4753,11 @@
      "price": 8.5,
      "name": "קולה זירו לימון 1.5 ליטר",
      "deal": null
+    },
+    "victory": {
+     "price": 8.2,
+     "name": "קולה ZERO לימון",
+     "deal": null
     }
    }
   },
@@ -4773,6 +4769,11 @@
     "shufersal": {
      "price": 8.5,
      "name": "קולה זירו נטול קפאין1.5ל",
+     "deal": null
+    },
+    "victory": {
+     "price": 8.2,
+     "name": "קולה זירו נטול קפאין",
      "deal": null
     }
    }
@@ -4786,91 +4787,11 @@
      "price": 8.9,
      "name": "קולה זירו קלאסי 350 מ\"ל",
      "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290016682243",
-   "name_he": "מיץ 100%אשכולית אדומה 1ל",
-   "category": "juice",
-   "prices": {
-    "shufersal": {
-     "price": 15.9,
-     "name": "מיץ 100%אשכולית אדומה 1ל",
-     "deal": {
-      "text": "14.60 פקדון מיץ 100%אשכולית אדומה -1ישיר",
-      "promo_price": 14.9,
-      "min_qty": 1.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "76106071",
-   "name_he": "מיץ ליים משומר 200 מ\"ל",
-   "category": "juice",
-   "prices": {
-    "shufersal": {
-     "price": 8.9,
-     "name": "מיץ ליים משומר 200 מ\"ל",
-     "deal": {
-      "text": "2ב15 לימונית מיץ לימון משומר 200 מ-\"ישיר",
-      "promo_price": 15.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073724544",
-   "name_he": "מיץ לימון זכוכית250",
-   "category": "juice",
-   "prices": {
-    "shufersal": {
-     "price": 7.9,
-     "name": "מיץ לימון זכוכית250",
-     "deal": {
-      "text": "2ב13 מיץ לימון טבעי זכוכית-250ישיר",
-      "promo_price": 13.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073724506",
-   "name_he": "מיץ לימון משומר 200 מ\"ל",
-   "category": "juice",
-   "prices": {
-    "shufersal": {
-     "price": 7.9,
-     "name": "מיץ לימון משומר 200 מ\"ל",
-     "deal": {
-      "text": "3ב10 מיץ לימון משומר 200 מ\"ל-ישיר",
-      "promo_price": 10.0,
-      "min_qty": 3.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073724537",
-   "name_he": "מיץ לימון משומר 500 מ\"ל",
-   "category": "juice",
-   "prices": {
-    "shufersal": {
-     "price": 9.9,
-     "name": "מיץ לימון משומר 500 מ\"ל",
-     "deal": {
-      "text": "2ב16 מיץ לימון משומר 500 מ\"ל-ישיר",
-      "promo_price": 16.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
+    },
+    "victory": {
+     "price": 8.5,
+     "name": "קוקה קולה זירו קלאסי",
+     "deal": null
     }
    }
   },
@@ -4888,19 +4809,29 @@
       "min_qty": 2.0,
       "club_only": false
      }
+    },
+    "victory": {
+     "price": 9.9,
+     "name": "מיץ לימון משומר 1 ליטר עסיס אסם",
+     "deal": null
     }
    }
   },
   {
-   "barcode": "7290004030834",
-   "name_he": "מיץ רימונים100% סחוט 1ל",
+   "barcode": "7290013608260",
+   "name_he": "מיץ רימונים סחוט 1 ל",
    "category": "juice",
    "prices": {
     "shufersal": {
-     "price": 25.9,
-     "name": "מיץ רימונים100% סחוט 1ל",
+     "price": 27.9,
+     "name": "מיץ רימונים סחוט 1 ל",
+     "deal": null
+    },
+    "victory": {
+     "price": 24.4,
+     "name": "מיץ רימונים 100% סחוט טבעי",
      "deal": {
-      "text": "23.60 פקדון מיץ רימון/רימון תפוח 1 -ישיר",
+      "text": "23.90 מיץ רימונים סחוט 1 ליטר פרימור",
       "promo_price": 23.9,
       "min_qty": 1.0,
       "club_only": false
@@ -4909,16 +4840,21 @@
    }
   },
   {
-   "barcode": "7290016682250",
-   "name_he": "מיץ תפוגזר 1 ליטר",
+   "barcode": "7290011501570",
+   "name_he": "מיץ שזיפים 946 מ\"ל",
    "category": "juice",
    "prices": {
     "shufersal": {
-     "price": 15.9,
-     "name": "מיץ תפוגזר 1 ליטר",
+     "price": 24.2,
+     "name": "מיץ שזיפים 946 מ\"ל",
+     "deal": null
+    },
+    "victory": {
+     "price": 27.2,
+     "name": "מיצוי מימי של שזיפים מיובשים",
      "deal": {
-      "text": "14.60 פקדון מיץ תפוגזר 1 ליטר-ישיר",
-      "promo_price": 14.9,
+      "text": "21.90מיץ שזיפים 946 מל שקדיה",
+      "promo_price": 22.2,
       "min_qty": 1.0,
       "club_only": false
      }
@@ -4926,33 +4862,21 @@
    }
   },
   {
-   "barcode": "7296073732259",
-   "name_he": "עדשים אדומות 500ג שורש",
-   "category": "lentils",
+   "barcode": "7290018925867",
+   "name_he": "מיץ תפוזים וגזר 1 ליטר",
+   "category": "juice",
    "prices": {
     "shufersal": {
-     "price": 7.9,
-     "name": "עדשים אדומות 500ג שורש",
+     "price": 21.5,
+     "name": "מיץ תפוזים וגזר 1 ליטר",
+     "deal": null
+    },
+    "victory": {
+     "price": 21.7,
+     "name": "מיץ תפוזים וגזר 100% סחוט",
      "deal": {
-      "text": "2ב14 עדשים אדומות/ירוקות 500 גרם-ישיר",
-      "promo_price": 14.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073224471",
-   "name_he": "עדשים אדומות אורגניות500",
-   "category": "lentils",
-   "prices": {
-    "shufersal": {
-     "price": 14.9,
-     "name": "עדשים אדומות אורגניות500",
-     "deal": {
-      "text": "13.90 עדשים אדומות אורגניות-500ישיר",
-      "promo_price": 13.9,
+      "text": "17.90 מיץ תפוזים וגזר 1 ליטר פרימור",
+      "promo_price": 17.9,
       "min_qty": 1.0,
       "club_only": false
      }
@@ -4960,33 +4884,43 @@
    }
   },
   {
-   "barcode": "7296073732273",
-   "name_he": "עדשים ירוקות 500ג שורש",
-   "category": "lentils",
-   "prices": {
-    "shufersal": {
-     "price": 7.9,
-     "name": "עדשים ירוקות 500ג שורש",
-     "deal": {
-      "text": "2ב14 עדשים אדומות/ירוקות 500 גרם-ישיר",
-      "promo_price": 14.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073224495",
-   "name_he": "עדשים ירוקות אורגניות500",
-   "category": "lentils",
+   "barcode": "7290004030100",
+   "name_he": "מיץ תפוזים ולנסיה 1 ליטר",
+   "category": "juice",
    "prices": {
     "shufersal": {
      "price": 16.9,
-     "name": "עדשים ירוקות אורגניות500",
+     "name": "מיץ תפוזים ולנסיה 1 ליטר",
      "deal": {
-      "text": "15.90 עדשים ירוקות אורגניות-500ישיר",
-      "promo_price": 15.9,
+      "text": "2ב25.40 פקדון מיץ תפוזים ולנסיה/שמט-ישיר",
+      "promo_price": 26.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 18.9,
+     "name": "מיץ תפוזים ולנסיה 1 ליטר",
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290000525969",
+   "name_he": "מיץ תפוזים סחוט 1 ליטר",
+   "category": "juice",
+   "prices": {
+    "shufersal": {
+     "price": 21.5,
+     "name": "מיץ תפוזים סחוט 1 ליטר",
+     "deal": null
+    },
+    "victory": {
+     "price": 21.7,
+     "name": "מיץ תפוזים 100% סחוט טבעי",
+     "deal": {
+      "text": "16.90 מיץ תפוזים סחוט טבעי 1 ליטר פרימור",
+      "promo_price": 16.9,
       "min_qty": 1.0,
       "club_only": false
      }
@@ -4994,18 +4928,111 @@
    }
   },
   {
-   "barcode": "7296073381747",
-   "name_he": "עדשים שחורות אורגניות500",
+   "barcode": "7290016682731",
+   "name_he": "מיץ תפוזים סחוט שמוטי1ל",
+   "category": "juice",
+   "prices": {
+    "shufersal": {
+     "price": 16.9,
+     "name": "מיץ תפוזים סחוט שמוטי1ל",
+     "deal": {
+      "text": "2ב25.40 פקדון מיץ תפוזים ולנסיה/שמט-ישיר",
+      "promo_price": 26.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 18.9,
+     "name": "מיץ תפוזים סחוט שמוטי",
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "8017938005764",
+   "name_he": "מיץ תפוחים אורגני 1 ליטר",
+   "category": "juice",
+   "prices": {
+    "shufersal": {
+     "price": 21.9,
+     "name": "מיץ תפוחים אורגני 1 ליטר",
+     "deal": {
+      "text": "19.60 פקדון מיץ תפוחים אורגני 1 ליט-ישיר",
+      "promo_price": 19.9,
+      "min_qty": 1.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 20.2,
+     "name": "מיץ תפוחים אורגני 100% טבעי",
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290003643769",
+   "name_he": "עדשים אדומות500ג סוגת",
    "category": "lentils",
    "prices": {
     "shufersal": {
-     "price": 24.9,
-     "name": "עדשים שחורות אורגניות500",
+     "price": 9.9,
+     "name": "עדשים אדומות500ג סוגת",
+     "deal": null
+    },
+    "victory": {
+     "price": 9.5,
+     "name": "עדשים אדומות 500 גר סוגת",
      "deal": {
-      "text": "21.90 עדשים שחורות אורגניות-500ישיר",
-      "promo_price": 21.9,
+      "text": "3.90 עדשים 500 גר' סוגת-אדומות/ירוקות/מנומרות- מקס ויקטורי",
+      "promo_price": 3.9,
       "min_qty": 1.0,
-      "club_only": false
+      "club_only": true
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290003643752",
+   "name_he": "עדשים ירוקות 500ג סוגת",
+   "category": "lentils",
+   "prices": {
+    "shufersal": {
+     "price": 9.9,
+     "name": "עדשים ירוקות 500ג סוגת",
+     "deal": null
+    },
+    "victory": {
+     "price": 9.5,
+     "name": "עדשים ירוקות 500 גר סוגת",
+     "deal": {
+      "text": "3.90 עדשים 500 גר' סוגת-אדומות/ירוקות/מנומרות- מקס ויקטורי",
+      "promo_price": 3.9,
+      "min_qty": 1.0,
+      "club_only": true
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290100703007",
+   "name_he": "עדשים שחורות בלוגה 500ג",
+   "category": "lentils",
+   "prices": {
+    "shufersal": {
+     "price": 9.9,
+     "name": "עדשים שחורות בלוגה 500ג",
+     "deal": null
+    },
+    "victory": {
+     "price": 9.5,
+     "name": "עדשים שחורות בלוגה 500 גר סוגת",
+     "deal": {
+      "text": "3.90 עדשים 500 גר' סוגת-אדומות/ירוקות/מנומרות- מקס ויקטורי",
+      "promo_price": 3.9,
+      "min_qty": 1.0,
+      "club_only": true
      }
     }
    }
@@ -5019,29 +5046,44 @@
      "price": 16.9,
      "name": "עדשים M&M שוקולד 150 גרם",
      "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7296073733409",
-   "name_he": "עדשים אדומות 1 ק\"ג",
-   "category": "lentils",
-   "prices": {
-    "shufersal": {
-     "price": 15.9,
-     "name": "עדשים אדומות 1 ק\"ג",
+    },
+    "victory": {
+     "price": 16.9,
+     "name": "שוקולד 150 גר אמ&אם",
      "deal": null
     }
    }
   },
   {
-   "barcode": "7296073732266",
-   "name_he": "עדשים אדומות 1 ק\"ג שורש",
+   "barcode": "7290000104072",
+   "name_he": "עדשים ירוקות מבושלות 800",
    "category": "lentils",
    "prices": {
     "shufersal": {
-     "price": 15.9,
-     "name": "עדשים אדומות 1 ק\"ג שורש",
+     "price": 21.9,
+     "name": "עדשים ירוקות מבושלות 800",
+     "deal": null
+    },
+    "victory": {
+     "price": 22.9,
+     "name": "עדשים ירוקות מבושלות 800 גר סנפרוסט",
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "5900951316272",
+   "name_he": "עדשים+בוטנים 150ג M&M",
+   "category": "lentils",
+   "prices": {
+    "shufersal": {
+     "price": 16.9,
+     "name": "עדשים+בוטנים 150ג M&M",
+     "deal": null
+    },
+    "victory": {
+     "price": 16.9,
+     "name": "M&M בוטנים 150 גרם",
      "deal": null
     }
    }
@@ -5055,38 +5097,14 @@
      "price": 3.5,
      "name": "רסק עגבניות טבעי יכין100",
      "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7296073756163",
-   "name_he": "קטשופ 1 ק\"ג",
-   "category": "ketchup",
-   "prices": {
-    "shufersal": {
-     "price": 17.9,
-     "name": "קטשופ 1 ק\"ג",
+    },
+    "victory": {
+     "price": 3.9,
+     "name": "רסק עגבניות טבעי 100 גרם",
      "deal": {
-      "text": "7.90 קטשופ 1 ק\"ג -PUMINOישיר",
-      "promo_price": 7.9,
-      "min_qty": 1.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073734352",
-   "name_he": "קטשופ 1 ק\"ג PUMINO",
-   "category": "ketchup",
-   "prices": {
-    "shufersal": {
-     "price": 17.9,
-     "name": "קטשופ 1 ק\"ג PUMINO",
-     "deal": {
-      "text": "7.90 קטשופ 1 ק\"ג -PUMINOישיר",
-      "promo_price": 7.9,
-      "min_qty": 1.0,
+      "text": "4ב10רסק עגבניות 100 גר' יכין",
+      "promo_price": 10.0,
+      "min_qty": 4.0,
       "club_only": false
      }
     }
@@ -5106,6 +5124,11 @@
       "min_qty": 1.0,
       "club_only": false
      }
+    },
+    "victory": {
+     "price": 11.9,
+     "name": "קטשופ אורגני",
+     "deal": null
     }
    }
   },
@@ -5120,6 +5143,33 @@
      "deal": {
       "text": "10 קטשופ קלאסי/מופחת סוכר,ללא חרי-ישיר",
       "promo_price": 10.0,
+      "min_qty": 1.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 10.9,
+     "name": "קטשופ 750 גרם אסם",
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "8715700419732",
+   "name_he": "קטשופ היינץ 700 גרם",
+   "category": "ketchup",
+   "prices": {
+    "shufersal": {
+     "price": 14.9,
+     "name": "קטשופ היינץ 700 גרם",
+     "deal": null
+    },
+    "victory": {
+     "price": 14.9,
+     "name": "קטשופ היינץ 700 גרם",
+     "deal": {
+      "text": "12.90מתבל עגבניות 700 גר היינץ",
+      "promo_price": 12.9,
       "min_qty": 1.0,
       "club_only": false
      }
@@ -5140,29 +5190,10 @@
       "min_qty": 1.0,
       "club_only": false
      }
-    }
-   }
-  },
-  {
-   "barcode": "7296073753704",
-   "name_he": "קטשופ 750 גרם TOMO",
-   "category": "ketchup",
-   "prices": {
-    "shufersal": {
-     "price": 9.9,
-     "name": "קטשופ 750 גרם TOMO",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7296073723509",
-   "name_he": "קטשופ 750 גרם VINCI",
-   "category": "ketchup",
-   "prices": {
-    "shufersal": {
-     "price": 9.9,
-     "name": "קטשופ 750 גרם VINCI",
+    },
+    "victory": {
+     "price": 13.9,
+     "name": "קטשופ מופחת סוכר 690 גרם",
      "deal": null
     }
    }
@@ -5176,40 +5207,62 @@
      "price": 12.9,
      "name": "קטשופ ברביקיו אמריקאי430",
      "deal": null
+    },
+    "victory": {
+     "price": 11.9,
+     "name": "אסם קטשופ ברביקיו אמריקאי",
+     "deal": null
     }
    }
   },
   {
-   "barcode": "7296073754497",
-   "name_he": "מיונז 500ג MARCELLO",
-   "category": "mayonnaise",
+   "barcode": "8715700118925",
+   "name_he": "קטשופ היינץ חריף 460 גרם",
+   "category": "ketchup",
    "prices": {
     "shufersal": {
-     "price": 9.9,
-     "name": "מיונז 500ג MARCELLO",
-     "deal": {
-      "text": "8.90 מיונז/לייט 500 גרם -MAYO/MARCELישיר",
-      "promo_price": 8.9,
-      "min_qty": 1.0,
-      "club_only": false
-     }
+     "price": 12.5,
+     "name": "קטשופ היינץ חריף 460 גרם",
+     "deal": null
+    },
+    "victory": {
+     "price": 11.9,
+     "name": "מתבל עגבניות חריף 460 גר היינץ",
+     "deal": null
     }
    }
   },
   {
-   "barcode": "7296073629146",
-   "name_he": "מיונז אמיתי 500 גרם MAYO",
-   "category": "mayonnaise",
+   "barcode": "7290000072630",
+   "name_he": "קטשופ חריף 750 גרם",
+   "category": "ketchup",
    "prices": {
     "shufersal": {
-     "price": 9.9,
-     "name": "מיונז אמיתי 500 גרם MAYO",
-     "deal": {
-      "text": "8.90 מיונז/לייט 500 גרם -MAYO/MARCELישיר",
-      "promo_price": 8.9,
-      "min_qty": 1.0,
-      "club_only": false
-     }
+     "price": 16.9,
+     "name": "קטשופ חריף 750 גרם",
+     "deal": null
+    },
+    "victory": {
+     "price": 14.9,
+     "name": "קטשופ חריף 750 גרם אסם",
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290118425663",
+   "name_he": "קטשופ ללא תוספת סוכר 400",
+   "category": "ketchup",
+   "prices": {
+    "shufersal": {
+     "price": 12.9,
+     "name": "קטשופ ללא תוספת סוכר 400",
+     "deal": null
+    },
+    "victory": {
+     "price": 11.9,
+     "name": "אסם קטשופ ללא תוספת סוכר",
+     "deal": null
     }
    }
   },
@@ -5227,19 +5280,34 @@
       "min_qty": 2.0,
       "club_only": false
      }
+    },
+    "victory": {
+     "price": 14.9,
+     "name": "מיונז אמיתי",
+     "deal": {
+      "text": "12.90מיונז אמיתי 394 גר הלמנס",
+      "promo_price": 12.9,
+      "min_qty": 1.0,
+      "club_only": false
+     }
     }
    }
   },
   {
-   "barcode": "7296073749844",
-   "name_he": "מיונז לחיץ 650ג MATTEO",
+   "barcode": "7290116537764",
+   "name_he": "מיונז אמיתי לחיץ 385 גרם",
    "category": "mayonnaise",
    "prices": {
     "shufersal": {
-     "price": 18.9,
-     "name": "מיונז לחיץ 650ג MATTEO",
+     "price": 17.9,
+     "name": "מיונז אמיתי לחיץ 385 גרם",
+     "deal": null
+    },
+    "victory": {
+     "price": 16.9,
+     "name": "מיונז אמיתי לחיץ",
      "deal": {
-      "text": "15.90 מיונז/לייט לחיץ 650 גרם-ישיר",
+      "text": "15.90הלמנס מיונז אמיתי לחיץ 385 גרם",
       "promo_price": 15.9,
       "min_qty": 1.0,
       "club_only": false
@@ -5248,89 +5316,75 @@
    }
   },
   {
-   "barcode": "7296073749837",
-   "name_he": "מיונז לייט לחיץ650ג מטאו",
-   "category": "mayonnaise",
-   "prices": {
-    "shufersal": {
-     "price": 18.9,
-     "name": "מיונז לייט לחיץ650ג מטאו",
-     "deal": {
-      "text": "15.90 מיונז/לייט לחיץ 650 גרם-ישיר",
-      "promo_price": 15.9,
-      "min_qty": 1.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073754503",
-   "name_he": "מיונז 420 גרם MATTEO",
+   "barcode": "7290000111186",
+   "name_he": "מיונז אמיתי תלמה 500 גרם",
    "category": "mayonnaise",
    "prices": {
     "shufersal": {
      "price": 10.9,
-     "name": "מיונז 420 גרם MATTEO",
+     "name": "מיונז אמיתי תלמה 500 גרם",
      "deal": null
+    },
+    "victory": {
+     "price": 11.9,
+     "name": "מיונז אמיתי 500 גר תלמה",
+     "deal": {
+      "text": "10.90מיונז אמיתי 500 גר תלמה",
+      "promo_price": 10.9,
+      "min_qty": 1.0,
+      "club_only": false
+     }
     }
    }
   },
   {
-   "barcode": "4007745058804",
-   "name_he": "מיונז אורגני340ג נטורפוד",
+   "barcode": "7290105439499",
+   "name_he": "מיונז הולנדי483ג מאסטרשף",
    "category": "mayonnaise",
    "prices": {
     "shufersal": {
-     "price": 25.9,
-     "name": "מיונז אורגני340ג נטורפוד",
+     "price": 12.9,
+     "name": "מיונז הולנדי483ג מאסטרשף",
+     "deal": null
+    },
+    "victory": {
+     "price": 14.9,
+     "name": "מיונז הולנדי",
      "deal": null
     }
    }
   },
   {
-   "barcode": "7296073629153",
-   "name_he": "מיונז אמיתי 1 ק\"ג MAYO",
+   "barcode": "7290116537740",
+   "name_he": "מיונז חריף לחיץ 395 גרם",
+   "category": "mayonnaise",
+   "prices": {
+    "shufersal": {
+     "price": 17.9,
+     "name": "מיונז חריף לחיץ 395 גרם",
+     "deal": null
+    },
+    "victory": {
+     "price": 16.9,
+     "name": "מיונז חריף לחיץ",
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290114600941",
+   "name_he": "מיונז לחיץ 435ג מאסטרשף",
    "category": "mayonnaise",
    "prices": {
     "shufersal": {
      "price": 15.9,
-     "name": "מיונז אמיתי 1 ק\"ג MAYO",
+     "name": "מיונז לחיץ 435ג מאסטרשף",
      "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7296073747338",
-   "name_he": "נקניקיות מרגז 500ג קרלוס",
-   "category": "hot dogs",
-   "prices": {
-    "shufersal": {
-     "price": 32.9,
-     "name": "נקניקיות מרגז 500ג קרלוס",
-     "deal": {
-      "text": "ב. 2ב55 המבורגר/קבב/נקנקיות אנגוס ח-ישיר",
-      "promo_price": 55.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073747437",
-   "name_he": "נקניקיות מרגז500ג אסאדור",
-   "category": "hot dogs",
-   "prices": {
-    "shufersal": {
-     "price": 32.9,
-     "name": "נקניקיות מרגז500ג אסאדור",
-     "deal": {
-      "text": "ב. 2ב60 קבב/המבורגר/נקנקיות 500 גרם-ישיר",
-      "promo_price": 60.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
+    },
+    "victory": {
+     "price": 18.9,
+     "name": "מיונז הולנדי לחיץ",
+     "deal": null
     }
    }
   },
@@ -5348,55 +5402,146 @@
       "min_qty": 1.0,
       "club_only": false
      }
+    },
+    "victory": {
+     "price": 34.9,
+     "name": "נקניקיות עוף 1.5 קג יחיעם",
+     "deal": {
+      "text": "31.90נקניקיות עוף 1.5 קג יחיעם",
+      "promo_price": 31.9,
+      "min_qty": 1.0,
+      "club_only": false
+     }
     }
    }
   },
   {
-   "barcode": "7290000319131",
+   "barcode": "7290012228278",
+   "name_he": "נקניקיות בוקוורסט310ג",
+   "category": "hot dogs",
+   "prices": {
+    "shufersal": {
+     "price": 26.9,
+     "name": "נקניקיות בוקוורסט310ג",
+     "deal": null
+    },
+    "victory": {
+     "price": 23.9,
+     "name": "נקניקיות בוקוורסט פרימיום",
+     "deal": {
+      "text": "22.90נקנקיות בוקוורסט הודו ובקר 310 גר זוגלובק",
+      "promo_price": 22.9,
+      "min_qty": 1.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290012226991",
+   "name_he": "נקניקיות גמבו 1.5 ק\"ג",
+   "category": "hot dogs",
+   "prices": {
+    "shufersal": {
+     "price": 35.9,
+     "name": "נקניקיות גמבו 1.5 ק\"ג",
+     "deal": null
+    },
+    "victory": {
+     "price": 28.9,
+     "name": "נקניקיות במארז גמבו 1.5 קג זוגלובק",
+     "deal": {
+      "text": "26.90נקניקיות במארז ג`מבו זוגלובק (1.5 קג)",
+      "promo_price": 26.9,
+      "min_qty": 1.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290000530468",
+   "name_he": "נקניקיות וינר 1 ק\"ג",
+   "category": "hot dogs",
+   "prices": {
+    "shufersal": {
+     "price": 28.9,
+     "name": "נקניקיות וינר 1 ק\"ג",
+     "deal": null
+    },
+    "victory": {
+     "price": 27.9,
+     "name": "נקניקיות וינר 1 קג זוגלובק",
+     "deal": {
+      "text": "26.90נקניקיות וינר 1 קג זוגלובק",
+      "promo_price": 26.9,
+      "min_qty": 1.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290000530598",
+   "name_he": "נקניקיות וינר 500 גרם",
+   "category": "hot dogs",
+   "prices": {
+    "shufersal": {
+     "price": 21.9,
+     "name": "נקניקיות וינר 500 גרם",
+     "deal": null
+    },
+    "victory": {
+     "price": 15.9,
+     "name": "נקניקיות וינר",
+     "deal": {
+      "text": "14.90נקניקיות וינר 500 גר זוגלובק",
+      "promo_price": 14.9,
+      "min_qty": 1.0,
+      "club_only": false
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290000537566",
    "name_he": "נקניקיות עוף 400 גרם",
    "category": "hot dogs",
    "prices": {
     "shufersal": {
-     "price": 14.5,
+     "price": 13.5,
      "name": "נקניקיות עוף 400 גרם",
+     "deal": null
+    },
+    "victory": {
+     "price": 13.9,
+     "name": "נקניקיות עוף 400 גר זוגלובק",
      "deal": {
-      "text": "2ב25 נקניקיות עוף/פרגיות 400 גרם-ישיר",
-      "promo_price": 25.0,
-      "min_qty": 2.0,
+      "text": "12.90נקניקיות עוף 400 גר זוגלובק",
+      "promo_price": 12.9,
+      "min_qty": 1.0,
       "club_only": false
      }
     }
    }
   },
   {
-   "barcode": "7296073751618",
-   "name_he": "נקניקיות עוף 400ג אסאדור",
+   "barcode": "7290109580739",
+   "name_he": "נקניקיות צוריסו 300ג",
    "category": "hot dogs",
    "prices": {
     "shufersal": {
-     "price": 12.9,
-     "name": "נקניקיות עוף 400ג אסאדור",
+     "price": 26.9,
+     "name": "נקניקיות צוריסו 300ג",
+     "deal": null
+    },
+    "victory": {
+     "price": 23.9,
+     "name": "נקניקיות ריינהולדס צ`וריסו 300 גר` זוגלו",
      "deal": {
-      "text": "2ב22 נקניקיות עוף 400ג אסאדור-ישיר",
-      "promo_price": 22.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290000318035",
-   "name_he": "נקניקיות פרגיות 400 גרם",
-   "category": "hot dogs",
-   "prices": {
-    "shufersal": {
-     "price": 15.5,
-     "name": "נקניקיות פרגיות 400 גרם",
-     "deal": {
-      "text": "2ב25 נקניקיות עוף/פרגיות 400 גרם-ישיר",
-      "promo_price": 25.0,
-      "min_qty": 2.0,
+      "text": "22.90נקניקיות ריינהולדס צ`וריסו 300 גר` זוגלובק",
+      "promo_price": 22.9,
+      "min_qty": 1.0,
       "club_only": false
      }
     }
@@ -5416,17 +5561,10 @@
       "min_qty": 2.0,
       "club_only": false
      }
-    }
-   }
-  },
-  {
-   "barcode": "7296073727958",
-   "name_he": "נקניקיות 400 גרם",
-   "category": "hot dogs",
-   "prices": {
-    "shufersal": {
-     "price": 12.9,
-     "name": "נקניקיות 400 גרם",
+    },
+    "victory": {
+     "price": 29.9,
+     "name": "נקניקיות צ'וריסוס wonders 2.0",
      "deal": null
     }
    }
@@ -5440,277 +5578,11 @@
      "price": 19.9,
      "name": "שקדים בציפוי שוקולד חלב",
      "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290117907597",
-   "name_he": "שקדים בציפוי שוקולד מריר",
-   "category": "almonds",
-   "prices": {
-    "shufersal": {
-     "price": 19.9,
-     "name": "שקדים בציפוי שוקולד מריר",
+    },
+    "victory": {
+     "price": 20.9,
+     "name": "שקדים בציפוי שוקולד חלב",
      "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7296073705949",
-   "name_he": "שקדים טבעיים קלופים 200",
-   "category": "almonds",
-   "prices": {
-    "shufersal": {
-     "price": 19.9,
-     "name": "שקדים טבעיים קלופים 200",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290000977676",
-   "name_he": "שקדים קלויים",
-   "category": "almonds",
-   "prices": {
-    "shufersal": {
-     "price": 99.0,
-     "name": "שקדים קלויים",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7296073706137",
-   "name_he": "שקדים קלויים 250ג הקולה",
-   "category": "almonds",
-   "prices": {
-    "shufersal": {
-     "price": 24.9,
-     "name": "שקדים קלויים 250ג הקולה",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290122590715",
-   "name_he": "שקדים שוקולד לבן100ג",
-   "category": "almonds",
-   "prices": {
-    "shufersal": {
-     "price": 14.9,
-     "name": "שקדים שוקולד לבן100ג",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7296073734383",
-   "name_he": "אבקת כביסה 2.5ק FLOW",
-   "category": "laundry powder",
-   "prices": {
-    "shufersal": {
-     "price": 25.9,
-     "name": "אבקת כביסה 2.5ק FLOW",
-     "deal": {
-      "text": "2ב30 אבקת כביסה אקטיב/בייבי 2.5 ק\"ג-ישיר",
-      "promo_price": 30.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073734390",
-   "name_he": "אבקת כביסה 6ק FLOW",
-   "category": "laundry powder",
-   "prices": {
-    "shufersal": {
-     "price": 50.9,
-     "name": "אבקת כביסה 6ק FLOW",
-     "deal": {
-      "text": "29.90 אבקת כביסה 6ק -FLOWישיר",
-      "promo_price": 29.9,
-      "min_qty": 1.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073724124",
-   "name_he": "אבקת כביסה אקטיב 7קג LU",
-   "category": "laundry powder",
-   "prices": {
-    "shufersal": {
-     "price": 56.9,
-     "name": "אבקת כביסה אקטיב 7קג LU",
-     "deal": {
-      "text": "39.90 אבקת כביסה אקטיב 7קג -LUישיר",
-      "promo_price": 39.9,
-      "min_qty": 1.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073733805",
-   "name_he": "אבקת כביסה אקטיב2.5ק LU",
-   "category": "laundry powder",
-   "prices": {
-    "shufersal": {
-     "price": 25.9,
-     "name": "אבקת כביסה אקטיב2.5ק LU",
-     "deal": {
-      "text": "2ב30 אבקת כביסה אקטיב/בייבי 2.5 ק\"ג-ישיר",
-      "promo_price": 30.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073724131",
-   "name_he": "אבקת כביסה בייבי 2.5ק LU",
-   "category": "laundry powder",
-   "prices": {
-    "shufersal": {
-     "price": 25.9,
-     "name": "אבקת כביסה בייבי 2.5ק LU",
-     "deal": {
-      "text": "2ב30 אבקת כביסה אקטיב/בייבי 2.5 ק\"ג-ישיר",
-      "promo_price": 30.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073724117",
-   "name_he": "אבקת כביסה אקטיב1.25ק LU",
-   "category": "laundry powder",
-   "prices": {
-    "shufersal": {
-     "price": 15.9,
-     "name": "אבקת כביסה אקטיב1.25ק LU",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290108201437",
-   "name_he": "אבקת כביסה קולון 2.5 ק\"ג",
-   "category": "laundry powder",
-   "prices": {
-    "shufersal": {
-     "price": 24.9,
-     "name": "אבקת כביסה קולון 2.5 ק\"ג",
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290103706203",
-   "name_he": "נייר טואלט דו שכבתי48XPO",
-   "category": "toilet paper",
-   "prices": {
-    "shufersal": {
-     "price": 45.9,
-     "name": "נייר טואלט דו שכבתי48XPO",
-     "deal": {
-      "text": "39.90 נייר טואלט דו שכבתי 48 גלילים-ישיר",
-      "promo_price": 39.9,
-      "min_qty": 1.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073757245",
-   "name_he": "נייר טואלט לח 40*3י LU",
-   "category": "toilet paper",
-   "prices": {
-    "shufersal": {
-     "price": 14.9,
-     "name": "נייר טואלט לח 40*3י LU",
-     "deal": {
-      "text": "2ב22 נייר טואלט לח 40*3 יחידות -LUישיר",
-      "promo_price": 22.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073722731",
-   "name_he": "נייר טואלט לח 40*3י LU",
-   "category": "toilet paper",
-   "prices": {
-    "shufersal": {
-     "price": 14.9,
-     "name": "נייר טואלט לח 40*3י LU",
-     "deal": {
-      "text": "2ב22 נייר טואלט לח 40*3 יחידות -LUישיר",
-      "promo_price": 22.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073757283",
-   "name_he": "נייר טואלט לח 48*5 יח LU",
-   "category": "toilet paper",
-   "prices": {
-    "shufersal": {
-     "price": 19.9,
-     "name": "נייר טואלט לח 48*5 יח LU",
-     "deal": {
-      "text": "2ב30 נייר טואלט לח 48*5 יחידות -LUישיר",
-      "promo_price": 30.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073722748",
-   "name_he": "נייר טואלט לח לילד 3י LU",
-   "category": "toilet paper",
-   "prices": {
-    "shufersal": {
-     "price": 14.9,
-     "name": "נייר טואלט לח לילד 3י LU",
-     "deal": {
-      "text": "2ב22 נייר טואלט לח 40*3 יחידות -LUישיר",
-      "promo_price": 22.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7296073757221",
-   "name_he": "נייר טואלט לח לילד 3י LU",
-   "category": "toilet paper",
-   "prices": {
-    "shufersal": {
-     "price": 14.9,
-     "name": "נייר טואלט לח לילד 3י LU",
-     "deal": {
-      "text": "2ב22 נייר טואלט לח 40*3 יחידות -LUישיר",
-      "promo_price": 22.0,
-      "min_qty": 2.0,
-      "club_only": false
-     }
     }
    }
   },
@@ -5728,32 +5600,52 @@
       "min_qty": 1.0,
       "club_only": false
      }
-    }
-   }
-  },
-  {
-   "barcode": "7290103704964",
-   "name_he": "נייר טואלט 3 שכבות 9 גל",
-   "category": "toilet paper",
-   "prices": {
-    "shufersal": {
-     "price": 35.9,
-     "name": "נייר טואלט 3 שכבות 9 גל",
+    },
+    "victory": {
+     "price": 39.9,
+     "name": "לילי נייר טואלט לבן 30",
      "deal": null
     }
    }
   },
   {
-   "barcode": "7290018124802",
-   "name_he": "שמפו 750 מ\"ל",
+   "barcode": "7290103705602",
+   "name_he": "נייר טואלט 3שכבות32גTNX",
+   "category": "toilet paper",
+   "prices": {
+    "shufersal": {
+     "price": 50.9,
+     "name": "נייר טואלט 3שכבות32גTNX",
+     "deal": null
+    },
+    "victory": {
+     "price": 49.9,
+     "name": "טואלט תלת שכבתי 32 TNX",
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290117860298",
+   "name_he": "שמפו הוואי קרטין מחזק650",
    "category": "shampoo",
    "prices": {
     "shufersal": {
-     "price": 89.9,
-     "name": "שמפו 750 מ\"ל",
+     "price": 14.9,
+     "name": "שמפו הוואי קרטין מחזק650",
      "deal": {
-      "text": "בי 40% הנחה BEAUTE- LAישיר",
-      "promo_price": 53.94,
+      "text": "2ב25 שמפו/מרכך לשיער 650-700 מ\"ל-ישיר",
+      "promo_price": 25.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 14.9,
+     "name": "שמפו קרטין מחזק 650 מל הוואי",
+     "deal": {
+      "text": "10.90שמפו/מרכך 650 מ\"ל הוואי",
+      "promo_price": 10.9,
       "min_qty": 1.0,
       "club_only": false
      }
@@ -5761,33 +5653,53 @@
    }
   },
   {
-   "barcode": "7290110210335",
-   "name_he": "שמפו 750 מ\"ל",
+   "barcode": "8700216527941",
+   "name_he": "שמפו קלאסי 600 מ\"ל פנטן",
    "category": "shampoo",
    "prices": {
     "shufersal": {
-     "price": 89.9,
-     "name": "שמפו 750 מ\"ל",
+     "price": 19.9,
+     "name": "שמפו קלאסי 600 מ\"ל פנטן",
      "deal": {
-      "text": "בי 40% הנחה BEAUTE- LAישיר",
-      "promo_price": 53.94,
-      "min_qty": 1.0,
+      "text": "2ב38 פנטן מרכך/שמפו 600 מ\"ל-ישיר",
+      "promo_price": 38.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 20.3,
+     "name": "פנטן שמפו קלאסי",
+     "deal": {
+      "text": "2ב37פנטן שמפו/מרכך 600 מ\"ל",
+      "promo_price": 37.0,
+      "min_qty": 2.0,
       "club_only": false
      }
     }
    }
   },
   {
-   "barcode": "7290015883528",
-   "name_he": "שמפו 750 מ\"ל",
+   "barcode": "7290016866704",
+   "name_he": "שמפו קרטין E סטייל750מ\"ל",
    "category": "shampoo",
    "prices": {
     "shufersal": {
-     "price": 89.9,
-     "name": "שמפו 750 מ\"ל",
+     "price": 25.9,
+     "name": "שמפו קרטין E סטייל750מ\"ל",
      "deal": {
-      "text": "בי 40% הנחה BEAUTE- LAישיר",
-      "promo_price": 53.94,
+      "text": "2ב40 שמפו קרטין 750 מ\"ל-ישיר",
+      "promo_price": 40.0,
+      "min_qty": 2.0,
+      "club_only": false
+     }
+    },
+    "victory": {
+     "price": 25.9,
+     "name": "שמפו קרטין+ E",
+     "deal": {
+      "text": "22.90שמפו/מרכך  קרטין 750 מ\"ל סטייל",
+      "promo_price": 22.9,
       "min_qty": 1.0,
       "club_only": false
      }
@@ -5808,86 +5720,107 @@
       "min_qty": 2.0,
       "club_only": false
      }
+    },
+    "victory": {
+     "price": 18.9,
+     "name": "שמפו דרים לונג משקם 500 מל אלביב",
+     "deal": null
     }
    }
   },
   {
-   "barcode": "7290017695419",
-   "name_he": "שמפו HAMP ללא מלחים",
+   "barcode": "7290116538396",
+   "name_he": "שמפו בתוספת שמן קיק",
    "category": "shampoo",
    "prices": {
     "shufersal": {
-     "price": 100.0,
-     "name": "שמפו HAMP ללא מלחים",
+     "price": 13.9,
+     "name": "שמפו בתוספת שמן קיק",
+     "deal": null
+    },
+    "victory": {
+     "price": 13.9,
+     "name": "פינוק שמפו שמן קיק",
      "deal": {
-      "text": "בי 15% הנחה -VITAMINSישיר",
-      "promo_price": 85.0,
-      "min_qty": 1.0,
+      "text": "3ב30שמפו/מרכך 700 מ\"ל פינוק",
+      "promo_price": 30.0,
+      "min_qty": 3.0,
       "club_only": false
      }
     }
    }
   },
   {
-   "barcode": "7290013473790",
-   "name_he": "שמפו אבוקדו לשיער יבש",
+   "barcode": "3600524163075",
+   "name_he": "שמפו הידרה היאלורוני500מ",
    "category": "shampoo",
    "prices": {
     "shufersal": {
-     "price": 69.0,
-     "name": "שמפו אבוקדו לשיער יבש",
+     "price": 19.9,
+     "name": "שמפו הידרה היאלורוני500מ",
      "deal": {
-      "text": "בי 15% הנחה -VITAMINSישיר",
-      "promo_price": 58.65,
-      "min_qty": 1.0,
+      "text": "2ב30 אלביב שמפו/מרכך 500 מ\"ל-ישיר",
+      "promo_price": 30.0,
+      "min_qty": 2.0,
       "club_only": false
      }
+    },
+    "victory": {
+     "price": 18.9,
+     "name": "שמפו הידרה היאלורונית 500 מל אלביב",
+     "deal": null
     }
    }
   },
   {
-   "barcode": "840117805651",
-   "name_he": "שמפו אנטי פריז 275 מ\"ל",
+   "barcode": "3600524167097",
+   "name_he": "שמפו מטפח ושומר צבע500מל",
    "category": "shampoo",
    "prices": {
     "shufersal": {
-     "price": 119.0,
-     "name": "שמפו אנטי פריז 275 מ\"ל",
+     "price": 19.9,
+     "name": "שמפו מטפח ושומר צבע500מל",
      "deal": {
-      "text": "בי 99 שמפו אנטי פריז 275 מ\"ל-ישיר",
-      "promo_price": 99.0,
-      "min_qty": 1.0,
+      "text": "2ב30 אלביב שמפו/מרכך 500 מ\"ל-ישיר",
+      "promo_price": 30.0,
+      "min_qty": 2.0,
       "club_only": false
      }
+    },
+    "victory": {
+     "price": 18.9,
+     "name": "שמפו Color Protect מטפח ושומר על צבע שיער",
+     "deal": null
     }
    }
   },
   {
-   "barcode": "654749361023",
-   "name_he": "שמפו ביוטין אבלון 400 מ",
+   "barcode": "3600524167103",
+   "name_he": "שמפו פול רזיסט מחזק500מל",
    "category": "shampoo",
    "prices": {
     "shufersal": {
-     "price": 79.9,
-     "name": "שמפו ביוטין אבלון 400 מ",
+     "price": 19.9,
+     "name": "שמפו פול רזיסט מחזק500מל",
      "deal": {
-      "text": "בי 10% הנחה אבלון / אלבה בוטניקה / -ישיר",
-      "promo_price": 71.91,
-      "min_qty": 1.0,
+      "text": "2ב30 אלביב שמפו/מרכך 500 מ\"ל-ישיר",
+      "promo_price": 30.0,
+      "min_qty": 2.0,
       "club_only": false
      }
+    },
+    "victory": {
+     "price": 18.9,
+     "name": "שמפו Full Resist מחזק",
+     "deal": null
     }
    }
   }
  ],
  "chains_failed": [
   {
-   "id": "victory",
-   "error": "download failed: https://laibcatalog.co.il/webapi/api/getfiles?edi=7290696200003 (<urlopen error timed out>)"
-  },
-  {
    "id": "ramilevi",
-   "error": "download failed: https://url.publishedprices.co.il/login (<urlopen error timed out>)"
+   "error": "download failed: https://url.publishedprices.co.il/login (<urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or es"
   }
  ]
 }
